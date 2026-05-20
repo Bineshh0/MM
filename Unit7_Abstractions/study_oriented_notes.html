@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 7 — Abstractions for Programming | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#0a1a2a,#1a0a2a);border-radius:16px;margin-bottom:30px;border:1px solid #6366f120}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#818cf8;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#818cf810,transparent);border-left:4px solid #818cf8;border-radius:0 10px 10px 0}
+h3{color:#a5b4fc;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#0a0f1e,#100a1e);border:1px solid #4f46e540;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#a5b4fc}
+.mnemonic .label{color:#818cf8;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#818cf8}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#0a0f1e;color:#818cf8;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#4f46e530;color:#a5b4fc;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#a5b4fc;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#0a0e1a,#0a081e);border:1px solid #818cf840;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#818cf8;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#a5b4fc}
+.diagram{background:#0f0f1a;border:1px solid #818cf840;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#a5b4fc;font-family:monospace}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#818cf8}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>⚙️ Unit 7: Abstractions for Programming</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ ABSTRACTION LEVELS • OOP DEPTH • BMO/CMO</span>
+</div>
+
+<h2>7.1 Abstraction Levels — The Complete Picture <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Confirmed Question</span>
+<strong>"Discuss the abstraction levels of the programming of multimedia system." (5 marks)</strong> — This appears in BOTH the model question AND the board solved paper. Learn this perfectly.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 6 Levels (Bottom to Top)</span>
+<strong>"HOLT-AA"</strong> — <strong>H</strong>ardware → <strong>O</strong>S → <strong>L</strong>ibraries → <strong>T</strong>oolkits → <strong>A</strong>pplications → <strong>A</strong>uthoring<br>
+Think: "HOLT-AA" — like a hotel with AA rating! Each floor gets more comfortable (more abstraction).
+</div>
+
+<div class="diagram">
+┌──────────────────────────────────┐<br>
+│ 6. AUTHORING (No code needed)   │ ← PowerPoint, Director<br>
+├──────────────────────────────────┤<br>
+│ 5. APPLICATION (End-user apps)  │ ← VLC, Premiere<br>
+├──────────────────────────────────┤<br>
+│ 4. TOOLKIT (GUI + Framework)    │ ← Qt, JavaFX<br>
+├──────────────────────────────────┤<br>
+│ 3. LIBRARY (Reusable functions) │ ← OpenGL, FFmpeg<br>
+├──────────────────────────────────┤<br>
+│ 2. OS (System APIs)             │ ← DirectX, CoreAudio<br>
+├──────────────────────────────────┤<br>
+│ 1. HARDWARE (Direct access)     │ ← GPU, Sound Card<br>
+└──────────────────────────────────┘<br>
+&nbsp;&nbsp;↑ More control, more complexity<br>
+&nbsp;&nbsp;↓ More abstraction, more productivity
+</div>
+
+<div class="real-world">
+<span class="label">Real-World Analogy</span>
+Think of building a house:<br>
+• <strong>Hardware Level</strong> = making your own bricks from clay<br>
+• <strong>OS Level</strong> = buying pre-made bricks from a factory<br>
+• <strong>Library Level</strong> = buying pre-built walls (prefabricated sections)<br>
+• <strong>Toolkit Level</strong> = buying a house kit with all parts + instruction manual<br>
+• <strong>Application Level</strong> = buying a finished house<br>
+• <strong>Authoring Level</strong> = hiring a decorator to furnish a finished house
+</div>
+
+<h2>7.2 OOP — The Exam Powerhouse <span class="marks">5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 4 OOP Pillars</span>
+<strong>"A PIE"</strong> — <strong>A</strong>bstraction, <strong>P</strong>olymorphism, <strong>I</strong>nheritance, <strong>E</strong>ncapsulation
+</div>
+
+<h3>How to Write the OOP Answer (Exam Strategy)</h3>
+<div class="exam-tip">
+<span class="label">Answer Template</span>
+<strong>For "How can OOP be applied to multimedia?" (5 marks):</strong><br>
+• Para 1: Brief intro (OOP makes multimedia code modular, reusable, extensible) — 1 mark<br>
+• Points 2-5: One paragraph each for Class/Object, Inheritance, Polymorphism, Encapsulation — with multimedia example for each — 4 marks<br>
+• Always give a <strong>concrete multimedia example</strong> for each principle!
+</div>
+
+<h3>Multimedia Class Hierarchy — The Complete Picture</h3>
+
+<div class="diagram">
+<strong>Media Class Hierarchy</strong><br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┌── AudioTrack<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┌── Audio ──┤<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── SpeechClip<br>
+Media ──┤<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── Video ──── VideoClip<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── Image ──── Photograph<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Text ───── Subtitle
+</div>
+
+<p>The <code>Media</code> base class has shared attributes: <code>duration</code>, <code>fileSize</code>, <code>format</code> and shared methods: <code>load()</code>, <code>save()</code>, <code>compress()</code>. Each derived class adds specific attributes (e.g., <code>Video</code> adds <code>resolution</code>, <code>frameRate</code>).</p>
+
+<h2>7.3 BMO vs CMO — Critical for Exam <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question — Confirmed</span>
+<strong>"What is multimedia object? Explain CMO and BMO." (1+4 marks)</strong>
+</div>
+
+<table>
+<tr><th>Feature</th><th>Basic Multimedia Object (BMO)</th><th>Compound Multimedia Object (CMO)</th></tr>
+<tr><td><strong>Definition</strong></td><td>Single, indivisible media element</td><td>Composition of multiple BMOs</td></tr>
+<tr><td><strong>Content</strong></td><td>One media type</td><td>Multiple media types combined</td></tr>
+<tr><td><strong>Relationships</strong></td><td>None (standalone)</td><td>Temporal + spatial relationships between BMOs</td></tr>
+<tr><td><strong>Examples</strong></td><td>A JPEG photo, an MP3 song, a text paragraph</td><td>A PowerPoint slide with image+text+video+audio</td></tr>
+<tr><td><strong>Distribution</strong></td><td>Single file/source</td><td>BMOs can come from different servers</td></tr>
+</table>
+
+<div class="real-world">
+<span class="label">Real-World Example</span>
+A <strong>YouTube video page</strong> is a CMO containing:<br>
+• Video player (BMO - video) + Audio track (BMO - audio) — synchronized in time<br>
+• Title and description (BMO - text) — positioned below the video<br>
+• Thumbnail (BMO - image) — shown before play starts<br>
+• Comments section (BMO - text) — below everything<br>
+All arranged spatially on the page and some related temporally.
+</div>
+
+<h2>7.4 Data as Time Capsules vs Streams <span class="marks">3-5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>Time Capsule = "T"otal data, stored completely</strong> (like a book on a shelf)<br>
+<strong>Stream = "S"equential flow, arriving continuously</strong> (like water from a tap)
+</div>
+
+<div class="real-world">
+<span class="label">Real-World</span>
+• <strong>Time Capsule</strong>: You download a movie from iTunes → entire file saved → watch anytime, skip anywhere<br>
+• <strong>Stream</strong>: You watch a live cricket match on Hotstar → data arrives in real-time → can't skip ahead (it hasn't happened yet!)
+</div>
+
+<h2>7.5 IPC Mechanisms — Bonus Knowledge <span class="marks">Extra Depth</span></h2>
+
+<p>In multimedia systems, multiple processes often need to communicate (e.g., audio decoder and video renderer running simultaneously):</p>
+
+<table>
+<tr><th>Mechanism</th><th>Description</th><th>Multimedia Use</th></tr>
+<tr><td><strong>Shared Memory</strong></td><td>Common memory region</td><td>Video frames shared between capture and display</td></tr>
+<tr><td><strong>Message Passing</strong></td><td>Send/receive messages</td><td>UI sends "play" command to media engine</td></tr>
+<tr><td><strong>Pipes</strong></td><td>One-way data channel</td><td>Audio output piped to streaming encoder</td></tr>
+<tr><td><strong>Sockets</strong></td><td>Network communication</td><td>Video streaming between client and server</td></tr>
+</table>
+
+<h2>7.6 Predicted Questions & Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Abstraction levels of multimedia programming" (5 marks)</h4>
+<p>✅ Draw the 6-level diagram. One line explanation + example for each. Start from hardware (bottom) to authoring (top).</p>
+
+<h4>Q2: "How can OOP be applied to multimedia?" (5 marks)</h4>
+<p>✅ Explain 4 pillars (A PIE) with multimedia examples. Show class hierarchy if space allows.</p>
+
+<h4>Q3: "Explain BMO and CMO" (5 marks)</h4>
+<p>✅ Define multimedia object (1 mark). Explain BMO with examples (2 marks). Explain CMO with PowerPoint/YouTube example (2 marks). Mention distribution.</p>
+
+<h4>Q4: "Data as Time Capsules vs Streams" (5 marks)</h4>
+<p>✅ Define each + comparison table (5 points) + real-world example each.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall</span>
+<ul>
+<li><strong>6 Levels</strong>: Hardware → OS → Library → Toolkit → Application → Authoring (HOLT-AA)</li>
+<li><strong>OOP = A PIE</strong>: Abstraction, Polymorphism, Inheritance, Encapsulation</li>
+<li><strong>BMO</strong> = single media element | <strong>CMO</strong> = multiple BMOs with spatial+temporal relationships</li>
+<li><strong>Time Capsule</strong> = complete file (random access) | <strong>Stream</strong> = flowing data (sequential)</li>
+<li><strong>Library</strong> = you call it (OpenGL) | <strong>Toolkit</strong> = it calls you (Qt, JavaFX)</li>
+<li><strong>Media as Types/Files/Processes</strong> = three ways programming languages handle media</li>
+<li><strong>IPC</strong>: Shared Memory, Message Passing, Pipes, Sockets</li>
+</ul>
+</div>
+
+<footer>
+Unit 7 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with analogies, mnemonics & exam strategies
+</footer>
+</div>
+</body>
+</html>

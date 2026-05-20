@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Data Compression | Detailed Notes</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}.container{max-width:900px;margin:0 auto}h1{font-size:1.8rem;background:linear-gradient(135deg,#9b59b6,#c39bd3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}h2{color:#9b59b6;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#9b59b610;border-left:4px solid #9b59b6;border-radius:0 8px 8px 0}h3{color:#c39bd3;font-size:1.05rem;margin:20px 0 8px}h4{color:#d7b2e8;font-size:.95rem;margin:14px 0 6px}p{margin-bottom:10px;font-size:.92rem}ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}li{margin-bottom:6px}.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}.def strong{color:#9b59b6}table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}th,td{padding:10px;border:1px solid #1e1e30;text-align:left}th{background:#1a1a2e;color:#9b59b6;font-weight:600}tr:nth-child(even){background:#0e0e18}.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}.warn strong{color:#ffd93d}.example{background:#0f0f1a;border:1px solid #9b59b640;border-radius:10px;padding:14px;margin:12px 0;font-size:.88rem}.example strong{color:#c39bd3}.formula{background:#1a1020;border:1px solid #9b59b640;border-radius:8px;padding:10px 14px;margin:8px 0;font-family:monospace;font-size:.88rem;color:#dda0dd;text-align:center}code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#c39bd3}
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>📦 Unit 5: Data Compression</h1>
+<p class="sub">Detailed Notes — CSC 319 | 8 Teaching Hours (HIGHEST WEIGHTAGE)</p>
+
+<h2>5.1 Introduction to Data Compression</h2>
+<div class="def"><strong>Data Compression</strong> = reducing the size of data files by modifying, encoding, or converting the bit structure. Also called <strong>bit-rate reduction</strong> or <strong>source coding</strong>.</div>
+
+<h3>Why Compress?</h3>
+<ul>
+<li><strong>Storage</strong>: Uncompressed multimedia needs huge storage (e.g., 640×480 at 8-bit = 300 KB per frame)</li>
+<li><strong>Bandwidth</strong>: Compressed data needs less bandwidth for transmission</li>
+<li><strong>Cost</strong>: Less storage + faster transmission = reduced costs</li>
+</ul>
+
+<h3>Compression Ratio</h3>
+<div class="formula">Compression Ratio = Uncompressed Size / Compressed Size</div>
+<p>E.g., 10 MB → 2 MB = ratio 5:1</p>
+
+<h3>Storage Calculations</h3>
+<ul>
+<li><strong>Text</strong>: characters = (640×480)/(8×8) = 4800; storage = 4800×2 = 9,600 bytes = 9.4 KB</li>
+<li><strong>Vector</strong>: 500 lines × 46 bits/line = 2,875 bytes = 2.8 KB</li>
+<li><strong>Bitmap</strong>: 640×480×1 byte = 307,200 bytes = 300 KB</li>
+</ul>
+
+<h2>5.2 Lossless vs Lossy Compression ⭐⭐</h2>
+<div class="warn"><strong>⚠️ Asked 4 times!</strong> Know both types thoroughly.</div>
+
+<table>
+<tr><th>Feature</th><th>Lossless</th><th>Lossy</th></tr>
+<tr><td>Data Loss</td><td>No loss; original restored perfectly</td><td>Some data/quality permanently lost</td></tr>
+<tr><td>File Quality</td><td>High (original quality)</td><td>Lower (acceptable degradation)</td></tr>
+<tr><td>Compression Ratio</td><td>Lower (typically 2:1 to 3:1)</td><td>Higher (10:1 to 100:1)</td></tr>
+<tr><td>Use Case</td><td>Text, sensitive docs, medical images</td><td>Audio, video, photos for web</td></tr>
+<tr><td>Algorithms</td><td>RLE, Huffman, LZW, Arithmetic</td><td>DCT, DWT, Fractal compression</td></tr>
+<tr><td>File Formats</td><td>PNG, RAW, GIF, BMP, WAV, FLAC</td><td>JPEG, MP3, MP4, GIF, MKV, OGG</td></tr>
+</table>
+
+<h2>5.3 Coding Types Overview</h2>
+<h3>Entropy Coding</h3>
+<ul>
+<li>Regardless of media characteristics</li>
+<li>Data stream treated as simple digital sequence — <strong>semantics ignored</strong></li>
+<li>Only concerned with how info is represented</li>
+</ul>
+
+<h3>Source Coding</h3>
+<ul>
+<li>Takes into account <strong>semantics and characteristics</strong> of data</li>
+<li>Lossy — some info lost (e.g., speech: time domain → frequency domain)</li>
+<li>Examples: DPCM, Delta Modulation, FFT, DFT, Sub-band coding</li>
+</ul>
+
+<h3>Hybrid Coding</h3>
+<ul>
+<li>Combines both source coding + entropy coding</li>
+<li>Enhances compression ratio while preserving quality</li>
+<li>Examples: MPEG, JPEG, H.261, DVI</li>
+</ul>
+
+<h2>5.4 Major Steps of Data Compression</h2>
+<ol>
+<li><strong>Preparation</strong> — A/D conversion; image divided into blocks (4×4 or 8×8)</li>
+<li><strong>Processing</strong> — Time domain → frequency domain (DCT)</li>
+<li><strong>Quantization</strong> — Define discrete levels; reduce precision</li>
+<li><strong>Entropy Encoding</strong> — Lossless compression (RLE or Huffman) + error correction</li>
+</ol>
+
+<h2>5.5 Run Length Encoding (RLE) ⭐</h2>
+<div class="def"><strong>RLE</strong> = simplest compression; replace consecutive repeating symbols by one occurrence + count. Does NOT need to know frequency of symbols.</div>
+
+<div class="example">
+<strong>Example 1:</strong><br>
+Input: AAABBCCCCDD<br>
+Encoded: A3B2C4D2<br><br>
+<strong>Example 2:</strong><br>
+Input: AABCCD → A02B01C02D01 (can INCREASE size for non-repeating data!)<br>
+Input: XYZ → X01Y01Z01 (larger than original)
+</div>
+
+<h3>Drawbacks of RLE:</h3>
+<ul>
+<li>Not effective for random/complex data — may increase file size</li>
+<li>Not flexible — only handles consecutive runs, no complex patterns</li>
+</ul>
+
+<h2>5.6 Huffman Coding ⭐⭐⭐ (MOST IMPORTANT TOPIC)</h2>
+<div class="warn"><strong>⚠️ Asked in 5/6 papers!</strong> You MUST be able to build Huffman trees and calculate space saved.</div>
+
+<div class="def"><strong>Huffman Coding</strong> = lossless compression using <strong>variable-length codes</strong>. Frequently occurring characters get <strong>shorter codes</strong>; rare characters get longer codes. Based on <strong>prefix rule</strong> (no code is prefix of another).</div>
+
+<h3>Building Huffman Tree:</h3>
+<ol>
+<li><strong>Step 1:</strong> Create leaf node for each character with its frequency</li>
+<li><strong>Step 2:</strong> Sort all nodes by frequency (ascending)</li>
+<li><strong>Step 3:</strong> Take two smallest → create new internal node with sum of frequencies. First = left child, second = right child</li>
+<li><strong>Step 4:</strong> Repeat steps 2-3 until single tree remains</li>
+</ol>
+
+<h3>Assigning Codes:</h3>
+<ul>
+<li>Traverse tree: left branch = 0, right branch = 1</li>
+<li>Code for each character = path from root to leaf</li>
+</ul>
+
+<div class="example">
+<strong>Example 1:</strong> Characters: A(3), T(7), E(10), O(5)<br><br>
+Sorted: A(3), O(5), T(7), E(10)<br><br>
+Step 1: Combine A(3)+O(5) = AO(8)<br>
+Step 2: Sort: T(7), AO(8), E(10)<br>
+Step 3: Combine T(7)+AO(8) = TAO(15)<br>
+Step 4: Combine E(10)+TAO(15) = Root(25)<br><br>
+Codes: E=0, T=10, A=110, O=111<br><br>
+<strong>Before Huffman:</strong> each needs 2 bits (4 chars = 2²)<br>
+Bits = 3×2 + 5×2 + 7×2 + 10×2 = <strong>50 bits</strong><br><br>
+<strong>After Huffman:</strong><br>
+Bits = 3×3 + 5×3 + 7×2 + 10×1 = 9+15+14+10 = <strong>48 bits</strong><br><br>
+<strong>Space saved = ((50-48)/50) × 100% = 4%</strong>
+</div>
+
+<div class="example">
+<strong>Example 2:</strong> 6 characters with frequencies: 5, 9, 12, 13, 16, 45<br><br>
+Code length needed = 3 bits (2³ = 8 ≥ 6)<br>
+Before: 5×3 + 9×3 + 12×3 + 13×3 + 16×3 + 45×3 = <strong>300 bits</strong><br>
+After: 5×5 + 9×5 + 12×4 + 13×3 + 16×2 + 45×1 = 25+45+48+39+32+45 = <strong>234 bits</strong><br>
+<strong>Space saved = ((300-234)/300) × 100% = 22%</strong>
+</div>
+
+<h2>5.7 LZW (Lempel-Ziv-Welch) Compression</h2>
+<div class="def"><strong>LZW</strong> = lossless compression by building dictionary of previously seen strings. Introduced 1984.</div>
+
+<h3>Algorithm (Pseudocode):</h3>
+<div class="example">
+<pre>Initialize table with single character strings
+P = first input character
+WHILE not end of input stream
+    C = next input character
+    IF P + C is in the string table
+        P = P + C
+    ELSE
+        output the code for P
+        add P + C to the string table
+        P = C
+END WHILE
+output code for P</pre>
+</div>
+
+<h2>5.8 Arithmetic Coding</h2>
+<ul>
+<li>Entropy encoding for lossless compression</li>
+<li>Yields a <strong>single code word</strong> for each encoded string</li>
+<li>Divide range [0, 1] into segments based on character probabilities</li>
+<li>Each character narrows the range further</li>
+</ul>
+
+<h2>5.9 JPEG Compression ⭐⭐⭐ (CRITICAL)</h2>
+<div class="warn"><strong>⚠️ Asked in 5/6 papers!</strong> Know all 6 steps.</div>
+
+<div class="def"><strong>JPEG</strong> = lossy image compression by Joint Photographic Experts Group. Uses <strong>DCT</strong> (Discrete Cosine Transform). Achieves ~20:1 compression. Significant because MPEG is just JPEG applied to each frame.</div>
+
+<h3>JPEG Requirements:</h3>
+<ul>
+<li>Independent of image size and pixel aspect ratio</li>
+<li>Color representation itself should be independent</li>
+<li>State-of-art compression & quality</li>
+<li>Must be usable in software on standard processors</li>
+</ul>
+
+<h3>6 Steps of JPEG Compression:</h3>
+
+<h4>Step 1: Block Preparation</h4>
+<ul>
+<li>Input: e.g., 640×480 RGB image, 24 bits/pixel</li>
+<li>Calculate luminance (Y) and chrominance (I, Q) using YIQ model:
+<div class="formula">Y = 0.30R + 0.59G + 0.11B<br>I = 0.60R – 0.28G – 0.32B<br>Q = 0.21R – 0.52G + 0.31B</div></li>
+<li>For PAL: use YUV model</li>
+<li>Construct separate matrices for Y, I, Q</li>
+<li>Average I and Q in 4-pixel blocks → reduce to 320×240 (data compressed ×2)</li>
+<li>Subtract 128 from each element (center at 0)</li>
+<li>Divide each matrix into <strong>8×8 blocks</strong> (Y = 4800 blocks; I, Q = 1200 blocks each)</li>
+</ul>
+
+<h4>Step 2: Discrete Cosine Transform (DCT)</h4>
+<ul>
+<li>Applied to EACH of the 7200 blocks separately</li>
+<li>Output: 8×8 matrix of DCT coefficients</li>
+<li>DCT(0,0) = average value of block (DC component)</li>
+<li>Maps values from time domain → frequency domain (like DFT)</li>
+</ul>
+
+<h4>Step 3: Quantization</h4>
+<ul>
+<li>Less important DCT coefficients wiped out</li>
+<li>Each coefficient divided by a weight from quantization table</li>
+<li>If all weights = 1 → no change; larger weights → more data removed</li>
+<li>THIS IS THE LOSSY STEP</li>
+<li>Dequantization: R<sub>vu</sub> = Sq<sub>vu</sub> × Q<sub>vu</sub></li>
+</ul>
+
+<h4>Step 4: Differential Quantization</h4>
+<ul>
+<li>Replace DC component (0,0) with difference from previous block's DC</li>
+<li>DC values change slowly → differences are small</li>
+<li>DC component = average of block; AC components = all other coefficients</li>
+</ul>
+
+<h4>Step 5: Run Length Encoding</h4>
+<ul>
+<li>Linearize 64 elements using <strong>zigzag scanning</strong> pattern</li>
+<li>Zigzag concentrates zeros together</li>
+<li>Apply RLE to compressed list</li>
+</ul>
+
+<h4>Step 6: Statistical/Huffman Encoding</h4>
+<ul>
+<li>Huffman encode the numbers — common numbers get shorter codes</li>
+<li>Final output achieves ~<strong>20:1 or better</strong> compression</li>
+</ul>
+
+<h3>JPEG Modes:</h3>
+<ol>
+<li><strong>Lossy Sequential DCT (Baseline)</strong> — must be supported by every decoder; 8×8 blocks, sequential part-by-part</li>
+<li><strong>Expanded/Progressive DCT</strong> — quick low-res first, progressively refined; useful for slow connections; uses spectral selection + successive approximation</li>
+<li><strong>Lossless Mode</strong> — single pixels as data units, ~2:1 compression, uses prediction (neighbors A, B, C)</li>
+<li><strong>Hierarchical Mode</strong> — images at different resolutions; reduces full resolution step-by-step</li>
+</ol>
+
+<h2>5.10 MPEG Compression ⭐⭐</h2>
+<div class="def"><strong>MPEG</strong> = standard for video+audio compression by Motion Picture Expert Group. Max data rate: 1,856,000 bits/sec. Audio: 32-448 Kbits/sec.</div>
+
+<h3>MPEG removes two types of redundancy:</h3>
+<ol>
+<li><strong>Spatial Redundancy</strong> — pixel values correlated with neighbors within same frame → removed by <strong>DCT</strong></li>
+<li><strong>Temporal Redundancy</strong> — same pixel values across frames → removed by <strong>motion compensation</strong></li>
+</ol>
+
+<h3>Three Frame Types:</h3>
+<table>
+<tr><th>Frame</th><th>Description</th><th>Compression</th></tr>
+<tr><td><strong>I-frame</strong> (Intra-coded)</td><td>Encoded independently (like JPEG for each frame). No reference to other frames.</td><td>Lowest compression; must appear at regular intervals (GOP)</td></tr>
+<tr><td><strong>P-frame</strong> (Predictive)</td><td>Encoded relative to preceding I or P frame. Uses motion estimation + compensation.</td><td>Higher compression than I-frame</td></tr>
+<tr><td><strong>B-frame</strong> (Bidirectional)</td><td>Predicted from BOTH past AND future frames. Best for fast-moving objects.</td><td>Highest compression; does not propagate errors</td></tr>
+</table>
+
+<h3>MPEG Compression Steps:</h3>
+<ol>
+<li><strong>Reduction of Resolution</strong> — RGB → YUV; chrominance subsampled (4:2:2 or 4:2:0)</li>
+<li><strong>Motion Estimation</strong> — find differences between successive frames</li>
+<li><strong>Motion Compensation</strong> — use motion vectors to reduce file size</li>
+<li><strong>DCT</strong> — transform 8×8 or 16×16 blocks to frequency domain</li>
+<li><strong>Quantization</strong> — reduce precision of DCT coefficients</li>
+<li><strong>Entropy Encoding</strong> — Huffman/arithmetic coding</li>
+</ol>
+
+<h3>JPEG vs MPEG:</h3>
+<table>
+<tr><th>JPEG</th><th>MPEG</th></tr>
+<tr><td>Image compression only</td><td>Video + audio compression</td></tr>
+<tr><td>Single frame processing</td><td>Multi-frame processing (I, P, B frames)</td></tr>
+<tr><td>No temporal compression</td><td>Removes temporal redundancy</td></tr>
+<tr><td>Simpler processing</td><td>Complex (motion estimation/compensation)</td></tr>
+<tr><td>~20:1 compression</td><td>Much higher compression ratios</td></tr>
+</table>
+
+<div style="text-align:center;padding:30px;color:#444;font-size:.8rem">Unit 5 Detailed Notes — Source: MM_Unit 5.pdf</div>
+</div>
+</body>
+</html>

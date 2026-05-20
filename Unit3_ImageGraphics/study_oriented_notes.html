@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Image and Graphics | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#2a0a1a,#1a0a2e);border-radius:16px;margin-bottom:30px;border:1px solid #ec489920}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#f472b6,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#db2777,#9333ea);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#f472b6;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#f472b610,transparent);border-left:4px solid #f472b6;border-radius:0 10px 10px 0}
+h3{color:#f9a8d4;font-size:1.02rem;margin:18px 0 10px}
+h4{color:#fbcfe8;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#1a0a15,#150a1a);border:1px solid #db277740;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#f9a8d4}
+.mnemonic .label{color:#f472b6;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#f472b6}
+.formula{background:#1a0a15;border:1px solid #db277740;border-radius:8px;padding:12px 16px;margin:10px 0;font-family:monospace;font-size:.88rem;color:#f9a8d4}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a0a15;color:#f472b6;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#db277730;color:#f9a8d4;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#f9a8d4;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#150a15,#0a101a);border:1px solid #ec489940;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#f472b6;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#f9a8d4}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#f472b6}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🖼️ Unit 3: Image and Graphics</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ BITMAP vs VECTOR • FORMAT MASTERY • EXAM READY</span>
+</div>
+
+<!-- 3.1 DIGITAL IMAGE REPRESENTATION -->
+<h2>3.1 Digital Image Representation ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="def">
+A <strong>digital image</strong> is a 2D array of pixels (picture elements), where each pixel stores color information. Images are classified by how they store and represent visual data.
+</div>
+
+<h3>Two Types of Digital Images</h3>
+
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>Bitmap = "B"it by bit, dot by dot</strong> (pixel grid) | <strong>Vector = "V"ery scalable</strong> (mathematical formulas)
+</div>
+
+<table>
+<tr><th>Feature</th><th>Bitmap (Raster)</th><th>Vector</th></tr>
+<tr><td><strong>Structure</strong></td><td>Grid of pixels</td><td>Mathematical equations (points, lines, curves)</td></tr>
+<tr><td><strong>Scaling</strong></td><td>Loses quality when enlarged (pixelation)</td><td>Infinitely scalable, no quality loss</td></tr>
+<tr><td><strong>File Size</strong></td><td>Large (every pixel stored)</td><td>Small (only formulas stored)</td></tr>
+<tr><td><strong>Editing</strong></td><td>Edit individual pixels</td><td>Edit shapes, paths, curves</td></tr>
+<tr><td><strong>Use Cases</strong></td><td>Photos, complex images</td><td>Logos, icons, illustrations</td></tr>
+<tr><td><strong>Formats</strong></td><td>BMP, JPEG, PNG, GIF, TIFF</td><td>SVG, AI, EPS, CDR</td></tr>
+<tr><td><strong>Software</strong></td><td>Photoshop, GIMP</td><td>Illustrator, CorelDRAW, Inkscape</td></tr>
+<tr><td><strong>Resolution</strong></td><td>Resolution-dependent</td><td>Resolution-independent</td></tr>
+</table>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"Explain the advantages and disadvantages of bitmap over vector image." (5 marks)</strong> — This is a confirmed exam question! Use the table above format.
+</div>
+
+<h3>Image Properties</h3>
+<ul>
+<li><strong>Resolution</strong>: Number of pixels (e.g., 1920×1080 = Full HD, 3840×2160 = 4K)</li>
+<li><strong>Color Depth</strong>: Bits per pixel — 1-bit (B/W), 8-bit (256 colors), 24-bit (16.7M colors, "True Color")</li>
+<li><strong>Aspect Ratio</strong>: Width:Height ratio (4:3, 16:9, 1:1)</li>
+</ul>
+
+<div class="formula">
+<strong>📐 Image File Size Formula:</strong><br><br>
+File Size = Width × Height × Color Depth ÷ 8 (bytes)<br><br>
+Example: 1024×768 image, 24-bit color:<br>
+= 1024 × 768 × 24 ÷ 8 = <strong>2,359,296 bytes ≈ 2.25 MB</strong> (uncompressed)
+</div>
+
+<!-- 3.2 IMAGE FORMATS -->
+<h2>3.2 Image and Graphics Formats ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<table>
+<tr><th>Format</th><th>Full Form</th><th>Type</th><th>Key Feature</th><th>Best For</th></tr>
+<tr><td><strong>BMP</strong></td><td>Bitmap</td><td>Raster</td><td>Uncompressed, large files</td><td>Windows system images</td></tr>
+<tr><td><strong>JPEG</strong></td><td>Joint Photographic Experts Group</td><td>Raster</td><td>Lossy compression, small files</td><td>Photographs, web images</td></tr>
+<tr><td><strong>PNG</strong></td><td>Portable Network Graphics</td><td>Raster</td><td>Lossless compression + transparency</td><td>Web graphics with transparency</td></tr>
+<tr><td><strong>GIF</strong></td><td>Graphics Interchange Format</td><td>Raster</td><td>256 colors max, supports animation</td><td>Simple animations, icons</td></tr>
+<tr><td><strong>TIFF</strong></td><td>Tagged Image File Format</td><td>Raster</td><td>High quality, large files</td><td>Professional printing</td></tr>
+<tr><td><strong>SVG</strong></td><td>Scalable Vector Graphics</td><td>Vector</td><td>XML-based, infinitely scalable</td><td>Web icons, logos</td></tr>
+<tr><td><strong>EPS</strong></td><td>Encapsulated PostScript</td><td>Vector</td><td>Print-ready vector format</td><td>Professional graphics</td></tr>
+</table>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Remember Formats</span>
+<strong>"JPEG = Just Photos, Excellent for General use"</strong><br>
+<strong>"PNG = Perfectly Nice Graphics (with transparency)"</strong><br>
+<strong>"GIF = Graphics In Frames (animation)"</strong><br>
+<strong>"BMP = Big Memory Picture"</strong>
+</div>
+
+<div class="real-world">
+<span class="label">Real-World Choice</span>
+<ul>
+<li><strong>Instagram photos</strong> = JPEG (small file, good enough quality)</li>
+<li><strong>Logo on website</strong> = SVG or PNG (scalable, transparent background)</li>
+<li><strong>Animated emoji</strong> = GIF (supports frame animation)</li>
+<li><strong>Magazine print</strong> = TIFF (highest quality, no compression artifacts)</li>
+</ul>
+</div>
+
+<!-- 3.3 IMAGE SYNTHESIS, ANALYSIS, TRANSMISSION -->
+<h2>3.3 Image Processing: Synthesis, Analysis & Transmission ⭐ <span class="marks">5-10 marks</span></h2>
+
+<h3>Computer Image Processing</h3>
+<div class="def">
+<strong>Image Processing</strong> = manipulating images using computers to enhance, analyze, or extract information. Three main categories: <strong>Synthesis</strong> (creation), <strong>Analysis</strong> (understanding), and <strong>Transmission</strong> (sending).
+</div>
+
+<h3>A. Image Synthesis (Creation)</h3>
+<ul>
+<li>Creating images from scratch using computers</li>
+<li><strong>Computer Graphics</strong> — rendering 3D scenes, ray tracing, rasterization</li>
+<li>Operations: transformation, projection, clipping, shading, texture mapping</li>
+<li>Tools: OpenGL, DirectX, Blender, Maya</li>
+</ul>
+
+<h3>B. Interactive Graphics Systems Framework</h3>
+<ul>
+<li><strong>Input Devices</strong>: Mouse, Graphics Tablet, Light Pen, Touch Screen, Scanner</li>
+<li><strong>Processing</strong>: CPU + GPU for rendering, transformation, filtering</li>
+<li><strong>Output Devices</strong>: Monitor (CRT/LCD/OLED), Printer, Projector</li>
+</ul>
+
+<h3>C. Image Analysis</h3>
+<p>Extracting meaningful information from images:</p>
+<ul>
+<li><strong>Edge Detection</strong> — finding boundaries of objects</li>
+<li><strong>Segmentation</strong> — dividing image into meaningful regions</li>
+<li><strong>Feature Extraction</strong> — identifying patterns, corners, textures</li>
+<li><strong>Object Recognition</strong> — identifying what objects are in the image</li>
+</ul>
+
+<h3>Image Recognition Steps</h3>
+<div class="mnemonic">
+<span class="label">Mnemonic — Recognition Steps</span>
+<strong>"ASEFIC"</strong> — <strong>A</strong>cquire → <strong>S</strong>egment → <strong>E</strong>xtract features → <strong>F</strong>eature matching → <strong>I</strong>dentify → <strong>C</strong>lassify
+</div>
+
+<ol>
+<li><strong>Image Acquisition</strong> — capture image using camera/scanner</li>
+<li><strong>Pre-processing</strong> — noise removal, enhancement, filtering</li>
+<li><strong>Segmentation</strong> — separate objects from background</li>
+<li><strong>Feature Extraction</strong> — identify distinguishing characteristics</li>
+<li><strong>Classification/Recognition</strong> — match features to known patterns</li>
+</ol>
+
+<div class="real-world">
+<span class="label">Real-World</span>
+<strong>Google Lens</strong> uses this exact pipeline: captures image → preprocesses → segments objects → extracts features → matches against its database → identifies the object and provides information.
+</div>
+
+<h3>D. Image Transmission</h3>
+<ul>
+<li>Sending images across networks efficiently</li>
+<li>Challenges: bandwidth, latency, compression quality tradeoff</li>
+<li>Methods: Progressive transmission (low quality first, then refine), Lossless vs Lossy compression</li>
+<li>Formats for web: JPEG (lossy, small), PNG (lossless, transparency), WebP (modern, best of both)</li>
+</ul>
+
+<!-- QUALITY vs FILE SIZE -->
+<h2>3.4 Quality vs File Size Tradeoff ⭐ <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Question</span>
+<strong>"Compare quality with file size." (5 marks)</strong> — This is from the model question!
+</div>
+
+<table>
+<tr><th>Factor</th><th>Higher Quality</th><th>Smaller File Size</th></tr>
+<tr><td>Resolution</td><td>More pixels → sharper</td><td>Fewer pixels → blurry when enlarged</td></tr>
+<tr><td>Color Depth</td><td>More bits → accurate colors</td><td>Fewer bits → limited palette</td></tr>
+<tr><td>Compression</td><td>None/lossless → large</td><td>Lossy → small but artifacts</td></tr>
+<tr><td>Sampling Rate (audio)</td><td>Higher → accurate</td><td>Lower → less detailed</td></tr>
+</table>
+
+<p><strong>The Tradeoff:</strong> Higher quality always means larger file size. The goal is to find the optimal balance based on application needs. Web images use JPEG compression; medical imaging uses lossless TIFF.</p>
+
+<!-- PREDICTED QUESTIONS -->
+<h2>3.5 Predicted Questions & Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Explain advantages and disadvantages of bitmap over vector" (5 marks)</h4>
+<p>✅ Use comparison table. 5+ points. Cover: scaling, file size, editing, use cases, resolution dependency.</p>
+
+<h4>Q2: "Compare quality with file size" (5 marks)</h4>
+<p>✅ Discuss resolution, color depth, compression tradeoffs. Give specific format examples.</p>
+
+<h4>Q3: "Explain image recognition steps" (5 marks)</h4>
+<p>✅ List 5 steps with brief explanation: Acquire → Preprocess → Segment → Extract → Classify.</p>
+
+<h4>Q4: "Explain different image formats" (5 marks)</h4>
+<p>✅ Table with format name, type, key feature, best use. Cover at least BMP, JPEG, PNG, GIF, TIFF.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall</span>
+<ul>
+<li><strong>Bitmap</strong> = pixel grid, resolution-dependent, large files (photos)</li>
+<li><strong>Vector</strong> = math formulas, infinitely scalable, small files (logos)</li>
+<li><strong>JPEG</strong> = lossy, photos | <strong>PNG</strong> = lossless + transparency | <strong>GIF</strong> = animation, 256 colors</li>
+<li><strong>Image Size</strong> = W × H × Color Depth ÷ 8 bytes</li>
+<li><strong>Recognition</strong>: Acquire → Preprocess → Segment → Extract → Classify</li>
+<li><strong>Color Depth</strong>: 1-bit = B/W, 8-bit = 256 colors, 24-bit = 16.7M (True Color)</li>
+</ul>
+</div>
+
+<footer>
+Unit 3 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with format comparisons, real-world examples & exam strategies
+</footer>
+</div>
+</body>
+</html>

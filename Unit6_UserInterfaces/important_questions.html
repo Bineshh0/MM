@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — User Interfaces | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1rem;margin:16px 0 8px}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:10px;margin:8px 0;font-size:.82rem}
+.warn strong{color:#ffd93d}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 6: User Interfaces — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Board + Pre-Board Analysis</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ BOARD EXAM — 5 MARKS</span><br>
+<strong>Q1: Discuss the User Interface design. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+User Interface (UI) design refers to the process of designing interfaces that are easy to use, effective, and enjoyable. In multimedia systems, UI design is critical because multiple media types must be integrated seamlessly.
+
+<strong>Key principles of UI design:</strong>
+<ol>
+<li><strong>Consistency:</strong> The interface should behave predictably. Same buttons should perform the same actions throughout. Consistent colors, fonts, and layouts help users build mental models.</li>
+<li><strong>Simplicity:</strong> The design should minimize complexity. Users should accomplish tasks with minimum steps. Avoid cluttering the screen with unnecessary elements.</li>
+<li><strong>Feedback:</strong> The system must always inform users about outcomes of their actions — loading bars, success messages, error notifications, audio cues.</li>
+<li><strong>User Control:</strong> Users should have control over their experience — ability to undo mistakes, go back, skip content, and customize settings.</li>
+<li><strong>Accessibility:</strong> Design for all users, including those with disabilities — captions for videos, alt-text for images, keyboard navigation, high contrast modes.</li>
+</ol>
+
+<strong>Multimedia-Specific UI Considerations:</strong>
+<ul>
+<li>Media player controls (play, pause, stop, seek, volume) must be immediately recognizable</li>
+<li>Timeline visualization for editing audio/video</li>
+<li>Thumbnail previews for content browsing</li>
+<li>Responsive design supporting both touch and mouse interaction</li>
+<li>Smooth transitions and micro-interactions for a polished experience</li>
+</ul>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ PRE-BOARD — 5+5=10 MARKS</span><br>
+<strong>Q2: What are the general design issues in user interface? Discuss the design criteria for multimedia user interface with example. (5+5=10 marks)</strong>
+</div>
+<div class="ans">
+<strong>Part A — General Design Issues (5 marks):</strong>
+<ol>
+<li><strong>Architectural Issues:</strong> Separation of UI from application logic. UI components should communicate with backend through well-defined interfaces. This allows updating UI without changing core functionality.</li>
+<li><strong>Information Characteristics:</strong> Understanding the nature of data (temporal, spatial, textual, multimedia) to choose appropriate presentation methods.</li>
+<li><strong>Presentation Function:</strong> The layer that maps raw data to visual/auditory output — choosing charts vs tables, video vs text, audio vs visual alerts.</li>
+<li><strong>Presentation Design Knowledge:</strong> Applying principles like visual hierarchy, color theory, Gestalt principles (proximity, similarity, closure, continuity).</li>
+<li><strong>Effective HCI:</strong> Ensuring the interface supports consistency, learnability, feedback, user control, error prevention, and accessibility.</li>
+</ol>
+
+<strong>Part B — Design Criteria for Multimedia UI (5 marks):</strong>
+<ol>
+<li><strong>Media Synchronization:</strong> Audio and video must be perfectly synchronized. Example: In a video player, lip movements must match the audio track.</li>
+<li><strong>Real-time Response:</strong> The UI must respond to user actions without delay. Example: When a user clicks pause, the video must stop immediately, not after a 2-second delay.</li>
+<li><strong>Multi-format Support:</strong> Handle various file formats transparently. Example: A media player should play MP3, WAV, FLAC, OGG without requiring the user to install codecs separately.</li>
+<li><strong>Progressive Disclosure:</strong> Show basic controls initially, reveal advanced options when needed. Example: A video editor shows play/pause/trim initially; clicking "Advanced" reveals color grading and effects panels.</li>
+<li><strong>Accessibility:</strong> Example: YouTube provides closed captions (CC) for hearing-impaired users, keyboard shortcuts for navigation, and adjustable playback speed.</li>
+</ol>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">PREDICTED — 5 MARKS</span><br>
+<strong>Q3: Explain the role of audio and video at the user interface. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Audio and video are integral components of modern multimedia user interfaces:
+
+<strong>Role of Audio at UI:</strong>
+<ul>
+<li><strong>Notification/Alert sounds:</strong> Inform users of events (e.g., new message tone, error beep)</li>
+<li><strong>Voice commands:</strong> Speech recognition enables hands-free interaction (e.g., Siri, Google Assistant)</li>
+<li><strong>Audio feedback:</strong> Button click sounds provide confirmation of actions</li>
+<li><strong>Background music:</strong> Creates atmosphere in games and presentations</li>
+<li><strong>Text-to-Speech:</strong> Assists visually impaired users by reading screen content</li>
+</ul>
+
+<strong>Role of Video at UI:</strong>
+<ul>
+<li><strong>Video playback:</strong> Embedded players with standard controls for content consumption</li>
+<li><strong>Video conferencing:</strong> Real-time face-to-face communication (e.g., Zoom, Teams)</li>
+<li><strong>Tutorial videos:</strong> Embedded help and onboarding content</li>
+<li><strong>Video previews:</strong> Hover-to-preview functionality for content browsing</li>
+<li><strong>Picture-in-Picture:</strong> Multitasking with a floating video window</li>
+</ul>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+<span class="tag">PREDICTED — 5 MARKS</span><br>
+<strong>Q4: What is user-friendliness? Explain the role of dialogue boxes in UI design. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<strong>User-friendliness</strong> means the system is easy to use, easy to learn, and creates a pleasant experience. It is the primary goal in multimedia UI design because complex media can overwhelm users without proper organization.
+
+<strong>Key aspects:</strong> Clear instructions, intuitive navigation, progressive disclosure, consistent design, responsive feedback, and customization options.
+
+<strong>Dialogue Boxes:</strong> Popup windows that request user input or confirmation.
+<ul>
+<li><strong>Modal Dialogues:</strong> Block interaction with the main window until addressed. Used for critical decisions. Example: "Do you want to save changes before closing?" with Save/Don't Save/Cancel buttons.</li>
+<li><strong>Modeless Dialogues:</strong> Allow interaction with the main window while open. Used for ongoing tasks. Example: Find & Replace dialogue — user can search and continue editing simultaneously.</li>
+</ul>
+<strong>Design Principles:</strong> Clear title, concise text, clearly labeled buttons (avoid generic OK/Cancel), default button for common action, Escape key to close, keyboard shortcuts.
+</div>
+
+<!-- Q5 -->
+<div class="q">
+<span class="tag">PREDICTED — 5 MARKS</span><br>
+<strong>Q5: Explain the classification of software for multimedia systems. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Software for multimedia systems is classified into:
+
+<strong>1. System Software:</strong>
+<ul>
+<li><strong>Operating System:</strong> Manages hardware resources, memory, scheduling (Windows, macOS, Linux)</li>
+<li><strong>Device Drivers:</strong> Interface with multimedia hardware (sound card drivers, GPU drivers)</li>
+<li><strong>Multimedia APIs:</strong> Standardized interfaces for accessing hardware (DirectX, OpenGL, CoreAudio)</li>
+<li><strong>Codec Libraries:</strong> Encode/decode media (FFmpeg for video, LAME for MP3)</li>
+</ul>
+
+<strong>2. Application Software:</strong>
+<ul>
+<li><strong>Media Players:</strong> VLC, Windows Media Player — playback of audio/video files</li>
+<li><strong>Media Editors:</strong> Adobe Premiere (video), Audacity (audio), Photoshop (images)</li>
+<li><strong>Communication Tools:</strong> Zoom, Teams — real-time audio/video communication</li>
+<li><strong>Content Creation:</strong> OBS Studio, Canva — create multimedia content</li>
+<li><strong>Web Browsers:</strong> Render multimedia web content using HTML5 media elements</li>
+</ul>
+</div>
+
+<div class="warn">
+<strong>⚠️ Other Possible Questions:</strong>
+<ul>
+<li>Explain effective HCI principles for multimedia systems.</li>
+<li>What are the architectural issues in multimedia UI design?</li>
+<li>Discuss the presentation function in UI design.</li>
+<li>What are the design-specific criteria for multimedia interfaces?</li>
+</ul>
+</div>
+
+<footer>
+Unit 6 Important Questions — Multimedia Computing (CSC 319)<br>
+Based on Board Exam, Pre-Board, and Model Question Analysis
+</footer>
+</div>
+</body>
+</html>

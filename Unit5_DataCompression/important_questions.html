@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Important Questions</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.7;padding:20px}.c{max-width:850px;margin:0 auto}h1{font-size:1.5rem;color:#9b59b6;text-align:center;margin-bottom:20px}h2{color:#c39bd3;font-size:1rem;margin:14px 0 8px}.q{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:12px;margin:8px 0;font-size:.88rem}.q b{color:#c39bd3}.tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:.65rem;font-weight:600;margin-left:4px}.cr{background:#ff444420;color:#ff6666;border:1px solid #ff4444}.hi{background:#ffd93d20;color:#ffd93d;border:1px solid #ffd93d}.md{background:#4d96ff20;color:#4d96ff;border:1px solid #4d96ff}</style>
+</head>
+<body>
+<div class="c">
+<h1>🎯 Unit 5: Important Questions</h1>
+<p style="text-align:center;color:#888;font-size:.8rem;margin-bottom:20px">HIGHEST WEIGHTAGE UNIT — 8 Teaching Hours</p>
+
+<h2>10-Mark Questions</h2>
+<div class="q"><b>Q1. Apply Huffman coding for the given characters and frequencies. Build the tree, derive codes, and calculate percentage of space saved.</b> <span class="tag cr">CRITICAL — 5 times</span><br>→ Step-by-step tree building + bits before (fixed length) vs bits after (variable length) + percentage</div>
+<div class="q"><b>Q2. Explain the JPEG compression process in detail with all steps.</b> <span class="tag cr">CRITICAL — 5 times</span><br>→ 6 steps: Block Prep → DCT → Quantization → Differential Quantization → RLE (zigzag) → Huffman</div>
+
+<h2>5-Mark Questions</h2>
+<div class="q"><b>Q3. Differentiate lossless and lossy compression with examples.</b> <span class="tag cr">CRITICAL — 4 times</span><br>→ Table: data loss, quality, ratio, algorithms, file formats</div>
+<div class="q"><b>Q4. Explain MPEG compression process. What are I, P, and B frames?</b> <span class="tag hi">HIGH — 3 times</span><br>→ Spatial + temporal redundancy removal + 3 frame types + GOP</div>
+<div class="q"><b>Q5. Differentiate JPEG and MPEG.</b> <span class="tag hi">HIGH — 3 times</span><br>→ Image vs video, single vs multi-frame, temporal compression etc.</div>
+<div class="q"><b>Q6. Explain Run Length Encoding with example.</b> <span class="tag hi">HIGH — 3 times</span><br>→ Concept + example + drawbacks (can increase size)</div>
+<div class="q"><b>Q7. What is arithmetic encoding? Explain briefly.</b> <span class="tag md">MEDIUM — 2 times</span><br>→ Single codeword per string, divide [0,1] by character probabilities</div>
+<div class="q"><b>Q8. Explain the major steps of data compression.</b> <span class="tag md">MEDIUM — 2 times</span><br>→ Preparation → Processing → Quantization → Entropy Encoding</div>
+<div class="q"><b>Q9. What is Lossy Sequential DCT-Based JPEG mode? Explain Expanded/Progressive mode.</b> <span class="tag md">MEDIUM — 2 times</span><br>→ Baseline: 8×8, sequential | Progressive: rough→refined, spectral selection + successive approximation</div>
+
+<h2>Common Numerical Questions</h2>
+<div class="q" style="border-left:3px solid #ff4444">
+<b>Huffman Example 1:</b> A(3), O(5), T(7), E(10)<br>
+Before: 50 bits | After: 48 bits | Saved: 4%<br><br>
+<b>Huffman Example 2:</b> 6 chars (5,9,12,13,16,45)<br>
+Before: 300 bits | After: 234 bits | Saved: 22%<br><br>
+<b>Practice:</b> A(15), B(10), C(1), D(13), E(4), F(12), G(3)<br>
+<b>Practice:</b> A(15), B(9), C(6), D(10), E(2), F(3), G(1)<br>
+<b>Practice (Probability):</b> A(0.06), B(0.48), C(0.02), D(0.20), E(0.24)
+</div>
+
+<h2>Papers Where Unit 5 Appeared</h2>
+<div class="q" style="font-size:.82rem">
+• <b>Mid 2023</b>: Q12 (lossless vs lossy), Q13 (Huffman coding)<br>
+• <b>Mid 2024</b>: Q12 (Lossy Sequential DCT mode), Q13 (Huffman coding)<br>
+• <b>Pre-Board 2023</b>: Q12 (JPEG process), Q13 (Huffman + RLE + Arithmetic)<br>
+• <b>Pre-Board 2024</b>: Q12 (JPEG quantization step), Q13 (Huffman + lossless vs lossy)<br>
+• <b>Board 2080</b>: Q12 (JPEG process), Q13 (Huffman + RLE + major steps)<br>
+• <b>Board 2081</b>: Q12 (MPEG I/P/B frames), Q13 (lossless vs lossy + JPEG vs MPEG)
+</div>
+</div>
+</body>
+</html>

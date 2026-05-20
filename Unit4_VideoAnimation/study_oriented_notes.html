@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Video and Animation | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#1a1a0a,#2a1a0a);border-radius:16px;margin-bottom:30px;border:1px solid #f59e0b20}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#fbbf24,#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#d97706,#ea580c);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#fbbf24;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#fbbf2410,transparent);border-left:4px solid #fbbf24;border-radius:0 10px 10px 0}
+h3{color:#fcd34d;font-size:1.02rem;margin:18px 0 10px}
+h4{color:#fde68a;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#1a1508,#1a1210);border:1px solid #d9770640;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#fcd34d}
+.mnemonic .label{color:#fbbf24;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a0a0a,#1a0f0a);border:1px solid #ef444440;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fca5a5}
+.exam-tip .label{color:#ef4444;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#fbbf24}
+.formula{background:#1a1508;border:1px solid #d9770640;border-radius:8px;padding:12px 16px;margin:10px 0;font-family:monospace;font-size:.88rem;color:#fcd34d}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1508;color:#fbbf24;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#d9770630;color:#fcd34d;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#fcd34d;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#151008,#100a1a);border:1px solid #fbbf2440;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#fbbf24;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#fcd34d}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#fbbf24}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🎬 Unit 4: Video and Animation</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ VIDEO FORMATS • ANIMATION CONTROL • EXAM FOCUSED</span>
+</div>
+
+<!-- 4.1 VIDEO SIGNAL REPRESENTATION -->
+<h2>4.1 Video Signal Representation ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="def">
+<strong>Video</strong> = a sequence of still images (frames) displayed rapidly to create the illusion of motion. Each frame is a complete digital image. The standard playback rates are 24 fps (film), 25 fps (PAL), 30 fps (NTSC).
+</div>
+
+<h3>Visual Representation</h3>
+<ul>
+<li><strong>Frame</strong>: A single still image in a video sequence</li>
+<li><strong>Frame Rate</strong>: Number of frames per second (fps)</li>
+<li><strong>Interlaced vs Progressive scanning</strong>:
+<ul>
+<li><strong>Interlaced (i)</strong>: Each frame split into two fields (odd lines then even lines) — e.g., 1080i</li>
+<li><strong>Progressive (p)</strong>: Full frame displayed at once — e.g., 1080p (better quality)</li>
+</ul>
+</li>
+</ul>
+
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>"Interlaced = Interleaved"</strong> (alternating odd/even lines) | <strong>"Progressive = Perfect"</strong> (complete frames, no flickering)
+</div>
+
+<h3>Video Standards</h3>
+<table>
+<tr><th>Standard</th><th>Region</th><th>Frame Rate</th><th>Resolution</th></tr>
+<tr><td><strong>NTSC</strong></td><td>USA, Japan, Canada</td><td>30 fps (29.97)</td><td>720 × 480</td></tr>
+<tr><td><strong>PAL</strong></td><td>Europe, Asia, Australia</td><td>25 fps</td><td>720 × 576</td></tr>
+<tr><td><strong>SECAM</strong></td><td>France, Russia</td><td>25 fps</td><td>720 × 576</td></tr>
+</table>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Video Standards</span>
+<strong>"Never Promise SECAM"</strong> — <strong>N</strong>TSC (America), <strong>P</strong>AL (Europe/Asia), <strong>SECAM</strong> (France/Russia)
+</div>
+
+<h3>Video Digitization</h3>
+<ul>
+<li>Analog video → Digital through <strong>sampling</strong> (spatial + temporal)</li>
+<li><strong>Spatial Sampling</strong>: Resolution (number of pixels per frame)</li>
+<li><strong>Temporal Sampling</strong>: Frame rate (how often frames are captured)</li>
+<li><strong>Color Sampling</strong>: YUV/YCbCr color spaces used (more efficient than RGB for video)</li>
+</ul>
+
+<div class="formula">
+<strong>📐 Video File Size Formula (EXAM CRITICAL):</strong><br><br>
+Video Size = Width × Height × Color Depth × Frame Rate × Duration ÷ 8<br><br>
+Example: 640×480, 24-bit color, 30 fps, 60 seconds:<br>
+= 640 × 480 × 24 × 30 × 60 ÷ 8<br>
+= <strong>1,327,104,000 bytes ≈ 1.24 GB</strong> (uncompressed!)<br><br>
+⚠️ This shows why video compression (MPEG) is ESSENTIAL!
+</div>
+
+<!-- 4.2 COMPUTER VIDEO FORMAT -->
+<h2>4.2 Computer Video Formats ⭐ <span class="marks">3-5 marks</span></h2>
+
+<table>
+<tr><th>Format</th><th>Full Name</th><th>Compression</th><th>Key Feature</th></tr>
+<tr><td><strong>AVI</strong></td><td>Audio Video Interleave</td><td>Various codecs</td><td>Microsoft standard, large files</td></tr>
+<tr><td><strong>MP4</strong></td><td>MPEG-4 Part 14</td><td>H.264/H.265</td><td>Universal standard, streaming</td></tr>
+<tr><td><strong>MOV</strong></td><td>QuickTime Movie</td><td>Various</td><td>Apple standard, professional editing</td></tr>
+<tr><td><strong>WMV</strong></td><td>Windows Media Video</td><td>Proprietary</td><td>Windows streaming</td></tr>
+<tr><td><strong>FLV</strong></td><td>Flash Video</td><td>VP6/H.264</td><td>Web streaming (legacy)</td></tr>
+<tr><td><strong>WebM</strong></td><td>Web Media</td><td>VP8/VP9</td><td>Open format for web</td></tr>
+</table>
+
+<!-- 4.3 ANIMATION -->
+<h2>4.3 Computer-Based Animation ⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="def">
+<strong>Animation</strong> = the rapid display of a sequence of 2D or 3D images to create an illusion of movement. Based on the phenomenon of <strong>persistence of vision</strong> (the eye retains an image for ~1/16th of a second).
+</div>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"Define computer based animation. What are the key steps in animation? Explain." (1+4 = 5 marks)</strong>
+</div>
+
+<h3>Key Steps in Computer-Based Animation</h3>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Animation Steps</span>
+<strong>"I CIB C"</strong> — <strong>I</strong>nput → <strong>C</strong>omposition → <strong>I</strong>n-between → <strong>B</strong>lend (Color) → <strong>C</strong>apture/Output
+</div>
+
+<h4>1. Input Process</h4>
+<ul>
+<li>Creating initial key frames (starting and ending positions)</li>
+<li>Input via drawing tools, motion capture, or 3D modeling software</li>
+<li>Key frames define the most important positions/states of animated objects</li>
+</ul>
+
+<h4>2. Composition Stage</h4>
+<ul>
+<li>Arranging all elements: background, foreground, characters, effects</li>
+<li>Layering — multiple layers composited together</li>
+<li>Setting up the "stage" where animation will play</li>
+</ul>
+
+<h4>3. In-Between Process (Tweening)</h4>
+<ul>
+<li>Generating intermediate frames between key frames</li>
+<li>Can be done manually (traditional) or automatically (computer interpolation)</li>
+<li><strong>Linear interpolation</strong>: uniform motion between keyframes</li>
+<li><strong>Spline interpolation</strong>: smooth, natural-looking motion</li>
+</ul>
+
+<div class="real-world">
+<span class="label">Real-World</span>
+In <strong>Disney/Pixar</strong> films, senior animators draw key frames, then computers generate the thousands of in-between frames. This process that used to take weeks is now done in hours with modern software.
+</div>
+
+<h4>4. Changing Colors</h4>
+<ul>
+<li>Applying color palettes, gradients, textures to animated objects</li>
+<li>Color cycling — creating effects like flowing water, fire</li>
+<li>Morphing — smooth transformation from one shape/color to another</li>
+</ul>
+
+<!-- 4.4 ANIMATION LANGUAGES -->
+<h2>4.4 Animation Languages ⭐ <span class="marks">5 marks</span></h2>
+
+<table>
+<tr><th>Type</th><th>Description</th><th>Example</th></tr>
+<tr><td><strong>Linear List Notations</strong></td><td>Simple sequential list of animation events with timestamps</td><td>Frame 1: show A at (10,20); Frame 5: move A to (50,80)</td></tr>
+<tr><td><strong>General Purpose Languages</strong></td><td>Standard programming languages extended for animation (explicit control)</td><td>C/C++ with graphics libraries, Python with Pygame</td></tr>
+<tr><td><strong>Graphical Languages</strong></td><td>Visual programming — drag and drop timeline-based creation</td><td>Flash/Animate timeline, Scratch, Blender Compositor</td></tr>
+</table>
+
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>"LGG"</strong> — <strong>L</strong>inear list, <strong>G</strong>eneral purpose, <strong>G</strong>raphical — from simplest to most visual
+</div>
+
+<!-- 4.5 METHODS OF CONTROLLING ANIMATION -->
+<h2>4.5 Methods of Controlling Animation ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Exam Favorite</span>
+This is a common 5-mark question. List and briefly explain all 5 methods.
+</div>
+
+<table>
+<tr><th>#</th><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr><td>1</td><td><strong>Full Explicit Control</strong></td><td>Animator specifies every frame manually — complete control, very tedious</td><td>Traditional hand-drawn animation (frame by frame)</td></tr>
+<tr><td>2</td><td><strong>Procedural Control</strong></td><td>Movement defined by procedures/algorithms — physics, randomness</td><td>Particle systems (rain, fire, explosions)</td></tr>
+<tr><td>3</td><td><strong>Constraint-Based</strong></td><td>Define constraints (rules) and system computes motion</td><td>Ragdoll physics — body parts connected by joints</td></tr>
+<tr><td>4</td><td><strong>Tracking Live Action</strong></td><td>Record real motion and apply to animated characters (motion capture)</td><td>Gollum in Lord of the Rings (mo-cap by Andy Serkis)</td></tr>
+<tr><td>5</td><td><strong>Kinematics & Dynamics</strong></td><td>Physics-based — <strong>forward kinematics</strong> (joints → end), <strong>inverse kinematics</strong> (end → joints), <strong>dynamics</strong> (forces → motion)</td><td>Robot arm movement, character walking</td></tr>
+</table>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 5 Methods</span>
+<strong>"FPCTK"</strong> — <strong>F</strong>ull explicit, <strong>P</strong>rocedural, <strong>C</strong>onstraint, <strong>T</strong>racking, <strong>K</strong>inematics<br>
+Think: "FP CTK" — like "FPC Take" — take control of your animation!
+</div>
+
+<!-- 4.6 VIDEO vs ANIMATION -->
+<h2>4.6 Video vs Animation ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Model Question</span>
+<strong>"Differentiate between Video and Animation." (5 marks)</strong> — Confirmed model question!
+</div>
+
+<table>
+<tr><th>Feature</th><th>Video</th><th>Animation</th></tr>
+<tr><td><strong>Source</strong></td><td>Captured from real-world (camera)</td><td>Created artificially (computer/drawing)</td></tr>
+<tr><td><strong>Content</strong></td><td>Real people, places, events</td><td>Artificial characters, worlds</td></tr>
+<tr><td><strong>Frame Creation</strong></td><td>Frames captured at fixed rate</td><td>Frames drawn/generated individually</td></tr>
+<tr><td><strong>Editing</strong></td><td>Cut, splice, filter real footage</td><td>Modify individual objects/shapes</td></tr>
+<tr><td><strong>File Size</strong></td><td>Generally larger</td><td>Can be smaller (vector animation)</td></tr>
+<tr><td><strong>Interactivity</strong></td><td>Limited (play/pause/seek)</td><td>Can be fully interactive (games)</td></tr>
+<tr><td><strong>Examples</strong></td><td>Movies, CCTV, YouTube</td><td>Cartoons, GIFs, video games</td></tr>
+</table>
+
+<!-- DISPLAY & TRANSMISSION -->
+<h2>4.7 Display and Transmission of Animation <span class="marks">2-3 marks</span></h2>
+
+<h3>Display of Animation</h3>
+<ul>
+<li>Requires minimum frame rate for smooth motion (typically 24-30 fps)</li>
+<li>Double buffering — rendering next frame while displaying current one (prevents flicker)</li>
+<li>Hardware acceleration using GPU for real-time rendering</li>
+</ul>
+
+<h3>Transmission of Animation</h3>
+<ul>
+<li>Compressed before transmission to reduce bandwidth</li>
+<li>Streaming vs Download — streaming allows playback while downloading</li>
+<li>Progressive rendering — send low-quality version first, then enhance</li>
+<li>Technologies: HTTP Live Streaming (HLS), DASH (Dynamic Adaptive Streaming over HTTP)</li>
+</ul>
+
+<!-- PREDICTED QUESTIONS -->
+<h2>4.8 Predicted Questions & Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Differentiate between Video and Animation" (5 marks)</h4>
+<p>✅ Table with 6+ comparison points. Cover source, content, editing, file size, interactivity.</p>
+
+<h4>Q2: "Explain methods of controlling animation" (5 marks)</h4>
+<p>✅ List all 5: Full explicit, Procedural, Constraint, Tracking, Kinematics. One-line explanation + example each.</p>
+
+<h4>Q3: "Define computer-based animation. Explain key steps" (5 marks)</h4>
+<p>✅ Definition (1 mark) + 4 steps: Input, Composition, In-between, Color (4 marks).</p>
+
+<h4>Q4: "Explain animation languages" (3-5 marks)</h4>
+<p>✅ Three types: Linear list, General purpose, Graphical. With examples.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall</span>
+<ul>
+<li><strong>Video</strong> = captured real frames | <strong>Animation</strong> = artificially created frames</li>
+<li><strong>NTSC</strong> = 30fps (USA) | <strong>PAL</strong> = 25fps (Europe/Asia) | <strong>SECAM</strong> = 25fps (France)</li>
+<li><strong>Interlaced</strong> = odd/even fields | <strong>Progressive</strong> = complete frames</li>
+<li><strong>Animation Steps</strong>: Input → Composition → In-between → Color</li>
+<li><strong>5 Control Methods</strong>: Full explicit, Procedural, Constraint, Tracking, Kinematics (FPCTK)</li>
+<li><strong>3 Animation Languages</strong>: Linear list, General purpose, Graphical (LGG)</li>
+<li><strong>Persistence of Vision</strong> = eye retains image for ~1/16 sec</li>
+<li><strong>Video Size</strong> = W × H × ColorDepth × FPS × Duration ÷ 8</li>
+</ul>
+</div>
+
+<footer>
+Unit 4 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with comparisons, real-world examples & exam strategies
+</footer>
+</div>
+</body>
+</html>

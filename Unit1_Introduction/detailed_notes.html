@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Introduction to Multimedia | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+h4{color:#ffaaaa;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+.formula{background:#1a1020;border:1px solid #9b59b640;border-radius:8px;padding:10px 14px;margin:8px 0;font-family:monospace;font-size:.88rem;color:#dda0dd}
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.note{background:#0a1a0a;border:1px solid #6bcb7740;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.note strong{color:#6bcb77}
+.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.warn strong{color:#ffd93d}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#ff8888}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>📘 Unit 1: Introduction to Multimedia</h1>
+<p class="sub">Detailed Notes — CSC 319 Multimedia Computing | 3 Teaching Hours</p>
+
+<!-- INTRODUCTION -->
+<h2>1.1 Introduction to Multimedia</h2>
+
+<div class="def">
+<strong>Multimedia</strong> = Multi (many) + Media (means to distribute/represent information).<br>
+Multimedia is the field concerned with the <strong>computer-controlled integration</strong> of text, graphics, drawings, still and moving images (video), animation, audio, and any other media where every type of information can be represented, stored, transmitted and processed <strong>digitally</strong>.
+</div>
+
+<h3>Elements of Multimedia</h3>
+<p>Multimedia elements are broadly classified into:</p>
+<ul>
+<li><strong>Static Elements</strong> — Text, Graphics (time-independent)</li>
+<li><strong>Dynamic Elements</strong> — Video, Audio, Animation (time-dependent)</li>
+</ul>
+
+<h4>1. Text</h4>
+<ul>
+<li>Basic element of multimedia — involves text types, sizes, colors</li>
+<li>Used for titles, headlines, menus, paragraphs, lists</li>
+<li>Text linking to other media/screens = <strong>Hypertext</strong></li>
+<li>Common formats: DOC, TXT etc.</li>
+</ul>
+
+<h4>2. Graphics</h4>
+<ul>
+<li>Digital representation of non-text information (drawings, charts, photographs)</li>
+<li>Two types: <strong>Bitmaps (Raster)</strong> — pixel arrays, resolution-dependent, large files; <strong>Vectors</strong> — mathematical formulas, scalable, small files</li>
+</ul>
+
+<h4>3. Video</h4>
+<ul>
+<li>Technology of capturing, recording, processing, storing, transmitting sequences of still images</li>
+<li>Played at 15-30 frames/second for appearance of motion</li>
+</ul>
+
+<h4>4. Audio</h4>
+<ul>
+<li>Related to recording, playing sound — includes speech, music, sound effects</li>
+<li>Increases understandability and clarity</li>
+</ul>
+
+<h4>5. Animation</h4>
+<ul>
+<li>Rapid display of sequence of 2D/3D images to create illusion of movement</li>
+<li>Based on <strong>persistence of vision</strong></li>
+<li>Uses: attract attention, demonstrations, interactive simulations</li>
+</ul>
+
+<h3>Hypertext and Hypermedia</h3>
+<ul>
+<li><strong>Hypertext</strong> — text system with non-linear reading through links (links point to other parts of document)</li>
+<li><strong>Hypermedia</strong> — extends hypertext to include graphics, images, sound, video. WWW is the best example.</li>
+</ul>
+
+<!-- HISTORY -->
+<h2>1.2 History of Multimedia</h2>
+<ul>
+<li><strong>1826</strong> — Joseph Nicephone captured first natural image using sliding wooden box camera</li>
+<li><strong>1884</strong> — Paul Nipkow developed first video disc</li>
+<li><strong>1895</strong> — Guglielmo Marconi sent first wireless radio transmission</li>
+<li><strong>1945</strong> — Bush wrote about Memex</li>
+<li><strong>1971</strong> — Email invented</li>
+<li><strong>1985</strong> — MIT Media Lab opened</li>
+<li><strong>1989</strong> — Tim Berners-Lee proposed WWW</li>
+<li><strong>1995</strong> — JAVA for platform-independent development</li>
+</ul>
+
+<!-- APPLICATIONS -->
+<h2>1.3 Applications of Multimedia</h2>
+<ol>
+<li><strong>Document Imaging</strong> — storing, retrieving documents electronically</li>
+<li><strong>Education</strong> — multimedia CDs, videos instead of textbooks</li>
+<li><strong>Entertainment</strong> — gaming, movies, special effects, interactive multimedia</li>
+<li><strong>Advertising</strong> — promoting business and products</li>
+<li><strong>Business</strong> — training employees, sales presentations, customer education</li>
+<li><strong>Science & Technology</strong> — medical imaging, surgical practice</li>
+<li><strong>Software</strong> — designing digital games, learning</li>
+<li><strong>Web</strong> — live TV, pre-recorded videos, photos, animations online</li>
+</ol>
+
+<!-- GLOBAL STRUCTURE -->
+<h2>1.4 Global Structure of Multimedia ⭐ (VERY IMPORTANT)</h2>
+
+<div class="warn">
+<strong>⚠️ Exam Favorite:</strong> This is asked in almost every exam — draw the diagram and explain all domains.
+</div>
+
+<p>The global structure shows the main fields of multimedia and how they interact. It consists of:</p>
+
+<div class="diagram">
+<strong>Global Structure of Multimedia</strong><br><br>
+┌─────────────────────────────────────────────────┐<br>
+│ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CROSS DOMAIN &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
+│ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Synchronization)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
+│┌───────────┐┌──────────────┐┌───────────────┐│<br>
+││ DEVICE &nbsp;&nbsp;&nbsp;││ SYSTEM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││ APPLICATION &nbsp;&nbsp;││<br>
+││ DOMAIN &nbsp;&nbsp;&nbsp;││ DOMAIN &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││ DOMAIN &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││<br>
+││ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││<br>
+││•Audio &nbsp;&nbsp;&nbsp;││•OS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││•Tools &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;││<br>
+││•Video &nbsp;&nbsp;&nbsp;││•Database &nbsp;&nbsp;&nbsp;││•Dev Methods &nbsp;││<br>
+││•Graphics &nbsp;││•Communication││•Applications &nbsp;││<br>
+│└───────────┘└──────────────┘└───────────────┘│<br>
+└─────────────────────────────────────────────────┘
+</div>
+
+<h3>1. Device Domain</h3>
+<ul>
+<li>Deals with interaction between multimedia application and physical devices (AGP card, Sound card etc.)</li>
+<li>Basic concepts for processing digital audio and video based on <strong>digital signal processing</strong></li>
+<li>Includes processing of image, graphics, animation, MIDI, speech</li>
+</ul>
+
+<h3>2. System Domain</h3>
+<ul>
+<li>Includes all support for using device domain functions</li>
+<li>Three services implemented mostly in software:
+<ul>
+<li><strong>Operating System</strong> — interface between hardware and software; provides programming environment</li>
+<li><strong>Database System</strong> — structured access and management of large databases</li>
+<li><strong>Communication System</strong> — responsible for data transmission according to timing and reliability requirements</li>
+</ul>
+</li>
+</ul>
+
+<h3>3. Application Domain</h3>
+<ul>
+<li>Provides functions to develop and present multimedia projects</li>
+<li>Includes software tools and development methodology</li>
+<li>Services of system domain are offered through proper <strong>programming abstractions</strong></li>
+</ul>
+
+<h3>4. Cross Domain</h3>
+<ul>
+<li>Some aspects like <strong>synchronization</strong> are difficult to place in one domain</li>
+<li>Synchronization has temporal relationships among various media across all domains</li>
+<li>Placed in cross domain as it spans all three domains</li>
+</ul>
+
+<!-- MEDIUM -->
+<h2>1.5 Types of Medium ⭐</h2>
+
+<p>Medium = means for distribution and presentation of information. Examples: text, graphics, speech, music.</p>
+
+<h3>Classification by Time:</h3>
+<ul>
+<li><strong>Time-independent (Discrete)</strong> — information expressed without time component (text, image, graphics)</li>
+<li><strong>Time-dependent (Continuous)</strong> — expressed with time of occurrence (sound, video)</li>
+</ul>
+
+<h3>Six Types of Media:</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Medium</th><th>Central Question</th><th>Description</th><th>Examples</th></tr>
+<tr><td><strong>1. Perception</strong></td><td>How do humans perceive info?</td><td>Help humans sense their environment</td><td>Seeing (text, image, video), Hearing (music, speech)</td></tr>
+<tr><td><strong>2. Representation</strong></td><td>How is info coded in computer?</td><td>Internal computer representation</td><td>ASCII/EBCDIC (text), JPEG (image), PCM (audio)</td></tr>
+<tr><td><strong>3. Presentation</strong></td><td>What tools deliver/input info?</td><td>Tools & devices for I/O</td><td>Monitor, Speaker, Keyboard, Mouse, Camera</td></tr>
+<tr><td><strong>4. Storage</strong></td><td>How is info stored?</td><td>Data carrier for storage</td><td>Hard disk, CD-ROM, DVD, Digital storage</td></tr>
+<tr><td><strong>5. Transmission</strong></td><td>Over what is info transmitted?</td><td>Information carrier for continuous data</td><td>Twisted pair, Coaxial cable, Fiber optic, Wireless</td></tr>
+<tr><td><strong>6. Information Exchange</strong></td><td>Combination of above</td><td>Includes all storage + transmission media</td><td>All storage and transmission media combined</td></tr>
+</table>
+</div>
+
+<h3>Presentation Space and Values</h3>
+<ul>
+<li><strong>Presentation Spaces</strong> — parts of presentation media used to output information (e.g., paper, monitor, screen)</li>
+<li><strong>Presentation Values</strong> — determine how information is represented (text → characters, voice → pressure waves)</li>
+<li><strong>Presentation Dimensions</strong> — monitor has 2D; holography/stereophopy need 3D; time is additional dimension</li>
+</ul>
+
+<!-- DATA STREAMS -->
+<h2>1.6 Data Stream Characteristics on Continuous Media ⭐</h2>
+
+<div class="def">
+<strong>Data Stream</strong> = a sequence of individual packets transmitted in a time-dependent fashion.
+</div>
+
+<h3>Transmission Modes:</h3>
+<ol>
+<li><strong>Asynchronous</strong> — no time restriction, packets reach ASAP (e.g., email)</li>
+<li><strong>Synchronous</strong> — maximum end-to-end delay defined (e.g., audio over network)</li>
+<li><strong>Isochronous</strong> — both max AND min delay defined, jitter bounded (e.g., video over network)</li>
+</ol>
+
+<h3>Three Classification Factors:</h3>
+
+<h4>A. By Time Intervals Between Packets</h4>
+<ul>
+<li><strong>Strongly Periodic</strong> — constant intervals, jitter = 0 (e.g., PCM coded speech)</li>
+<li><strong>Weakly Periodic</strong> — intervals periodic but not constant</li>
+<li><strong>A-periodic</strong> — irregular time gaps between packets</li>
+</ul>
+
+<h4>B. By Variation of Packet Amounts</h4>
+<ul>
+<li><strong>Strongly Regular</strong> — constant data amount (e.g., uncompressed video/audio)</li>
+<li><strong>Weakly Regular</strong> — varies periodically (e.g., compressed video)</li>
+<li><strong>Irregular</strong> — neither constant nor periodic (variable bit rate after compression)</li>
+</ul>
+
+<h4>C. By Continuity/Connection</h4>
+<ul>
+<li><strong>Continuous</strong> — packets directly transmitted one after another, no gaps (e.g., ISDN 64 kbps audio)</li>
+<li><strong>Unconnected</strong> — gaps between information units (e.g., JPEG on FDDI network)</li>
+</ul>
+
+<!-- MULTIMEDIA SYSTEM PROPERTIES -->
+<h2>1.7 Multimedia System and Properties ⭐</h2>
+
+<h3>Three Properties:</h3>
+<ol>
+<li><strong>Combination of Media</strong>
+<ul>
+<li>Not every combination justifies "multimedia"</li>
+<li>Must use BOTH continuous AND discrete media</li>
+<li>Text + images only = NOT multimedia; text + video = multimedia</li>
+</ul>
+</li>
+<li><strong>Independence</strong>
+<ul>
+<li>Different media should be independent from each other</li>
+<li>Provides possibility of combining media in arbitrary forms</li>
+<li>E.g., video recorder couples audio+video on same tape = NOT independent</li>
+</ul>
+</li>
+<li><strong>Computer Supported Integration</strong>
+<ul>
+<li>System must be capable of computer-controlled media processing</li>
+<li>Must be programmable</li>
+<li>Independent media integrated with timing, spatial, and semantic synchronization</li>
+<li>High integration = changing table content causes corresponding video and text changes</li>
+</ul>
+</li>
+</ol>
+
+<!-- CHARACTERISTICS -->
+<h2>1.8 Characteristics of Multimedia System ⭐</h2>
+
+<p>A multimedia system has <strong>four basic characteristics</strong>:</p>
+<ol>
+<li><strong>Computer Controlled</strong> — producing, storing, transmitting, presenting content using computers (authoring tools, editors, network, display devices)</li>
+<li><strong>Integrated</strong> — all components (audio, video, text, graphics) connected to and controlled by a single computer; single digital storage for all media types</li>
+<li><strong>Digitally Represented</strong> — converting analog signals to digital (digitization process)</li>
+<li><strong>Interactive</strong> — three levels:
+<ul>
+<li>Level 1: Basic — user selects time, order, speed of presentation</li>
+<li>Level 2: Content modification — user can modify/enrich content</li>
+<li>Level 3: Advanced — computer generates genuine results from user input</li>
+</ul>
+</li>
+</ol>
+
+<!-- CHALLENGES -->
+<h2>1.9 Challenges for Multimedia Systems ⭐</h2>
+
+<ol>
+<li><strong>Synchronization</strong> — inter-media scheduling (e.g., lip sync for video + audio)</li>
+<li><strong>Sequencing</strong> — playing frames in correct order/time within media</li>
+<li><strong>Distributed Network</strong> — stability, availability, delays, reliability, scalability</li>
+<li><strong>Inter-media Scheduling</strong> — coordinating multiple media across time</li>
+<li><strong>Resource Demands</strong> — continuous media (video) needs huge storage + bandwidth</li>
+<li><strong>Analyzing Non-Textual Data</strong> — indexing audio/images/video is harder than text</li>
+<li><strong>Complexity and Cost</strong> — production and distribution of multimedia is expensive</li>
+<li><strong>Compatibility</strong> — different browsers, formats, devices; accessibility/copyright standards</li>
+</ol>
+
+<!-- COMPONENTS -->
+<h2>1.10 Components of a Multimedia System ⭐</h2>
+
+<div class="table-wrap">
+<table>
+<tr><th>Component</th><th>Examples</th></tr>
+<tr><td><strong>Capture Devices</strong></td><td>Video Camera, Microphone, Keyboards, Mice, Graphics Tablets, 3D Input, Data Gloves, Digitizing Hardware</td></tr>
+<tr><td><strong>Storage Devices</strong></td><td>Hard Disks, CD-ROMs, Jaz/Zip Drives, DVD</td></tr>
+<tr><td><strong>Communication Networks</strong></td><td>Ethernet, Token Ring, FDDI, ATM, Intranets, Internet</td></tr>
+<tr><td><strong>Computer Systems</strong></td><td>Multimedia Desktops, Workstations, MPEG/DSP Hardware</td></tr>
+<tr><td><strong>Display Devices</strong></td><td>CD-quality Speakers, HDTV, SVGA, Hi-Res Monitors, Color Printers</td></tr>
+</table>
+</div>
+
+<!-- KEY ISSUES -->
+<h2>1.11 Key Issues in Multimedia</h2>
+<ol>
+<li><strong>Media Coding & Compression</strong> — reduce file sizes for fast transmission</li>
+<li><strong>Synchronization</strong> — different media types timed correctly</li>
+<li><strong>Quality of Service (QoS)</strong> — minimal delay, jitter, packet loss</li>
+<li><strong>Security</strong> — encryption, protection from unauthorized access</li>
+</ol>
+
+<!-- MSDLC -->
+<h2>1.12 Multimedia Application Development Lifecycle (MSDLC) ⭐</h2>
+
+<div class="warn">
+<strong>⚠️ Exam Note:</strong> Also called "Stages of multimedia application development" — very frequently asked.
+</div>
+
+<p>The MSDLC has <strong>5 stages</strong>:</p>
+
+<h3>1. Defining the System</h3>
+<ul>
+<li>Understand who the user is</li>
+<li>Consider: level of audience understanding, user expectations, goal (training/entertainment), allocated time, type of presentation needed, interactive vs non-interactive, impact on audience</li>
+</ul>
+
+<h3>2. System Design</h3>
+<ul>
+<li>Most important part of MSDLC</li>
+<li>Compose outline of sequences and information blocks on screen</li>
+<li>Establish navigation methodology (navigation bars)</li>
+<li>Use <strong>storyboards</strong> for animation/scenes — helps recognize gaps in logic</li>
+</ul>
+
+<h3>3. Tools Selection</h3>
+<ul>
+<li>Select appropriate software tools for each media type:
+<ul>
+<li>Text → word processor</li>
+<li>Images → graphics software</li>
+<li>Video → capture + editing software</li>
+<li>Sound → audio editing software</li>
+</ul>
+</li>
+<li>Authoring tool assembles all content (e.g., Macromedia Director)</li>
+</ul>
+
+<h3>4. Authoring/Rendering</h3>
+<ul>
+<li>Putting all created content together</li>
+<li>Complex products require skilled multimedia developer</li>
+</ul>
+
+<h3>5. Testing</h3>
+<ul>
+<li>Product tested by users to locate flaws before release</li>
+<li>Check: Is it readable? User friendly? Interactive and easy to navigate?</li>
+</ul>
+
+<div style="text-align:center;padding:30px;color:#444;font-size:.8rem">
+Unit 1 Detailed Notes — Multimedia Computing (CSC 319)<br>
+Source: MM_Unit 1.pdf by Nishchhal Shrestha
+</div>
+</div>
+</body>
+</html>

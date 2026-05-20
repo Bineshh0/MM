@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Introduction to Multimedia | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#1a0a2e 0%,#0d1a2e 100%);border-radius:16px;margin-bottom:30px;border:1px solid #2a1a4e40}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#a78bfa,#60a5fa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#7c3aed,#3b82f6);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px;letter-spacing:.5px}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:30px}
+h2{color:#a78bfa;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#a78bfa10,transparent);border-left:4px solid #a78bfa;border-radius:0 10px 10px 0;position:relative}
+h3{color:#818cf8;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#1a102e,#0f1a2e);border:1px solid #7c3aed40;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#c084fc}
+.mnemonic .label{color:#a78bfa;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#818cf8;margin-bottom:10px;font-size:.95rem}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#a78bfa}
+.formula{background:#1a1020;border:1px solid #9b59b640;border-radius:8px;padding:10px 14px;margin:8px 0;font-family:monospace;font-size:.88rem;color:#dda0dd}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#a78bfa;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#7c3aed30;color:#c084fc;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff;font-family:monospace}
+.quick-recall{background:linear-gradient(135deg,#0a0f1a,#0a1020);border:1px solid #3b82f640;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#60a5fa;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#93c5fd}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#a78bfa}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>📘 Unit 1: Introduction to Multimedia</h1>
+<p class="sub">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ ADVANCED • EXAM-FOCUSED • WITH MNEMONICS</span>
+</div>
+
+<!-- SECTION 1: OPENING DEFINITIONS -->
+<h2>1.1 Multimedia — The Complete Definition <span class="marks">2-3 marks</span></h2>
+
+<div class="def">
+<strong>Multimedia</strong> = "Multi" (many) + "Media" (means of communication). It is the <strong>computer-controlled integration</strong> of text, graphics, images, video, animation, audio, and any other media where information can be <strong>represented, stored, transmitted, and processed digitally</strong>.
+</div>
+
+<div class="exam-tip">
+<span class="label">Exam Writing Tip</span>
+<strong>Always start your answer with the textbook definition.</strong> Then list the elements. Examiners look for: (1) "computer-controlled", (2) "integration", (3) "digitally represented", and (4) listing the media types. Missing any = lost marks.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 5 Elements of Multimedia</span>
+<strong>"TVAGI"</strong> — <strong>T</strong>ext, <strong>V</strong>ideo, <strong>A</strong>udio, <strong>G</strong>raphics, <strong>I</strong>mages/Animation<br>
+Think: <em>"TV AGI"</em> — like a TV with Artificial General Intelligence!
+</div>
+
+<h3>Static vs Dynamic Elements</h3>
+<table>
+<tr><th>Type</th><th>Nature</th><th>Elements</th><th>Key Property</th></tr>
+<tr><td><strong>Static (Discrete)</strong></td><td>Time-independent</td><td>Text, Graphics, Images</td><td>No temporal dimension — same at any time</td></tr>
+<tr><td><strong>Dynamic (Continuous)</strong></td><td>Time-dependent</td><td>Video, Audio, Animation</td><td>Changes with time — requires playback timing</td></tr>
+</table>
+
+<div class="real-world">
+<span class="label">Real-World Example</span>
+<strong>Netflix</strong> is a perfect multimedia system — it integrates text (subtitles), graphics (UI elements), video (streaming content), audio (dialogue + soundtrack), and animation (loading spinners, transitions). All computer-controlled, digitally represented, and interactive.
+</div>
+
+<!-- SECTION 2: GLOBAL STRUCTURE -->
+<h2>1.2 Global Structure of Multimedia ⭐⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Exam Priority — MOST ASKED</span>
+<strong>This is the #1 most frequently asked question in board exams.</strong> Draw the diagram FIRST, then explain each domain. Budget at least 1.5 pages for a 10-mark answer.
+</div>
+
+<div class="diagram">
+<strong>Global Structure of Multimedia System</strong><br><br>
+┌─────────────────────────────────────────────────────┐<br>
+│           C R O S S   D O M A I N                   │<br>
+│         (Synchronization spans all)                 │<br>
+│  ┌──────────┐  ┌──────────────┐  ┌──────────────┐  │<br>
+│  │  DEVICE  │  │   SYSTEM     │  │ APPLICATION  │  │<br>
+│  │  DOMAIN  │  │   DOMAIN     │  │   DOMAIN     │  │<br>
+│  │          │  │              │  │              │  │<br>
+│  │ •Audio   │  │ •OS          │  │ •Tools       │  │<br>
+│  │ •Video   │  │ •Database    │  │ •Dev Methods │  │<br>
+│  │ •Graphics│  │ •Communication│ │ •Applications│  │<br>
+│  └──────────┘  └──────────────┘  └──────────────┘  │<br>
+└─────────────────────────────────────────────────────┘
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 4 Domains</span>
+<strong>"DSA-C"</strong> — <strong>D</strong>evice, <strong>S</strong>ystem, <strong>A</strong>pplication, <strong>C</strong>ross<br>
+Think: Like "DSA" (Data Structures & Algorithms) + "C" (programming language) — things every CS student knows!
+</div>
+
+<h3>1. Device Domain</h3>
+<ul>
+<li>Deals with <strong>hardware interaction</strong> — sound cards, AGP cards, cameras, microphones</li>
+<li>Based on <strong>digital signal processing (DSP)</strong></li>
+<li>Processes: audio signals, video frames, image data, MIDI, graphics rendering</li>
+</ul>
+
+<div class="real-world">
+<span class="label">Real-World Connection</span>
+When your <strong>GPU (Graphics Processing Unit)</strong> renders a video game frame, or your <strong>sound card</strong> converts digital audio to analog output — that's the Device Domain at work.
+</div>
+
+<h3>2. System Domain</h3>
+<ul>
+<li>Software infrastructure that <strong>supports</strong> the Device Domain</li>
+<li>Three key services:
+<ul>
+<li><strong>Operating System</strong> — manages hardware-software interface, scheduling, memory</li>
+<li><strong>Database System</strong> — stores and retrieves multimedia assets efficiently</li>
+<li><strong>Communication System</strong> — handles data transmission with timing guarantees</li>
+</ul>
+</li>
+</ul>
+
+<h3>3. Application Domain</h3>
+<ul>
+<li>Where end-user <strong>tools and applications</strong> live</li>
+<li>Development tools, authoring environments (e.g., Adobe Premiere, Macromedia Director)</li>
+<li>Uses abstractions provided by System Domain</li>
+</ul>
+
+<h3>4. Cross Domain</h3>
+<ul>
+<li><strong>Synchronization</strong> — the aspect that spans ALL three domains</li>
+<li>Example: Lip-sync requires audio timing (Device) + OS scheduling (System) + playback logic (Application)</li>
+<li>Cannot be placed in just one domain — hence "cross domain"</li>
+</ul>
+
+<div class="quick-recall">
+<span class="label">Quick Recall Pattern</span>
+Device = <strong>WHAT</strong> (hardware) | System = <strong>HOW</strong> (software support) | Application = <strong>WHY</strong> (user purpose) | Cross = <strong>WHEN</strong> (synchronization/timing)
+</div>
+
+<!-- SECTION 3: TYPES OF MEDIUM -->
+<h2>1.3 Types of Medium (6 Types) ⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 6 Types of Medium</span>
+<strong>"People Really Present Stored Transmission Information"</strong><br>
+<strong>P</strong>erception → <strong>R</strong>epresentation → <strong>P</strong>resentation → <strong>S</strong>torage → <strong>T</strong>ransmission → <strong>I</strong>nformation Exchange
+</div>
+
+<table>
+<tr><th>#</th><th>Medium</th><th>Key Question</th><th>Examples</th><th>Exam Keyword</th></tr>
+<tr><td>1</td><td><strong>Perception</strong></td><td>How do humans perceive?</td><td>Seeing, Hearing</td><td>Human senses</td></tr>
+<tr><td>2</td><td><strong>Representation</strong></td><td>How is info coded?</td><td>ASCII, JPEG, PCM, MIDI</td><td>Internal format</td></tr>
+<tr><td>3</td><td><strong>Presentation</strong></td><td>What tools I/O?</td><td>Monitor, Speaker, Mouse, Keyboard</td><td>I/O devices</td></tr>
+<tr><td>4</td><td><strong>Storage</strong></td><td>Where is info stored?</td><td>Hard Disk, CD-ROM, DVD</td><td>Data carrier</td></tr>
+<tr><td>5</td><td><strong>Transmission</strong></td><td>How is info sent?</td><td>Fiber optic, WiFi, Coaxial</td><td>Network medium</td></tr>
+<tr><td>6</td><td><strong>Info Exchange</strong></td><td>Combo of above</td><td>All storage + transmission</td><td>Combined</td></tr>
+</table>
+
+<div class="exam-tip">
+<span class="label">How to Write This Answer</span>
+<strong>Draw a table with 4 columns:</strong> Medium Type | Central Question | Description | Examples. This is the cleanest format for 5-mark answers. Examiners love tabular answers for comparison questions.
+</div>
+
+<h3>Representation Values, Spaces & Dimensions</h3>
+<ul>
+<li><strong>Representation Values</strong> — how info appears (characters for text, pressure waves for sound)</li>
+<li><strong>Representation Spaces</strong> — where output appears (paper, screen, speaker)</li>
+<li><strong>Representation Dimensions</strong> — 2D (monitor), 3D (hologram), + time as extra dimension</li>
+</ul>
+
+<!-- SECTION 4: DATA STREAMS -->
+<h2>1.4 Data Stream Characteristics ⭐ <span class="marks">5 marks</span></h2>
+
+<div class="def">
+<strong>Data Stream</strong> = A sequence of data packets transmitted in a <strong>time-dependent</strong> fashion over a network.
+</div>
+
+<h3>Three Transmission Modes</h3>
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>"ASI"</strong> — <strong>A</strong>synchronous, <strong>S</strong>ynchronous, <strong>I</strong>sochronous (increasing strictness)
+</div>
+
+<table>
+<tr><th>Mode</th><th>Delay Constraint</th><th>Example</th><th>Remember As</th></tr>
+<tr><td><strong>Asynchronous</strong></td><td>No time restriction</td><td>Email, File download</td><td>"Whenever it arrives"</td></tr>
+<tr><td><strong>Synchronous</strong></td><td>Maximum delay defined</td><td>Audio streaming</td><td>"Not too late"</td></tr>
+<tr><td><strong>Isochronous</strong></td><td>Both min AND max delay</td><td>Live video</td><td>"Right on time — no jitter"</td></tr>
+</table>
+
+<h3>Classification of Data Streams</h3>
+
+<div class="compare-box">
+<h4>A. By Time Intervals Between Packets</h4>
+<ul>
+<li><strong>Strongly Periodic</strong> — constant intervals, zero jitter (e.g., PCM speech)</li>
+<li><strong>Weakly Periodic</strong> — periodic but not exactly constant</li>
+<li><strong>A-periodic</strong> — irregular gaps between packets</li>
+</ul>
+
+<h4>B. By Variation of Packet Size</h4>
+<ul>
+<li><strong>Strongly Regular</strong> — constant data amount (uncompressed video)</li>
+<li><strong>Weakly Regular</strong> — varies periodically (compressed video)</li>
+<li><strong>Irregular</strong> — variable bit rate</li>
+</ul>
+
+<h4>C. By Continuity</h4>
+<ul>
+<li><strong>Continuous</strong> — no gaps between packets (ISDN audio)</li>
+<li><strong>Unconnected</strong> — gaps exist between packets (JPEG over FDDI)</li>
+</ul>
+</div>
+
+<!-- SECTION 5: MULTIMEDIA SYSTEM PROPERTIES -->
+<h2>1.5 Multimedia System Properties ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 3 Properties</span>
+<strong>"CIC"</strong> — <strong>C</strong>ombination, <strong>I</strong>ndependence, <strong>C</strong>omputer-supported Integration<br>
+Think: "CIC" like "Sick" — a system without these 3 properties is "sick" and NOT truly multimedia!
+</div>
+
+<ol>
+<li><strong>Combination of Media</strong>
+<ul>
+<li>Must combine BOTH continuous (audio/video) AND discrete (text/image) media</li>
+<li>⚠️ Text + Image only = NOT multimedia (both discrete)</li>
+<li>✅ Text + Video = multimedia (discrete + continuous)</li>
+</ul>
+</li>
+<li><strong>Independence</strong>
+<ul>
+<li>Different media types should be <strong>independent</strong> of each other</li>
+<li>A video recorder coupling audio+video on same tape = NOT independent</li>
+<li>Computer managing separate audio and video streams = independent</li>
+</ul>
+</li>
+<li><strong>Computer Supported Integration</strong>
+<ul>
+<li>System must be programmable and capable of controlled processing</li>
+<li>Media integrated with timing, spatial, and semantic synchronization</li>
+</ul>
+</li>
+</ol>
+
+<!-- SECTION 6: CHARACTERISTICS -->
+<h2>1.6 Characteristics of Multimedia System ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 4 Characteristics</span>
+<strong>"CCDI"</strong> — <strong>C</strong>omputer Controlled, <strong>C</strong>omputer Integrated, <strong>D</strong>igitally Represented, <strong>I</strong>nteractive
+</div>
+
+<ol>
+<li><strong>Computer Controlled</strong> — all media produced, stored, transmitted by computers</li>
+<li><strong>Integrated</strong> — single system handles all media types together</li>
+<li><strong>Digitally Represented</strong> — analog → digital conversion (digitization)</li>
+<li><strong>Interactive</strong> — three levels:
+<ul>
+<li>Level 1: User selects time/order/speed</li>
+<li>Level 2: User modifies/enriches content</li>
+<li>Level 3: Computer generates genuine results from input</li>
+</ul>
+</li>
+</ol>
+
+<div class="exam-tip">
+<span class="label">Common Exam Question</span>
+<strong>"Describe the characteristics of a multimedia system."</strong> Write all 4 with brief explanation. For the Interactive characteristic, always mention the 3 levels — this shows depth and earns extra marks.
+</div>
+
+<!-- SECTION 7: CHALLENGES -->
+<h2>1.7 Challenges for Multimedia Systems ⭐ <span class="marks">5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Challenges</span>
+<strong>"SSDR-ACC"</strong> — <strong>S</strong>ynchronization, <strong>S</strong>equencing, <strong>D</strong>istributed Network, <strong>R</strong>esource demands, <strong>A</strong>nalyzing non-text data, <strong>C</strong>omplexity/Cost, <strong>C</strong>ompatibility
+</div>
+
+<ul>
+<li><strong>Synchronization</strong> — lip sync, audio-video alignment across media</li>
+<li><strong>Sequencing</strong> — correct order and timing of frames</li>
+<li><strong>Distributed Network</strong> — latency, reliability, bandwidth in networked systems</li>
+<li><strong>Resource Demands</strong> — video needs massive storage + bandwidth</li>
+<li><strong>Analyzing Non-Textual Data</strong> — indexing images/audio is harder than text</li>
+<li><strong>Complexity & Cost</strong> — production and distribution is expensive</li>
+<li><strong>Compatibility</strong> — different formats, browsers, devices, accessibility standards</li>
+</ul>
+
+<div class="real-world">
+<span class="label">Real-World Example</span>
+<strong>YouTube</strong> faces ALL these challenges: synchronizing audio-video, serving billions of requests across distributed CDNs, handling multiple video formats (MP4, WebM), compressing petabytes of data, and ensuring compatibility across phones/browsers/smart TVs.
+</div>
+
+<!-- SECTION 8: COMPONENTS -->
+<h2>1.8 Components of a Multimedia System ⭐ <span class="marks">3-5 marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 5 Components</span>
+<strong>"CSCCD"</strong> — <strong>C</strong>apture, <strong>S</strong>torage, <strong>C</strong>ommunication, <strong>C</strong>omputer, <strong>D</strong>isplay<br>
+Think: The lifecycle — <em>Capture → Store → Communicate → Compute → Display</em>
+</div>
+
+<table>
+<tr><th>Component</th><th>Purpose</th><th>Examples</th></tr>
+<tr><td><strong>Capture Devices</strong></td><td>Input media</td><td>Camera, Microphone, Scanner, Data Gloves</td></tr>
+<tr><td><strong>Storage Devices</strong></td><td>Save media</td><td>Hard Disk, CD-ROM, DVD, SSD</td></tr>
+<tr><td><strong>Communication Networks</strong></td><td>Transmit media</td><td>Ethernet, WiFi, ATM, Internet</td></tr>
+<tr><td><strong>Computer Systems</strong></td><td>Process media</td><td>Workstations, MPEG hardware, DSP chips</td></tr>
+<tr><td><strong>Display Devices</strong></td><td>Output media</td><td>Monitor, Speakers, Projector, Printer</td></tr>
+</table>
+
+<!-- SECTION 9: MSDLC -->
+<h2>1.9 Multimedia Development Life Cycle (MSDLC) ⭐⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Favorite</span>
+<strong>"Explain the application development lifecycle of multimedia systems" (10 marks)</strong> appeared in the model question paper. Write all 5 stages with examples.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 5 Stages</span>
+<strong>"DSTAT"</strong> — <strong>D</strong>efine, de<strong>S</strong>ign, <strong>T</strong>ools, <strong>A</strong>uthor, <strong>T</strong>est<br>
+Think: "D-STAT" — like doing a statistical test on your project!
+</div>
+
+<h3>Stage 1: Defining the System</h3>
+<ul>
+<li>Who is the audience? What is their technical level?</li>
+<li>What is the goal? (Training? Entertainment? Marketing?)</li>
+<li>Interactive or non-interactive?</li>
+<li>Time and budget constraints</li>
+</ul>
+
+<h3>Stage 2: System Design (Most Important Stage)</h3>
+<ul>
+<li>Create content outline and navigation methodology</li>
+<li>Design <strong>storyboards</strong> for scenes and transitions</li>
+<li>Identify gaps in logic through visual mapping</li>
+</ul>
+
+<div class="real-world">
+<span class="label">Real-World</span>
+When <strong>Pixar</strong> creates an animated movie, the System Design phase involves thousands of storyboard drawings that map out every scene before any 3D rendering begins.
+</div>
+
+<h3>Stage 3: Tools Selection</h3>
+<ul>
+<li>Text → Word processors | Images → Photoshop | Video → Premiere Pro</li>
+<li>Audio → Audacity | Integration → Macromedia Director / Adobe Animate</li>
+</ul>
+
+<h3>Stage 4: Authoring/Rendering</h3>
+<ul>
+<li>Combining all media assets into the final product</li>
+<li>Requires skilled multimedia developers</li>
+</ul>
+
+<h3>Stage 5: Testing</h3>
+<ul>
+<li>User testing to find flaws before release</li>
+<li>Check: Readability? User-friendliness? Smooth navigation? Interactivity?</li>
+</ul>
+
+<!-- SECTION 10: KEY FORMULAS -->
+<h2>1.10 Important Formulas & Calculations</h2>
+
+<div class="formula">
+<strong>Audio File Size</strong> = Sampling Rate × Bit Depth × Channels × Duration (seconds) / 8<br>
+Example: 30 sec, 44.1 KHz, 8 bits, Stereo<br>
+= 44100 × 8 × 2 × 30 / 8 = <strong>330,750 bytes ≈ 323 KB</strong>
+</div>
+
+<div class="exam-tip">
+<span class="label">Calculation Tip</span>
+This formula appears in board exams frequently. Remember: divide by 8 to convert bits to bytes. For stereo, multiply channels = 2. For mono, channels = 1.
+</div>
+
+<!-- SECTION 11: EXAM-PREDICTED QUESTIONS -->
+<h2>1.11 Predicted Questions & Answer Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Explain the global structure of multimedia system." (10 marks)</h4>
+<p>✅ Draw diagram + explain all 4 domains + give example for each domain. Write at least 1.5 pages.</p>
+
+<h4>Q2: "What are the different types of medium?" (5 marks)</h4>
+<p>✅ Draw table with 6 types. Include: name, central question, examples. One line description each.</p>
+
+<h4>Q3: "Describe characteristics of a multimedia system." (5 marks)</h4>
+<p>✅ List all 4: CCDI. Expand Interactive with 3 levels.</p>
+
+<h4>Q4: "Explain the multimedia application development lifecycle." (10 marks)</h4>
+<p>✅ All 5 stages (DSTAT) with examples. Draw a flow diagram if possible.</p>
+
+<h4>Q5: "Differentiate between Hypertext and Hypermedia." (3 marks)</h4>
+<p>✅ Hypertext = text-only links. Hypermedia = links to all media types (images, video, audio). WWW = best example of hypermedia.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall Card</span>
+<ul>
+<li><strong>Multimedia</strong> = computer-controlled integration of multiple media types, digitally represented</li>
+<li><strong>4 Domains</strong>: Device (HW) → System (SW) → Application (Tools) → Cross (Sync)</li>
+<li><strong>6 Media Types</strong>: Perception, Representation, Presentation, Storage, Transmission, Info Exchange</li>
+<li><strong>3 Properties</strong>: Combination, Independence, Computer Integration (CIC)</li>
+<li><strong>4 Characteristics</strong>: Computer Controlled, Integrated, Digital, Interactive (CCDI)</li>
+<li><strong>5 MSDLC Stages</strong>: Define, Design, Tools, Author, Test (DSTAT)</li>
+<li><strong>3 Transmission Modes</strong>: Async → Sync → Isochronous (increasing strictness)</li>
+</ul>
+</div>
+
+<footer>
+Unit 1 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with mnemonics, real-world examples & exam strategies
+</footer>
+</div>
+</body>
+</html>

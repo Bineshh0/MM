@@ -1,0 +1,1664 @@
+Unit 5
+Data Compression 
+
+Data Compression is also referred to as bit-rate reduction or source
+
+coding.
+
+This technique is used to reduce the size of large files.
+Data compression is the process of modifying, encoding or
+converting the bits structure of data in such a way that it consumes
+less space on disk.
+
+2023/10/03
+
+Fig.: Data Compression Methods 
+
+© Nishchhal Shrestha
+
+2
+
+Storage Requirement
+Uncompressed graphics, audio and video data require considerable
+
+storage capacity.
+
+For e.g. an image represented in 640 by 480 resolutions with 8 bits
+
+per pixel require 300 kilobytes of storage space.
+
+So, in order to reduce the storage requirement of the multimedia
+
+data it should be compressed.
+
+The compression does not loss the quality of the data i.e. should not
+
+reduce the information content of the data.
+
+For e.g. 90% of the raw audio can be deleted without affecting the
+
+quality of the audio.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+3
+
+Bandwidth Requirement
+Uncompressed data transfer requires greater bandwidth or data rate
+
+for its communication.
+
+If the data is compressed there can be a considerable reduction in
+
+the bandwidth requirement for the transmission of the data.
+
+Coding Requirement
+Redundancy in digital audio, image, and video data.
+Properties of human perception.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+4
+
+ For text, two bytes are used for every 8×8 pixel character.
+
+Character per screen page = (640 × 480) / (8 × 8) = 4,800
+Storage required per screen page = 4,800 × 2 byte
+
+ For vector images, assume that a typical image consists of 500 lines. Each line is defined
+by its coordinates in the x direction and the y direction, and by an 8-bit attribute field.
+Coordinates in the x direction require 10 bits (log2(640)), while coordinates in the y
+direction require 9 bits (log2(480)).
+
+= 9,600 byte = 9.4Kbyte
+
+Bits per line = 9bits + 10bits + 9bits + 10bits + 8bits = 46bits
+Storage required per screen page = 500 × (46/8)
+
+= 2,875 byte = 2.8Kbyte.
+
+ Individual pixels of a bitmap can be coded using 256 different colors, requiring a single
+
+byte per pixel.
+
+Storage required per screen page = 640×480 ×1byte
+
+= 307,200 byte = 300Kbyte
+
+Uncompressed speech of telephone quality,
+Uncompressed stereo audio signal of CD quality
+Video
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+5
+
+Compression Ratio
+Data compression ratio is defined as the ratio between the
+
+uncompressed size and compressed size.
+
+A representation that compresses a files storage size from 10 MB to
+2 MB has a compression ratio of 10/2 = 5 also notated as an explicit
+ratio, 5: 1 or as an implicit ratio, 5/1.
+
+The compression ratio of lossy video codes is nearly always far
+
+superior to that of the audio and still-image equivalents.
+
+In Compression, a series of techniques used for the reduction of
+space, bandwidth, cost, transmission, generating time, and the
+storage of data.
+
+It is a computer process using algorithms that reduces the size of
+
+electronic documents so they occupy less digital storage space.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+6
+
+Lossless Data Compression
+
+ It is used to compress the files without losing an original file's quality and data.
+
+ Here, file size is reduced, but the quality of data remains the same.
+
+ The main advantage is that the original data can be restore in its original form
+
+after the decompression.
+
+ Lossless data compression mainly used in the sensitive documents, confidential
+
+information, and PNG, RAW, GIF, BMP file formats.
+
+ Some techniques are Run Length Encoding (RLE), Lempel Ziv-Welch (LZW),
+
+Huffman Coding, Arithmetic Coding.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+7
+
+Fig.: Image Shows Lossless Compression
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+8
+
+Lossy Data Compression
+
+It is used to compress larger files into smaller files.
+
+In this compression technique, some specific amount of data and quality are
+
+removed (loss) from the original file.
+
+It takes less memory space from the original file due to the loss of original data
+
+and quality.
+
+This technique is generally useful when the quality of data is not first priority.
+
+Some important techniques are Transform coding, Discrete Cosine Transform
+
+(DCT), Discrete Wavelet Transform (DWT).
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+9
+
+Fig.: Image Shows Lossy Compression
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+10
+
+S.N. Lossless data compression
+
+Lossy data compression
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+In Lossless data compression, there is no loss of
+any data and quality.
+In lossless, the file is restored in its original form.
+
+Lossless data compression algorithms are Run
+Length Encoding, Huffman encoding, Shannon
+fano encoding, Arithmetic encoding, Lempel Ziv
+Welch encoding, etc.
+Lossless compression is mainly used to compress
+text-sound and images.
+As compare to lossy data compression, lossless
+data compression holds more data.
+File quality
+compression.
+Lossless data compression mainly supports RAW,
+BMP, PNG, WAV, FLAC, and ALAC file types.
+
+is high in the
+
+lossless data
+
+data
+
+algorithms
+
+compression
+
+In Lossy data compression, there is a loss of
+quality and data, which is not measurable.
+In Lossy, the file does not restore in its original
+form.
+Lossy
+are:
+Transform coding, Discrete Cosine Transform,
+Discrete Wavelet Transform, fractal compression,
+etc.
+Lossy compression is mainly used to compress
+audio, video, and images.
+As compare to lossless data compression, lossy
+data compression holds less data.
+File quality is low in the lossy data compression.
+
+Lossy data compression mainly supports JPEG,
+GIF, MP3, MP4, MKV, and OGG file types.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+11
+
+Overview of Some Coding and Compression Techniques
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+12
+
+Entropy Coding
+ Entropy coding is used regardless of the media’s specific characteristics.
+ The data stream to be compressed is considered to be a simple digital
+
+sequence and the semantics of the data is ignored.
+
+ It is concerned solely with how the information is represented.
+
+Source Coding
+ Source coding takes into account the semantics and the characteristics of
+
+the data.
+
+ The degree of compression that can be achieved depends on the data
+
+contents.
+
+ Source coding is a lossy coding process in which there is some loss of
+information content. For e.g. in case of speech the speech is transformed
+from the time domain to frequency domain.
+
+e.g. Differential Pulse Code Modulation, Delta Modulation, Fast Fourier
+
+Transform, Discrete Fourier Transform, Sub-band coding etc.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+13
+
+Hybrid Coding
+
+This type of coding mechanism involve the combine use of both the
+
+source coding and the entropy coding.
+
+It enhance the compression ratio by preserving the quality of
+
+information content.
+
+eg. MPEG, JPEG, H.261, DVI techniques.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+14
+
+Major Steps of Data Compression
+
+1) Preparation
+Preparation includes analog to digital conversion and generating an appropriate
+
+digital representation of the information.
+
+An image is divided into blocks of 4*4 or 8*8 pixels, and represented by a fixed
+
+number of bits per pixel.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+15
+
+2) Processing
+This involves the conversion of the information from the time
+domain to the frequency domain by using DCT (discrete cosine
+transform).
+
+In the case of motion video compression, inter-frame coding uses a
+
+motion vector for each 8*8 block.
+
+3) Quantization
+It defines discrete level or values that the information is allowed to
+
+take.
+
+This process involves the reduction of precision.
+The quantization process may be uniform or it may be differential
+
+depending upon the characteristics of the picture.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+16
+
+4) Entropy Encoding
+
+This is the lossless compression method where the semantics of data
+
+is ignored but only its characteristics are considered.
+
+It may be run length coding or entropy coding.
+
+After compression, the compressed video stream contains the
+
+specification of the image starting point and an identification of the
+
+compression technique may be the part of the data stream.
+
+The error correction code may also be added to the stream.
+
+Decompression is the inverse process of compression.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+17
+
+Basic Compression Techniques
+1) Run Length Coding
+It is the simplest method of compression.
+It can be used to compress data made of any combination of symbols
+which does not need to know the frequency of occurrence of
+symbols.
+
+The general idea is to replace consecutive repeating occurrences of a
+symbol by one occurrence of the symbol followed by the number of
+occurrences.
+
+Diatomic encoding is a variation of run-length encoding based on a
+
+combination of two data bytes.
+
+This technique determines the most frequently occurring pairs of
+bytes. For e.g. in english language e, t, th, a, s, re, in and he occurs
+most frequently.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+18
+
+Example 1
+
+Example 2
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+19
+
+Example 3
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+20
+
+Drawbacks
+
+It is not very effective for compressing data that contains a lot of
+
+randomness or complexity. In these cases, RLE may increase the data
+
+size because it requires additional symbols to represent the data.
+
+It is not very flexible. It can only identify consecutive runs of the
+
+same data value and cannot handle more complex patterns or
+
+variations in the data.
+
+eg. AABCCD  A02B01C02D01
+
+XYZ  X01Y01Z01
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+21
+
+Huffman Coding
+Huffman coding is a lossless data compression algorithm also known
+
+as data compression encoding.
+
+It is widely used in image compression.
+The idea is to assign variable-length codes to input characters,
+lengths of the assigned codes are based on the frequencies of
+corresponding characters.
+
+Huffman encoding idea are mention in following steps:
+
+It assigns a variable-length code to all the given characters.
+The code length of a character depends on how frequently it
+
+occurs in the given text or string.
+
+A character gets the smallest code if it frequently occurs.
+A character gets the largest code if it least occurs.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+22
+
+The major steps involved in Huffman coding:
+
+First, construct a Huffman tree from the given input string or
+
+characters or text.
+
+Assign, a Huffman code to each character by traversing over the
+
+tree.
+
+Prefix rule
+The variable-length codes assigned to input characters are Prefix
+Codes, means the codes (bit sequences) are assigned in such a way
+that the code assigned to one character is not the prefix of code
+assigned to any other character.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+23
+
+Huffman Tree
+Step 1: For each character of the node, create a leaf node. The leaf
+
+node of a character contains the frequency of that character.
+
+Step 2: Set all the nodes in sorted order according to their frequency.
+Step 3: There may exist a condition in which two nodes may have the
+
+same frequency. In such a case, do the following:
+1. Create a new internal node.
+2. The frequency of the node will be the sum of the frequency
+
+of those two nodes that have the same frequency.
+
+3. Mark the first node as the left child and another node as the
+
+right child of the newly created internal node.
+Step 4: Repeat step 2 and 3 until all the node forms a single tree.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+24
+
+Example
+Let us take any four characters and their frequencies, and sort this
+
+list by increasing frequency.
+
+To represent 4 characters, 2 bit is sufficient so take initially two bits
+
+for each character this is called fixed length character.
+
+Character
+
+Frequencies
+
+A
+
+T
+
+E
+
+O
+
+03
+
+07
+
+10
+
+05
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+25
+
+Sort these characters according to their frequencies in non-decreasing 
+order.
+
+Character
+
+Frequencies
+
+Code
+
+A
+O
+
+T
+
+E
+
+03
+05
+
+07
+
+10
+
+00
+01
+
+10
+
+11
+
+Before using Huffman algorithm, total number of bits required is 
+
+nb = 3*2+5*2+7*2+10*2
+
+= 06+10+14+20
+= 50 bits
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+26
+
+Using Huffman algorithm,
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+27
+
+Now from variable length code, the code sequence is;
+
+Character
+A
+
+Frequencies
+03
+
+O
+
+T
+E
+
+05
+
+07
+10
+
+Code
+110
+
+111
+
+10
+0
+
+After using Huffman algorithm, total number of bits required is
+
+nb = 3*3+5*3+7*2+10*1
+
+= 09+15+14+10
+= 48 bits
+
+So,
+
+((50-48)/50)*100% = 4%
+
+Here, in small example, there is 4% of space is saved by using Huffman algorithm.
+If large example is taken, large space is saved.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+28
+
+Example 2
+
+Here, no of character = 6
+No of bits required to represent character = 2^3 i.e. code length will be 3.
+Bits used before coding: 5*3 +9*3 + 12*3 + 13*3 +16*3 + 45*3 = 300
+Bits used after coding: 5*5 + 9*5 + 12*4 + 13*3 + 16*2 + 45*1 = 234
+Therefore, (300-234)/300 = 22% of space is saved after Huffman coding.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+29
+
+Example 3
+Character
+
+Frequency
+
+Example 4
+Character
+
+Frequency
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+G
+
+15
+
+10
+
+1
+
+13
+
+4
+
+12
+
+3
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+G
+
+15
+
+9
+
+6
+
+10
+
+2
+
+3
+
+1
+
+Example 5
+A certain source emits symbols {A, B, C, D, E} with corresponding
+probabilities. P(A) = 0.06, P(B) = 0.48, P(C) = 0.02, P(D) = 0.20,
+P(E) = 0.24. Create a Huffman code tree and also derive the Huffman
+code for each symbol.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+30
+
+LZW (Lempel–Ziv–Welch) Compression
+ The LZW compression algorithm is a lossless data compression
+technique that was first introduced by Abraham Lempel, Jacob Ziv,
+and Terry Welch in 1984.
+
+ Its primary goal is to reduce the size of data files without losing any
+
+information during compression and decompression.
+
+ The LZW algorithm is widely used in various applications, including
+
+image compression, text compression, and file compression.
+
+ Compression is done by building a dictionary of previously seen
+
+strings.
+
+ It performs coding of groups of characters of varying lengths.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+31
+
+Pseudocode
+
+Initialize table with single character strings
+P = first input character
+WHILE not end of input stream
+
+C = next input character
+IF P + C is in the string table
+
+P = P + C
+
+ELSE
+
+output the code for P
+
+add P + C to the string table
+P = C
+
+END WHILE
+
+output code for P 
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+32
+
+Steps
+Source sequence is sequentially parsed into strings that have not
+
+appeared so far.
+
+After every separation, look input sequence until shortest string is
+
+found which is not marked before.
+
+Code this phrase by giving the location f prefix and value of last bit.
+
+Example 1
+
+AABABBBABAABABBBABBABB
+
+Solution
+
+A | AB | ABB | B | ABA | ABAB | BB | ABBA | BB
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+33
+
+Position
+
+Sequence
+
+Numerical 
+Representation
+
+1
+
+A
+
+ϕA
+
+2
+
+AB
+
+1B
+
+3
+
+ABB
+
+2B
+
+4
+
+B
+
+ϕB
+
+5
+
+ABA
+
+2A
+
+6
+
+ABAB
+
+5B
+
+7
+
+BB
+
+4B
+
+8
+
+ABBA
+
+3A
+
+9
+
+BB
+
+7
+
+Code
+
+0000
+
+0011
+
+0101 0001
+
+0100
+
+1011
+
+1001
+
+0110
+
+0111
+
+Code for A  0, B  1
+
+Example 2: BAABABBBAABBBBAA
+
+Example 3 : BABAABAAA
+
+Example 4: BABAABRRRA
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+34
+
+Arithmetic coding
+
+ Arithmetic coding is a type of entropy encoding utilized in lossless data
+
+compression.
+
+ A string of characters, for example, the words “hey” is represented for utilizing a
+
+fixed number of bits per character.
+
+ Arithmetic coding yields a single code word for each encoded string of
+
+characters.
+
+ The first step is to divide the numeric range from 0 to 1 into a number of
+
+different characters present in the message to be sent (including the termination
+
+character) and the size of each segment by the probability of the related
+
+character.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+35
+
+JPEG (Joint Photographic Experts Group)
+JPEG is an image compression standard which was developed by
+
+"Joint Photographic Experts Group".
+
+JPEG is a lossy image compression method.
+JPEG compression uses the DCT (Discrete Cosine Transform) method
+
+for coding transformation.
+
+It allows a tradeoff between storage size and the degree of
+
+compression can be adjusted.
+
+JPEG is significant in compression because MPEG or the standard for
+motion picture compression is just the JPEG encoding applied to
+each frame separately.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+36
+
+There are some requirements of JPEG standard.
+ The JPEG implementation should be independent of image size.
+ The JPEG implementation should be applicable to any image and pixel
+
+aspect ratio.
+
+ Color
+
+representation itself should be independent of
+
+the special
+
+implementation.
+
+ Image content may be of any complexity, with any statistical
+
+characteristics.
+
+ The JPEG standard specification should be state of art(or near) regarding
+
+the compression factor and achieved image quality.
+
+ Processing complexity must permit a software solution to run on as many
+
+available standard processors as possible.
+
+ Additionally, the use of specialization hardware should substantially
+
+enhance image quality.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+37
+
+JPEG Modes
+
+ Lossy sequential DCT-based mode (baseline process, base mode) must be
+
+supported by every JPEG decoder.
+
+ Expanded lossy DCT-based mode provides a set of further enhancements
+
+to the base mode.
+
+ Lossless mode has a low compression ratio and allows a perfect
+
+reconstruction of the original image.
+
+ Hierarchical mode accommodates images of different resolutions by using
+
+algorithms defined for the other three modes.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+38
+
+Fig.: Steps of the JPEG compression technique
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+39
+
+Step 1: Block Preparation
+This step involves the block preparation.
+For e.g. assume the input to be 640*480 RGB image with 24 bits/pixel.
+The luminance and chrominance component of the image is calculated using the YIQ
+
+model for NTSC system.
+
+Y=0.30R + 0.59G + 0.11B
+I= 0.60R – 0.28G – 0.32B
+Q= 0.21R – 0.52G + 0.31B
+
+For PAL system, YUV model is used.
+Separate matrices are constructed for Y, I and Q each elements in the range of 0 and 255.
+The square blocks of four pixels are averaged in the I and Q matrices to reduce them to
+
+320*240. Thus the data is compressed by a factor of two.
+
+Now, 128 is subtracted from each element of all three matrices to put 0 in the middle of
+
+the range.
+
+Each image is divided up into 8*8 blocks. The Y matrix has 4800 blocks; the other two
+
+have 1200 blocks.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+40
+
+Step 2: Discrete Cosine Transformation
+Discrete Cosine Transformation is applied to each 7200 blocks separately.
+
+The output of each DCT is an 8*8 matrix of DCT coefficients.
+
+DCT element (0,0) is the average value of the block.
+
+Step 3: Quantization
+In this step, the less important DCT coefficients are wiped out.
+
+This transformation is done by dividing each of the coefficients in the 8*8 DCT
+
+matrix by a weight taken from a table.
+
+If all the weights are 1, the transformation does nothing but if the weights
+increase sharply from the origin, higher spatial frequencies are dropped quickly.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+41
+
+Step 4: Differential Quantization
+This step reduces the (0,0) value of each block by replacing it with the amount it
+
+differs from the corresponding element in the previous block.
+
+These elements are the averages of their respective blocks, they should change
+slowly, so taking the differential values should reduce most of them to small
+values.
+
+The (0,0) values are referred to as the DC components; the other values are the
+
+AC components.
+
+Step 5: Run length Encoding
+This step linearizes the 64 elements and applies run-length encoding to the list.
+In order to concentrate zeros together, a zigzag scanning pattern is used.
+Finally run length coding is used to compress the elements.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+42
+
+Step 6: Statistical Encoding
+Huffman encodes the numbers for storage or transmission, assigning
+
+common numbers shorter codes than uncommon ones.
+
+JPEG produces a 20:1 or even better compression ratio.
+Decoding a JPEG image requires running the algorithm backward and
+
+it is roughly symmetric.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+43
+
+Lossy Sequential DCT- based Mode
+ After image preparation, the uncompressed image samples are grouped into
+
+data units of 8×8 pixels.
+
+ In this baseline mode, each sample is encoded using p=8 bit. Each pixel is an
+
+integer in the range 0 to 255.
+
+ A block consists of 64 samples of one component that make up the image.
+ Each block of samples is transformed to a block of coefficients by the forward
+
+discrete cosine transform (FDCT).
+
+ The coefficients are then quantized and entropy-encoded.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+44
+
+1. Image Processing
+ It basically involves the block preparation where the image samples are
+
+grouped into 8*8 pixels and passed to the encoder.
+
+ Then Discrete Cosine Transformation is applied to the blocks where the
+pixel values are shifted into the range [-128,127] with zero as the center.
+
+ Each of these values is then transformed using Forward DCT (FDCT).
+ DCT is similar to Discrete Fourier Transformation as it maps the values
+
+from the time to the frequency domain.
+
+ The following FDCT (Forward DCT) is then applied to each transformed
+
+pixel value.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+45
+
+This transformation must be carried out 64 times per data unit.
+The result is 64 coefficients Svu.
+Due to the dependence of DCT on the Discrete Fourier Transform
+(DFT), which maps values from the time domain to the frequency
+domain, each coefficient can be regarded as a two-dimensional
+frequency.
+
+2. Quantization
+The JPEG application provides a table of 64 entries.
+Each entry will be used for the quantization of one of the 64 DCT-
+
+coefficients.
+
+Each of the 64 coefficient can be adjusted separately.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+46
+
+Quantization is performed according to the formula:
+
+The greater the table entries, the coarser the quantization.
+Dequantization is performed prior to the IDCT according to the
+
+formula:
+
+Rvu = Sqvu × Qvu
+
+Quantization and de-quantization must use the same tables.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+47
+
+3. Entropy Encoding
+During the initial step of entropy encoding, the quantized DC-coefficients
+
+are treated separately from the quantized AC-coefficients.
+
+The DC-coefficient determines the basic color of the data units.
+The DCT processing order of the AC coefficients involves the zigzag
+
+sequence to concentrate the number of zeros.
+
+AC coefficient are DCT coefficients for which the frequency in one or both
+
+dimensions is non zero.
+
+DC coefficient are DCT coefficients for which the frequency in one or both
+
+dimensions is zero
+
+JPEG specifies Huffman and arithmetic encoding as entropy encoding
+
+methods.
+
+In lossy sequential DCT-based mode, only Huffman encoding is allowed.
+In lossy sequential mode the framework of the whole picture is not formed
+
+but parts of it are drawn i.e. sequentially done.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+48
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+49
+
+Fig.: Example of DCT and IDCT
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+50
+
+Fig.: Quantization effect
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+51
+
+Fig.: Example of sequential picture preparation, here using the lossy DCT based mode.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+52
+
+Expanded/Progressive DCT-based Mode
+This method produces a quick low-resolution version of the image,
+
+which is gradually (progressively) refined to higher resolutions.
+
+This is particularly useful if the medium separating the coder and
+decoder has a low bandwidth (e.g., a 14.4K modem connection to
+the Internet, in turn providing a slow connection to a remote image
+database).
+
+This is similar to the sequential DCT-based algorithm, but the image
+
+is encoded in multiple scans.
+
+For the expanded lossy DCT-based mode, JPEG specifies progressive
+
+encoding in addition to sequential encoding.
+
+At first, a very rough representation of the image appears which is
+
+progressively refined until the whole image is formed.
+This progressive coding is achieved by layered coding.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+53
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+54
+
+Fig.: Progressive picture presentation: (a) first phase, very unsharp image;
+(b) second phase, unsharp image; (c) third phase, sharp image.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+55
+
+Progressiveness is achieved in two different ways:
+By using a spectral selection in the first run only, the quantized DCT
+coefficients of low frequencies of each data unit are passed in the
+In successive runs, the coefficients of higher
+entropy encoding.
+frequencies are processed.
+
+Successive approximation transfers all of the quantized coefficients in
+each run, but single bits are differentiated according to their
+significance. The most-significant bits are encoded first, then the
+less-significant bits.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+56
+
+Lossless Mode
+The lossless mode uses single pixels as data units during image
+
+preparation.
+
+Between 2 and 16 bits can be used per pixel.
+Although all pixels of an image must use the same precision, one can
+
+also conceive of adaptive pixel precision.
+
+Fig.: Lossless mode, based on prediction
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+57
+
+This mode is used when it is necessary to decode a compressed
+
+image identical to the original.
+
+Compression ratios are typically only 2:1.
+Rather than grouping the pixels into 8x8 blocks, data units are
+
+equivalent to single pixels.
+
+Image processing and quantization use a predictive technique, rather
+
+than a transformation encoding one.
+
+For a pixel X in the image, one of 8 possible predictors is selected
+
+(see table below).
+
+The prediction selected will be the one which gives the best result
+from the a priori known values of the pixel's neighbors, A, B, and C.
+The number of the predictor as well as the difference of the
+prediction to the actual value is passed to the subsequent entropy
+encoding.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+58
+
+Fig.: Predictors in lossless mode.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+59
+
+Hierarchical Mode
+This mode uses either the lossy DCT-based algorithms or the lossless
+
+compression technique.
+
+The main feature of this mode is the encoding of an image at
+i.e., the encoded data contains images at
+
+different resolutions,
+several resolutions.
+
+This involves the sampling of images at higher resolutions at first and
+then subsequently reducing the horizontal and vertical resolution.
+
+The compressed image is subtracted from the previous result.
+The process is repeated until
+
+the full
+
+resolution is reduced
+
+considerably and no further compression is possible.
+
+This requires more storage but as images at different resolution are
+available the systems using low resolution need not decode the
+image as the low resolution image is easily available.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+60
+
+MPEG (Motion Picture Expert Group)
+The Motion Pictures Expert Group was formed by the ISO to
+formulate a set of standards relating to a range of multimedia
+applications that involve the use of video with sound.
+
+The coders associated with the audio compression part of these
+standards are known MPEG audio coders and a number of these use
+perceptual coding.
+
+MPEG can deliver a data rate of at most 1856000 bits/second, which
+
+should not be exceeded.
+
+Data rates for audio are between 32 and 448 Kbits/second; this data
+
+rate enables video and audio compression of acceptable quality.
+
+Different versions of MPEG are MPEG-1, MPEG-2, MPEG-3 etc.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+61
+
+MPEG compression removes two types of redundancies.
+1. Spatial redundancy
+ Pixel values are not independent, but are correlated with their neighbor
+both within the same frame and across frames. So, to some extent, the
+value of a pixel is predictable given the values of neighboring pixels.
+
+ It is removed with the help of DCT compression.
+
+2. Temporal redundancy
+ Pixels in two video frames that have the same values in the same location (some
+
+objects repeated again and again in every frame).
+
+ It is removed with the help of Motion compensation technique Macroblock.
+ It is the basic hierarchical component used achieving high level of compression.
+ The key to achieving a high rate of compression is to remove much redundant
+
+information as possible.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+62
+
+MPEG constructs three types of pictures.
+1. I-frames (Intracoded Images)
+I-frames are encoded without reference to any other frames.
+Each frame is treated as a separate (digitized) picture and the Y, Cb,
+and Cr matrices are encoded independently using the JPEG
+algorithm.
+
+The level of compression obtained with I-frames is relatively small.
+I-frames must be present in the output stream at regular intervals in
+order to allow for the possibility of the contents of an encoded I-
+frame being corrupted during transmission.
+
+The number of
+
+frames/pictures between successive I-frames is
+
+known as a group of pictures or GOP.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+63
+
+2. P-frames (Predictive-Coded Frames)
+The encoding of a P-frame is relative to the contents of either a
+
+preceding I-frame or a preceding P-frame.
+
+P-frames are encoded using a combination of motion estimation and
+motion compensation and hence significantly higher levels of
+compression can be obtained.
+
+The number of frames between a P-frame and the immediately
+
+preceding I- or P-frame is called the prediction span.
+
+P-frames consist of I-frame macro blocks and six predictive macro
+
+blocks.
+
+The coder must determine if a macro block should be coded
+
+predicatively or as a macro block of an I-frame.
+
+A P-frame can contain macro blocks that are encoded using the same
+
+technique as I-frames.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+64
+
+3. B-frames (Bi-directionally predictive-coded frames)
+The content of the B-frames are predicted using search regions in
+
+both past and future frames.
+
+In addition to allowing for occasional fast moving objects, this also
+
+provides better motion estimation.
+
+For example, an object moves in front of or behind or another
+
+object.
+
+B-frames provide the highest level of compression and are not
+involved in the coding of other frames that do not propagate errors.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+65
+
+MPEG Compression Process/Steps
+1) Reduction of the Resolution
+ MPEG uses YUV model instead of RGB .
+ A conversion from RGB-colour-space into YUV colour components help to
+
+use this effect for compression.
+
+ The chrominance components U and V can be reduced (subsampling) to
+half of the pixels in horizontal direction (4:2:2), or a half of the pixels in
+both the horizontal and vertical (4:2:0).
+
+2) Motion Estimation
+ An MPEG video can be understood as a sequence of frames. Two
+successive frames of a video sequence often have small differences
+(except in scene changes), the MPEG-standard offers a way of reducing
+this temporal redundancy.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+66
+
+3) Motion Compensation and image substitution
+Motion vector produced during motion estimation is used to reduce
+
+file size and bandwidth.
+
+4) Discrete Cosine Transform (DCT)
+DCT allows,
+
+similar
+
+to the Fast Fourier Transform (FFT), a
+
+representation of image data in terms of frequency components.
+The frame-blocks (8x8 or 16x16 pixels) can be represented as
+
+frequency components.
+
+The transformation into the frequency domain is described by the
+
+following formula.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+67
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+68
+
+5) Quantization
+It is the process of reducing the number of bits needed to store an
+
+integer value by reducing the precision of integer.
+
+During quantization, the DCT are divided by a quantization matrix,
+
+which takes into account human visual perception.
+
+The human eyes are more reactive to low frequencies than to high
+
+ones.
+
+Higher frequencies end up with a zero entry after quantization and
+
+the domain was reduced significantly.
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+69
+
+6. Run length encoding
+RLE is applied to AC components because AC components have a lot
+
+of zeros in it.
+
+It encodes in pair of (skip, value) in which skip is non zero value and
+
+value is actual coded value of the non zero components.
+
+7. Encoding Entropy
+Encoding entropy is mainly done by Huffman coding. It reduces file
+
+size in huge amount and finally
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+70
+
+THANK YOU
+
+2023/10/03
+
+© Nishchhal Shrestha
+
+71
+
+

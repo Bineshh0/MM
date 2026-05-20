@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Images and Graphics | Detailed Notes</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}.container{max-width:900px;margin:0 auto}h1{font-size:1.8rem;background:linear-gradient(135deg,#6bcb77,#90ee90);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}h2{color:#6bcb77;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#6bcb7710;border-left:4px solid #6bcb77;border-radius:0 8px 8px 0}h3{color:#90ee90;font-size:1.05rem;margin:20px 0 8px}h4{color:#aaffaa;font-size:.95rem;margin:14px 0 6px}p{margin-bottom:10px;font-size:.92rem}ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}li{margin-bottom:6px}.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}.def strong{color:#6bcb77}table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}th,td{padding:10px;border:1px solid #1e1e30;text-align:left}th{background:#1a1a2e;color:#6bcb77;font-weight:600}tr:nth-child(even){background:#0e0e18}.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}.warn strong{color:#ffd93d}.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff}
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🖼️ Unit 3: Images and Graphics</h1>
+<p class="sub">Detailed Notes — CSC 319 | 6 Teaching Hours</p>
+
+<h2>3.1 Digital Image Representation</h2>
+<div class="def"><strong>Digital Image</strong> = a matrix of numeric values, each representing a quantized intensity value. Smallest element = <strong>pixel</strong> (picture element).</div>
+<ul>
+<li>Image dimensions = width × height in pixels (e.g., 500×400 = 200,000 pixels)</li>
+<li><strong>Gray scale</strong>: 0 (black) to 255 (white) for 8-bit</li>
+<li><strong>RGB</strong>: 3 integers (0-255) for Red, Green, Blue</li>
+<li><strong>RGBA</strong>: RGB + alpha (opacity)</li>
+<li><strong>Binary image</strong>: only 0 and 1 (black and white)</li>
+</ul>
+
+<h3>Image Depth (bits per pixel)</h3>
+<table>
+<tr><th>Depth</th><th>Colors</th><th>Description</th></tr>
+<tr><td>1-bit</td><td>2</td><td>Black & white bitmap</td></tr>
+<tr><td>4-bit</td><td>16</td><td>EGA/VGA low resolution</td></tr>
+<tr><td>8-bit</td><td>256</td><td>Indexed color (CLUT) or 256 gray levels</td></tr>
+<tr><td>16-bit</td><td>65,536</td><td>Hi-color (5R+6G+5B)</td></tr>
+<tr><td>24-bit</td><td>16.7M</td><td>True color (8 bits each for R,G,B)</td></tr>
+<tr><td>32-bit</td><td>4.3B</td><td>True color + alpha channel</td></tr>
+</table>
+
+<h3>Image Properties</h3>
+<ul>
+<li><strong>Intensity</strong>: n-bit → 2ⁿ possible values (0 to 2ⁿ-1)</li>
+<li><strong>Resolution</strong>: depends on distance between pixel grids</li>
+<li><strong>File size = W × L × n</strong> (width × height × bits per pixel)</li>
+</ul>
+
+<h2>3.2 Image Formats</h2>
+<h3>1. Captured Image Format</h3>
+<ul>
+<li>Comes from image frame grabber (VideoPix card, etc.)</li>
+<li>Parameters: <strong>Spatial Resolution</strong> (pixel × pixel) + <strong>Color Encoding</strong> (bits/pixel)</li>
+</ul>
+
+<h3>2. Stored Image Format</h3>
+<ul>
+<li>2D array of values — each value represents pixel data</li>
+<li>Can store: RGB values, color indices, compressed data</li>
+<li>Common formats: GIF, JPEG, TIFF, PNG, BMP, PostScript</li>
+</ul>
+
+<h2>3.3 Bitmap vs Vector Graphics ⭐⭐</h2>
+<div class="warn"><strong>⚠️ Asked 4 times!</strong> Know the differences thoroughly.</div>
+<table>
+<tr><th>Bitmap (Raster)</th><th>Vector</th></tr>
+<tr><td>Made of pixels (dots)</td><td>Made of mathematical formulas, co-ordinates, shapes</td></tr>
+<tr><td>Resolution-dependent (quality loss on scaling)</td><td>Resolution-independent (scales without quality loss)</td></tr>
+<tr><td>Large file sizes</td><td>Small file sizes</td></tr>
+<tr><td>Photos, complex images</td><td>Logos, line art, banners, buttons, maps</td></tr>
+<tr><td>Harder to edit individual elements</td><td>Easier to edit; clean edges</td></tr>
+<tr><td>Formats: BMP, JPEG, PNG, GIF, TIFF</td><td>Formats: SVG, AI, EPS, CDR</td></tr>
+</table>
+
+<h3>Graphics Format</h3>
+<ul>
+<li>Specified through <strong>graphics primitives</strong> (line, rectangle, circle) and <strong>attributes</strong> (style, width, color)</li>
+<li>Types: PHIGS, GKS</li>
+<li>Advantages: data reduction, easier manipulation | Disadvantage: needs conversion to pixel representation</li>
+</ul>
+
+<h2>3.4 Image Synthesis, Analysis and Processing</h2>
+<p>Computer image processing = <strong>image synthesis (generation)</strong> + <strong>image analysis (recognition)</strong></p>
+
+<h3>Dynamics in Graphics</h3>
+<ul>
+<li><strong>Motion Dynamics</strong> — objects moved/rotated relative to observer (or observer moves, or both)</li>
+<li><strong>Update Dynamics</strong> — shape, color, properties of objects change</li>
+</ul>
+
+<h3>Framework of Interactive Graphics Systems (3 Components)</h3>
+<ol>
+<li><strong>Application Model</strong> — stores descriptions of primitives, attributes, relationships in application database</li>
+<li><strong>Application Program</strong> — converts model descriptions to graphics system commands (extraction + conversion)</li>
+<li><strong>Graphics System</strong> — intermediary between application and display; performs output transformations (model→view) and input transformations (user→model changes)</li>
+</ol>
+
+<h3>Graphics I/O Hardware</h3>
+<ul>
+<li><strong>Input</strong>: Mice, Tablets, Trackball (rotates), Spaceball (3D translation), Data Glove (hand position + finger movement)</li>
+<li><strong>Output</strong>: Raster displays (refresh buffer, pixel matrix, refresh rate ≥60 Hz)</li>
+</ul>
+
+<h2>3.5 Dithering ⭐</h2>
+<div class="def"><strong>Dithering</strong> = process of creating illusion of new colors/shades by varying the pattern of dots. Also called <strong>halftoning</strong>. Uses eye's <strong>spatial integration</strong> capability.</div>
+<ul>
+<li>Expands range of available intensity using fewer actual colors</li>
+<li>Reduces overall sharpness; introduces grainy pattern</li>
+</ul>
+
+<h3>Two Techniques:</h3>
+<h4>1. Clustered-dot Ordered Dithering (Halftoning)</h4>
+<ul>
+<li>Four adjacent pixels used to present one color intensity</li>
+<li>0 to 4 pixels illuminated = 5 intensity levels from a 2×2 block</li>
+<li>Uses dither matrix; for devices that can't display individual dots (e.g., laser printers)</li>
+</ul>
+
+<h4>2. Dispersed-dot Ordered Dithering</h4>
+<ul>
+<li>For devices that CAN display individual dots (CRT displays)</li>
+<li>Using 2×2 pattern: 5 intensities per color × 3 colors = 5×5×5 = <strong>125 color combinations</strong></li>
+</ul>
+
+<h2>3.6 Image Analysis</h2>
+<ul>
+<li>Extracting descriptions of objects from images</li>
+<li>Evaluating intensity, hue, saturation, centroid, detecting patterns</li>
+<li>Applications: aerial surveillance, medicine, machine vision, criminology</li>
+</ul>
+
+<h2>3.7 Image Recognition Steps ⭐⭐ (VERY IMPORTANT)</h2>
+<div class="warn"><strong>⚠️ Asked 4 times!</strong> Learn all 6 steps with examples.</div>
+
+<div class="diagram">
+Image Formatting → Conditioning → Labeling → Grouping → Extracting → Matching
+</div>
+
+<h3>1. Image Formatting</h3>
+<p>Capturing image from camera → generating digital representation (pixels). Converting to digital form.</p>
+
+<h3>2. Conditioning</h3>
+<p>Eliminating/suppressing unwanted variations or <strong>noise</strong>. Context-independent, uniformly applied. Estimates informative pattern from observed image.</p>
+
+<h3>3. Labeling</h3>
+<p>Determines what spatial events each pixel participates in. Key example: <strong>Edge Detection</strong>.</p>
+<ul>
+<li>Edge = discontinuous change in image attribute (e.g., intensity)</li>
+<li>After edge detection → <strong>Thresholding</strong> (filter significant edges, remove others)</li>
+<li>Other operations: corner finding, shape primitive identification</li>
+</ul>
+
+<h3>4. Grouping</h3>
+<p>Arranging pixels/events into meaningful shapes and structures.</p>
+<ul>
+<li>Involves calculation of neighborhood, connectivity, adjacency</li>
+<li>Edges grouped into lines (line fitting), curves into circles/other structures</li>
+</ul>
+
+<h3>5. Extracting</h3>
+<p>Computing data and attributes: <strong>centroid, angular orientation, intensity, spatial position</strong>.</p>
+<ul>
+<li>Measures topological/spatial relationships between groupings</li>
+<li>e.g., whether two groupings touch, are close, or one is above another</li>
+</ul>
+
+<h3>6. Matching</h3>
+<p>Relating image to pre-defined objects, shapes, or structures.</p>
+<ul>
+<li><strong>Template matching</strong> — compare examined pattern with stored templates</li>
+<li>Determines interpretation, associates image events with 3D objects or 2D shapes</li>
+</ul>
+
+<h2>3.8 Image Transmission</h2>
+<p>Transmitting digital images through networks. Requirements: accommodate bursty data, reliable transport.</p>
+
+<h3>Three Formats:</h3>
+<ol>
+<li><strong>Raw Image Data</strong> — uncompressed (Size = Resolution × Quantization, e.g., 640×480×8 = 2,457,600 bits)</li>
+<li><strong>Compressed Image Data</strong> — compressed using JPEG/MPEG before transmission</li>
+<li><strong>Symbolic Image Data</strong> — represented as primitives + attributes (used in computer graphics)</li>
+</ol>
+
+<h2>3.9 Color Systems in Multimedia ⭐⭐</h2>
+<div class="warn"><strong>⚠️ Asked 4 times!</strong> Know all 4 color models.</div>
+
+<h3>1. RGB Color Model</h3>
+<ul>
+<li><strong>Additive</strong> system — add R, G, B light to black surface</li>
+<li>Most popular in computer graphics</li>
+<li>Varying intensity of three lights = different colors</li>
+</ul>
+
+<h3>2. CMY(K) Color Model</h3>
+<ul>
+<li><strong>Subtractive</strong> model — based on light-absorbing quality of inks on paper</li>
+<li>Primary pigments: Cyan, Magenta, Yellow</li>
+<li>K (Black) added because pure CMY produces muddy brown, not true black</li>
+<li>RGB and CMY are complementary colors</li>
+</ul>
+
+<h3>3. HSB Color Model</h3>
+<ul>
+<li>Based on <strong>human perception</strong> of color</li>
+<li><strong>Hue</strong> — wavelength; measured 0°–360° on color wheel</li>
+<li><strong>Saturation</strong> — purity/strength; 0% (gray) to 100% (fully saturated)</li>
+<li><strong>Brightness</strong> — lightness/darkness; 0% (black) to 100% (white)</li>
+</ul>
+
+<h3>4. YUV Color Model</h3>
+<ul>
+<li>Used in <strong>television and video</strong></li>
+<li>Human perception more sensitive to brightness than color</li>
+<li><strong>Y</strong> = luminance (brightness) — used by B&W TV</li>
+<li><strong>U, V</strong> = chrominance (color info) — often lower resolution to reduce size</li>
+<li>Compatible with black-and-white systems</li>
+</ul>
+
+<h3>Gamut & Color Palette</h3>
+<ul>
+<li><strong>Gamut</strong> — range of colors that can be displayed/printed. CMYK gamut < RGB gamut < Human eye</li>
+<li><strong>Color Palette</strong> — full range of colors displayable on a device</li>
+</ul>
+
+<div style="text-align:center;padding:30px;color:#444;font-size:.8rem">Unit 3 Detailed Notes — Source: MM_Unit 3.pdf</div>
+</div>
+</body>
+</html>

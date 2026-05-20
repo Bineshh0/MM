@@ -1,0 +1,1397 @@
+Multimedia Computing (CSC 319)
+
+Unit 1
+Introduction to Computers
+
+Introduction
+
+ The word multimedia is composed of two parts; the prefix ‘multi’ and
+
+the root ‘media’.
+
+ ‘Multi’ comes from the latin word ‘multus’, which means numerous.
+
+ The root ‘media’ is the plural form of the latin word ‘medium’ which is
+
+a noun and means ‘middle, center’.
+
+ The meaning of the word media varies with the context in which it is
+
+used. Here, Medium is ‘a means to distribute and represent
+
+information’.
+
+ For example, text, graphics, pictures, voice, sound, and music.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+2
+
+Multimedia means
+
+that
+
+computer
+
+information can be
+
+represented through audio, video, and animation in addition to
+
+traditional media (i.e., text, graphics/drawings, images).
+
+Multimedia is the field concerned with the computer controlled
+
+integration of text, graphics, drawings, still and moving images
+
+(Video), animation, audio, and any other media where every
+
+type of information can be represented, stored, transmitted and
+
+processed digitally.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+3
+
+History
+Joseph Nicephone captured first natural image from his window
+
+in 1826 using a sliding wooden box camera.
+
+Paul Nipkow, a German, in 1884 at age 24 developed the first
+video disc. Nipkow combined his video disc with Guglielmo
+Marconi's radio components yielding the Nipkow system, which
+endured well into the 1920's as the standard for research in
+video/audio projection.
+
+In 1895, Gugliemo Marconi sent his first wireless radio
+transmission at Pontecchio, Italy. A few years later (in 1901) he
+Initially
+detected radio waves beamed across the Atlantic.
+invented for telegraph, radio is now a major medium for audio
+broadcasting.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+4
+
+1945 - Bush wrote about Memex
+1967 - Negroponte formed the Architecture Machine Group at MIT
+1969 - Nelson & Van Dam hypertext editor at Brown
+1971 - Email
+1976 - Architecture Machine Group proposal to DARPA: Multiple Media
+1980 - Lippman & Mohl: Aspen Movie Map
+1983 - Backer: Electronic Book
+1985 - Negroponte, Wiesner: opened MIT Media Lab
+1989 - Tim Berners-Lee proposed the World Wide Web to CERN (European Council for 
+
+Nuclear Research)
+
+1990 - K. Hooper Woolsey, Apple Multimedia Lab, 100 people, educ.
+1991 - Apple Multimedia Lab: Visual Almanac, Classroom MM Kiosk
+1992 - the first M-bone audio multicast on the Net
+1993 - U. Illinois National Center for Supercomputing Applications: NCSA Mosaic
+1994 - Jim Clark and Marc Andreesen: Netscape
+1995 - JAVA for platform-independent application development. Duke is the first applet.
+1996 - Microsoft, Internet Explorer.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+5
+
+Application of Multimedia
+1. Document Imaging:
+
+Storing, retrieving and manipulating large volumes of data i.e. documents in
+electronics form rather than on paper.
+
+2. Multimedia in Education field:
+
+Multimedia is used to instruct as a master (guide) because multimedia CD, videos
+are used instead of text books.
+3. Multimedia in Entertainment:
+
+The live internet pay to play gaming with multiple players in gaming industry is
+one of the example. It is also used in movies for entertainment, especially to
+develop special effects in movies and animations. Multimedia application that
+allows users to actively participate is called Interactive multimedia.
+
+4. Multimedia in Advertising:
+
+To promote the business and products multimedia is used for preparing
+advertisement.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+6
+
+5. Multimedia in Business:
+
+The business application of multimedia includes, product demos, instant
+messaging. Multimedia is used in business for training employees using
+It helps for the
+projectors, presenting sales, educating customers etc.
+promotion of business and new products.
+
+6. Science and Technology:
+
+It reduces the time, cost and can be arranged at any moment even in
+emergencies. It is useful for surgeons as they can use images created from
+imaging scans of human body to practice complicated procedures such as
+brain removal and reconstructive surgery. The plans can be made in a better
+way to reduce the costs and complication.
+
+7. Multimedia in software:
+
+Software Engineers may use multimedia in computer from entertainment to
+designing digital games and can be used as a learning process.
+
+8. Multimedia on the Web:
+
+Offering various online facilities like live TV, Pre-recorded videos, photos,
+animations.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+7
+
+Elements of Multimedia 
+Static Elements – Text, Graphics
+Dynamic Elements – Video, Audio, Animation
+
+1. Text : 
+ Text is the basic element of multimedia. It involves the use of text types,
+
+sizes, colors and background colors.
+
+ In multimedia, text is mostly use for titles, headlines, menu, paragraph,
+
+list etc.
+
+ In a multimedia application, other media or screen can be linked through
+
+the use of text. This is known as Hypertext.
+
+ The most commonly used software for viewing text files are Microsoft
+
+Word, Notepad, Word pad etc.
+
+ Mostly the text files are formatted with , DOC, TXT etc extension.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+8
+
+2. Graphics
+It is a digital representation of non-text information, such as a
+
+drawing, chart, or photograph.
+
+Graphics make the multimedia application attractive. It helps to
+
+illustrate ideas through still pictures.
+
+There are two types of graphics used: bitmaps (paint graphics)
+
+and vectors (draw graphics).
+
+Bitmaps graphics also called raster graphics. A bitmap
+represents the images as an array of dots called pixels. Bitmap
+graphics are resolution-dependent and generate large file sizes.
+Vectors graphics are images drawn on the computer with
+software that uses geometrical formulas to represent images
+and only require a small amount of memory.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+9
+
+3. Video
+
+ Video is the technology of electronically capturing, recording, processing,
+
+storing,
+
+transmitting, and reconstructing a sequence of
+
+still
+
+images
+
+representing scenes in motion.
+
+ Photographic images that are played back at speeds of 15 to 30 frames a
+
+second and the provide the appearance of full motion.
+
+ The use of video are embedding of video to convey information, Promoting
+
+television shows, films, or other non-computer media, showing things that
+
+move etc.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+10
+
+4. Audio
+
+ In multimedia audio means related with recording, playing etc.
+
+ Audio is an important components of multimedia because this component
+
+increase the understandability and improves the clarity of the concept.
+
+ Audio includes speech, music or any other sound.
+
+ The use of sound: Music, Sound effect, Speech
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+11
+
+5. Animation
+
+Animation is the rapid display of a sequence of images of 2-D artwork or model
+
+positions in order to create an illusion of movement.
+
+It is an optical illusion of motion due to the phenomenon of persistence of vision,
+
+and can be created and demonstrated in a number of ways.
+
+Entertainment multimedia titles in general, and children’s titles specifically, rely
+
+heavily on animation.
+
+The use of animation is to attract attention, to inform about the state of process,
+
+demonstrations, interactive simulations etc.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+12
+
+HyperText and HyperMedia
+
+ A hypertext system means to be read nonlinearly, by following links that
+
+point to other parts of the document, or to other documents
+
+ HyperMedia is not constrained to be text-based, can include other
+
+media, e.g., graphics, images, and especially the continuous media i.e.
+
+sound and video. The World Wide Web (WWW) the best example of a
+
+hypermedia application.
+
+ Multimedia means that computer information can be represented
+
+through audio, graphics, images, video, and animation in addition to
+
+traditional media.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+13
+
+Global Structure of Multimedia
+ It shows the schematically main fields of multimedia.
+ It express the interaction among components through spatial proximity.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+14
+
+Fig.: Global Structure of Multimedia
+
+Device Domain
+ Basic concepts and skill for processing various multimedia elements and
+
+for handling physical device.
+
+ It deals with interaction between multimedia application and multimedia
+devices such as Accelerated Graphics Port (AGP) Card, Sound Card etc.
+ Basic concepts for the processing of digital audio and video data are based
+
+on digital signal processing.
+
+ Different methods for the processing of image, graphics and animation are
+
+described.
+
+ The audio techniques section includes music, Musical Instrument Digital
+
+Interface (MIDI) and speech processing.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+15
+
+System domain
+ It Include all support for using the function of the device domain.
+ The interface between the device domain and the system domain is specified
+
+by the computer technology.
+
+ To utilize the device domain, several system services are needed. These
+services are mostly implemented in software. Basically, three services exit.
+
+ The operating system, serves as an interface between computer
+hardware/system and all other software components. It provides the
+user with a programming and computational environment, which
+should be easy to operate.
+
+ The database system allows a structured access to data and a
+
+management of large databases.
+
+ The communication system is responsible for data transmission
+according to the timing and reliability requirements of the networked
+multimedia.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+16
+
+Application Domain
+Provides functions to the user to develop and present multimedia
+
+projects.
+
+This includes software tools, and multimedia projects development
+
+methodology.
+
+The services of the system domain are offered to the application
+
+domain through proper programming abstractions.
+
+Cross Domain
+Some aspects such as synchronization, are difficult to locate in one or
+
+two components or domains.
+
+Synchronization has the temporal relationship among various media,
+relates to many components across all domains. So placed in cross
+domain.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+17
+
+Medium
+Media are divided into two types in respect to time in their
+
+representation space:
+1. Time independent (discrete) Information is expressed only in its
+image,
+
+individual value, without a time component. e.g.:
+graphics, etc.
+
+text,
+
+2. Time dependent (continuous) Information is expressed not only it’s
+individual value, but also by the time of its occurrences. e.g.: sound
+and video.
+
+Medium is defined as means for distribution and presentation of
+
+information.
+
+Examples of a medium are text, graphics, speech, and music.
+Media can be classified with respect to different criteria such
+perception, representation, presentation, storage, transmission,
+and information exchange.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+18
+
+1. Perception Medium:
+
+Perception media help human to sense their environment.
+
+The central question is how human perceive information in a
+
+computer environment. The answer is through seeing and
+
+hearing.
+
+Seeing: For the perception of information through seeing the
+
+usual such as text, image and video are used.
+
+Hearing: For the perception of information through hearing
+
+media such as music, noise and speech are used.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+19
+
+2. Representation Medium:
+
+Representation media are defined by internal computer
+
+representation of information.
+
+The central question is how the computer information is coded?
+
+The answer is that various format is used to represent media
+
+information in computer.
+
+Text character coded by ASCII or EBCDIC code, graphics coded by
+
+CEPT or CAPTAIN videotext standard, audio by PCM (Pulse
+
+Coding Method), image by JPEG or other etc.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+20
+
+3. Presentation Medium:
+Presentation media refer to the tools and devices for the input
+
+and output of the information.
+
+The central question is, through which the information is
+delivered by the computer and is introduced to the computer.
+
+4. Storage Medium:
+Storage Media refer to the data carrier which enables storage of
+
+information.
+
+The central question is, how will information be stored? The
+answer is hard disk, CD-ROM, Floppy, Micro- film, printed
+documents, digital storage etc.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+21
+
+5. Transmission Medium:
+ Transmission Media are the different information carrier that
+
+enables continuous data transmission.
+
+ The central question is, over which information will be
+transmitted? Information is transmitted over network either by
+using wired or wireless connection.
+
+ Wired connection can be twisted pair, coaxial cable, optical fiber
+cable etc. Wireless connection can be satellite connection or
+radio link connections etc.
+
+6. Information Exchange Medium:
+Information exchange media includes all information carrier for
+
+transmission, i.e. all storage and transmission media.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+22
+
+Representation/Presentation Space and Value
+
+ Each medium defines presentation values in presentation spaces.
+
+ Presentation spaces are part of presentation media used to output
+
+information.
+
+ Example of Visual Presentation Spaces are;
+
+Paper or computer monitors.
+
+A computer-controlled slide show that projects a screen’s content over the
+
+entire projection screen.
+
+Stereophony and quadrophony define acoustic presentation spaces.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+23
+
+Presentation values determine how information from various
+
+media is represented.
+
+For eg. text medium represents a sentence visually as a sequence
+of characters, voice medium represents information acoustically in
+the form of pressure waves.
+
+In some media, the presentation values cannot be interpreted
+
+correctly by humans such as temperature, taste, and smell.
+
+Other media require a predefined set of symbols that need to be
+able to learn for understanding the information. For eg, text, voice,
+gestures.
+
+Presentation values can be available as a continuous sequence or
+
+as a sequence of single values.
+
+The characters of a piece of text and the sampling values of an
+
+audio signal are sequences composed of single values.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+24
+
+Presentation Dimensions
+ Each presentation space has one or more presentation dimensions.
+ A computer monitor has two space dimensions, while holography and stereophony
+
+need a third one.
+
+ Time can occur as an additional dimension within each presentation space, which is
+
+critical for multimedia systems.
+
+ Media are classified in two categories with regard to the time dimensions of their
+
+presentation space:
+ Text, graphics, and pictures are called discrete media, as they are composed of
+
+time-independent information items.
+
+ Continuous media refers to sound or motion video, where the presentation
+
+requires a continuous playout as time passes.
+
+ The terms that describe a temporally discrete or continuous medium do not refer to
+the internal data representation rather it defined how medium has been introduced.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+25
+
+Data Stream
+
+Data stream is a sequence of individual packets that are transmitted in a
+
+time-dependant fashion.
+
+Transmission of information carrying different media leads to data
+
+streams with varying features:
+
+ Asynchronous
+
+ Synchronous
+
+ Isochronous
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+26
+
+1. Asynchronous Transmission Mode
+
+ It provides for communication with no time restriction.
+ Packets reach to the receiver as quickly as possible, e.g. protocols for
+
+email transmission.
+
+2. Synchronous Transmission Mode
+
+ It defines a maximum end-to-end delay for each packet of a data
+
+stream.
+
+ May require intermediate storage.
+ e.g. audio connection established over a network.
+
+3. Isochronous Transmission Mode
+
+ It defines a maximum and a minimum end-to-end delay for each packet
+
+of a data stream. Delay jitter of individual packets is bounded.
+
+ Intermediate storage requirements reduced.
+ e.g. transmission of video over a network.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+27
+
+Data Stream Characteristics on Continuous Media
+ The data stream characteristics in a multimedia system are related
+
+to any audio and video data transfer.
+
+ Also the data stream characteristics are influenced by the
+
+compression during the data transfer.
+
+ It’s characteristics apply for distributed as well as local environment.
+ Based on three properties or factors, data stream characteristics are
+
+as follows.
+1) According to the time intervals between consecutive packets.
+2) According to the variation of the amount between consecutive
+
+packets.
+
+3) According to the continuity or connection between consecutive
+
+packets.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+28
+
+1. According to Time Intervals Between Consecutive Packets
+On the basic of this factor three properties are,
+a) Strongly Periodic Data Stream
+
+If time intervals are of the same length between two consecutive packets that is
+a constant, then the stream is called strongly periodic and in the ideal case the
+jitter has the value zero. For example: PCM coded speech in traditional
+telephone switching.
+
+b) Weakly Periodic Data Stream
+
+If time intervals between two consecutive packets is not constant but are of
+periodic nature with finite period then the data stream is called weakly periodic.
+
+c) A-periodic Data Stream
+
+If the sequence of time intervals is neither strongly nor weakly periodic, instead
+the time period or time gap varies between packets to packets during
+transmission then such data stream is called A-periodic data stream.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+29
+
+Fig. Classification based on time intervals
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+30
+
+2. According to Variation of Consecutive Packet Amounts
+a) Strongly Regular Data Stream
+
+If the amount of data stays constant during the lifetime of a data stream, it is
+strongly regular data stream. This feature is specially found in uncompressed
+digital data transmission. For example video stream of camera in uncompressed
+form, audio stream of CD.
+b) Weakly Regular Data Stream
+
+If the amount of data stream varies periodically with time and not shows the
+behaviors of strongly regular data stream then it is called weakly regular data
+stream, For example compressed video stream.
+
+c) Irregular Data Stream
+
+If the amount of data is neither constant nor changes according to a periodic
+function, then the data streams are called irregular data stream. Transmission
+and processing of this category data stream is more complicated as data stream
+has a variable (bit) rate after applying compression methods.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+31
+
+Fig.: Classification based on packet size
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+32
+
+3. According to Continuity/Connection Between Consecutive Packet
+On the basis of this factor there can be 2 types or characters,
+a) Continuous data stream
+
+If consecutive packets are directly transmitted one after another
+without any time gap then such data streams are called continuous
+data stream. For example audio data use for B channel of Isdn with
+transmission rate for 64 kbps.
+
+b) Unconnected data stream
+
+A data stream with gaps between information units is called an
+unconnected data stream. The transmission of a connected data
+stream through a channel with a higher capacity treads gaps
+between individual packets. For example the data stream coded with
+JPEG method with 1.2 mbps on a FDDI network.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+33
+
+Fig.: Classification based on continuity
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+34
+
+Example
+An NTSC video signal is captured from a video camera and digitized
+
+in a computer, yet no compression is done.
+
+The created data stream is strongly periodic, strongly regular and
+
+connected.
+
+There are no gaps among the pkts.
+If, during the digitizing process, a compression method is used, the
+resulting data stream (considered over a long period) is weakly
+periodic, weakly regular, and, through transmission over a 16 Mbps
+Token Ring, unconnected.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+35
+
+Multimedia System and Properties
+Combination of Media 
+
+ Not every arbitrary combination of media justifies the usage of the term 
+
+multimedia. 
+
+ A simple text processing program with incorporated images is often called a 
+
+multimedia application because two media are processed through one program. 
+
+ But one should talk about multimedia only when both continuous and discrete 
+
+media are utilized. 
+
+ A text processing program with incorporated images is therefore not a 
+
+multimedia application. 
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+36
+
+Independence
+
+ An important aspect of different media is their level of independence from
+
+each other.
+
+ In general, there is a request for independence of different media, but
+
+multimedia may require several levels of independence.
+
+ A computer controlled video recorder stores audio and video information,
+
+but there is an inherently tight connection between the two types of
+
+media. Both media are coupled together through the common storage
+
+medium of the tape.
+
+ The media-independence prerequisite provides
+
+the possibility of
+
+combining media in arbitrary forms.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+37
+
+Computer Supported Integration
+The system should be capable of computer-controlled media processing.
+The system should be programmable by a system programmer or even a user.
+Simple input or output of different media through one system (e.g., a video
+recorder) does not satisfy the requirement for a computer-controlled solution.
+independent media can be integrated to
+spatial and semantic
+
+Computer-controlled data of
+accomplish certain functions
+synchronization relations will be included.
+
+such as
+
+timing,
+
+A text processing program that supports text, table calculations and video clips
+does not satisfy the demand for integration if program supporting the
+connection between the data cannot be established. A high integration level is
+accomplished if changing the content of a table row causes corresponding
+video scene and text changes.
+
+This aspect must be emphasized in terms of an integrated multimedia system.
+For example, in conventional systems, a text message can be sent to other
+users; but, a multimedia system with a high level of integration allows this
+function also for audio messages or even for a combination of audio and text.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+38
+
+Characteristics of a Multimedia System
+
+A multimedia systems has four basic characteristics:
+
+1. Multimedia systems must be computer controlled.
+
+2. Multimedia systems are integrated.
+
+3. The information they handle must be represented digitally.
+
+4. The interface to the final presentation of media is usually interactive.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+39
+
+Computer Controlled
+Producing the content of the information e.g. by using the authoring tools,
+
+image editor, sound and video editor.
+
+Storing the information by providing large and shared capacity for multimedia
+
+information.
+
+Transmitting the information through the network.
+Presenting the information to the end user by making direct use of computer
+
+peripheral such as display device (monitor) or sound generator (speaker).
+
+Integrated
+ All multimedia components (audio, video, text, graphics) used in the system
+
+must be somehow integrated.
+
+ Every device such as microphone and camera is connected to and controlled
+
+by a single computer
+
+ A single type of digital storage is used for all media type.
+ Video sequence are shown on computer screen instead of TV monitor.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+40
+
+Interactivity
+ Level 1: Basic Interactivity
+
+Interactivity strictly on information delivery. Users select the time at  which the 
+presentation starts, the order, the speed and the form of the presentation itself.
+
+ Level 2: Content Modification and Enrichment
+
+Users can modify or enrich the content of the information, and this modification is
+recorded.
+
+ Level 3: Advanced User Processing
+
+Actual processing of users input and the computer generate genuine result based on
+the users input.
+
+Digitally Represented
+ Digitization process involved in transforming an analog signal to digital signal.
+ This process involves converting continuous analog data into discrete digital signals.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+41
+
+Challenges for Multimedia Systems
+Some of the basic challenges are cost, equipment failure, technical barriers, 
+social & psychological barriers, legal problems etc.
+ Synchronization
+
+inter-media scheduling (e.g. Video and Audio). 
+eg. Lip synchronisation is clearly important for humans to watch 
+playback of video and audio and even animation and audio. 
+
+ Sequencing 
+
+Sequencing within the media i.e. playing frames in correct order/time 
+frame in video
+
+ Distributed Network
+
+Stability of service, availability of service, delays, user information, 
+technical factors such as reliability, scalability, effectiveness, 
+maintainability, grade of service.
+
+ Inter-media Scheduling
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+42
+
+Continuous media types such as video need a lot of space to store and
+
+very high bandwidth to transmit.
+
+Automatically analyzing,
+
+indexing and organizing information in audio,
+
+image and video is much harder than from text.
+
+Multimedia involves many different research areas and needs more
+
+complex and more efficient algorithms and hardware platforms.
+
+Technical complexity and cost of producing and distributing multimedia
+
+content.
+
+Need to have specialized skills, equipment, software, and bandwidth to
+
+create, share multimedia.
+
+Need to ensure that multimedia content is compatible with different
+browsers, formats, devices and it complies with accessibility and copyright
+standards.
+
+Potential distraction and overload may generates from multimedia
+
+content.
+
+Need to balance the amount and quality of multimedia elements
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+43
+
+Some Other Challenges are;
+1) Resource Demands of Continuous Media: Video and similar
+continuous media necessitate substantial storage space and high
+bandwidth for efficient storage and transmission.
+
+2) Challenges in Analyzing Non-Textual Data: Automatically analyzing,
+indexing, and organizing audio, images, and videos poses greater
+complexity compared to text-based content.
+
+3) Multifaceted Research Demands: The realm of multimedia spans
+diverse research domains, demanding intricate algorithms and
+sophisticated hardware platforms.
+
+4) Complexity and Cost of Multimedia Production: The technical
+intricacy and expenses involved in producing and distributing
+multimedia content are considerable.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+44
+
+5) Specialized Requirements for Multimedia Creation: Crafting and
+sharing multimedia requires specialized skills, equipment, software,
+and robust bandwidth.
+
+6) Compatibility and Compliance Challenges: Ensuring multimedia
+content harmonizes with various browsers, formats, devices, and
+aligns with accessibility and copyright standards.
+
+7) Risk of Distraction and Overload: Multimedia content carries the
+potential to induce distraction and information overload among
+users.
+
+8) Striking a Balance in Multimedia Elements: The challenge lies in
+effectively managing the quantity and quality of multimedia
+components to maintain engagement without overwhelming the
+audience.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+45
+
+Components of a Multimedia System
+The Components (Hardware and Software) required for a multimedia system are;
+ Capture devices
+
+Video Camera, Video Recorder, Audio Microphone, Keyboards, mice,
+graphics
+tactile sensors, VR devices,
+Digitizing/Sampling Hardware
+
+tablets, 3D input devices,
+
+ Storage Devices
+
+Hard disks, CD-ROMs, Jaz/Zip drives, DVD etc.
+
+ Communication Networks
+
+Ethernet, Token Ring, FDDI, ATM, Intranets, Internets.
+
+ Computer Systems
+
+Multimedia Desktop machines, Workstations, MPEG/VIDEO/DSP Hardware
+
+ Display Devices
+
+7/31/2023
+
+CD-quality speakers, HDTV,SVGA, Hi-Res monitors, Color printers etc.
+© Nishchhal Shrestha
+
+46
+
+Key Issues
+
+1. Media coding and compression
+
+ Multimedia systems require efficient coding and compression techniques
+
+to reduce the size of media files and ensure fast transmission over
+
+networks.
+
+ This is important because large media files can take a long time to
+
+download or stream, which can result in a poor user experience.
+
+ For example, a multimedia streaming service may use advanced video
+
+compression techniques to reduce the size of video files without
+
+compromising the quality
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+47
+
+2. Synchronization
+
+Multimedia systems must ensure that different media types are
+
+synchronized correctly to provide a seamless user experience.
+
+This means that the audio, video, and other media elements must be
+
+timed correctly to ensure that they are played back in the correct
+
+order and at the correct time.
+
+For example, a multimedia presentation may include a voiceover that
+
+is synchronized with the on-screen text and images
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+48
+
+3. Quality of Services (Qos)
+
+ Multimedia systems must provide a high QoS to ensure that media
+
+content is delivered with minimal delay, jitter, and packet loss.
+
+ This is important because delays or interruptions in media playback
+
+can result in a poor user experience.
+
+ For example, a multimedia streaming service may use a content
+
+delivery network (CDN) to ensure that media content is delivered
+
+quickly and reliably to users around the world.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+49
+
+4. Security
+
+ Multimedia systems must ensure the security and privacy of media
+
+content, especially when transmitted over public networks.
+
+ This means that media content must be encrypted and protected
+
+from unauthorized access or tampering.
+
+ For example, a multimedia messaging service may use end-to-end
+
+encryption to ensure that messages are secure and private.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+50
+
+Multimedia application/System development stage/Lifecycle
+ The Multimedia system development process involves a number of steps like
+traditional software system development and is known as the Multimedia
+System Development Life Cycle (MSDLC).
+
+ The Steps are
+
+ Defining the system
+ System Design
+ Tools selection
+ Authoring/rendering
+ Testing
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+51
+
+1. Defining the system to be developed
+ To develop a multimedia presentation or program,
+
+it is valuable to
+
+understand precisely who the user is.
+
+ To compose a multimedia program the developer should consider the
+
+following:
+ Level of understanding of the audience
+ The expectation of the users
+ The goal of presentation (training/entertainment)
+ Allocated time
+ Type of presentation required (text, graphics, sound, video, animation, or
+
+combination)
+
+ Interactive/non-interactive presentation
+ Impact of the presentation to the audience (instant or long-term).
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+52
+
+2. System Design
+ This is one of the most important part of the Multimedia System
+
+Development Life Cycle (MSDLC).
+
+ By composing an outline of the sequences and locks of information that
+will appear on the screen determines the amount of information-text,
+graphics, clickable objects which will be presented on each screen.
+
+ It is also time to establish a navigation methodology for the user. The
+
+developer has to decide whether there will be a navigation bar.
+
+ The storyboard can be used for a great deal of animation or many
+
+different scenes.
+
+ Mapping out a storyboard helps the author to recognize gaps in logic.
+ Some multimedia authoring programs provide facilities for drawing and
+
+organizing the frames of a storyboard.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+53
+
+3. Tools Selection
+
+ Multimedia product requires many types of software tools, such as
+
+creating text often requires a word processor; working with digital images
+
+requires graphics software; using video requires a video-capture program
+
+and editing software; sound often requires its own editing software.
+
+ All of this software is used to generate the content.
+
+ When the content is ready, it needs to be assembled in a process called
+
+multimedia authoring.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+54
+
+ This process requires still another type of software, which can understand
+
+different types of media, combine them, control the sequences in which they
+
+appear, and create navigational tools for the user interface.
+
+ The tools used for multimedia depend largely on the variety of media to be
+
+included. For a simple text-and-graphics slide show type of presentation, a
+
+presentation software program should be enough.
+
+ The most popular program for combining the elements of a multimedia
+
+presentation is Macromedia Director.
+
+In Director, the multimedia author
+
+assembles each element-text, graphics, sound, and video into separate
+
+“tracks”.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+55
+
+4. Authoring/Rendering
+
+After the creation of all the contents, it is required to put them all
+
+together.
+
+For a complex product created with the use of a sophisticated tool
+
+such as a director, the multimedia authoring generally is performed
+
+by a skilled multimedia developer or programmer.
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+56
+
+5. Testing
+The multimedia product should be tested by the users.
+The developer can locate flaws ahead of time and repaired them before
+
+unleashing the finished product.
+
+The reason testing is so valuable is that it is too easy to lose sight of the
+
+audience once the heavy-duty authoring starts.
+
+During the test, the developer should consider the following points:
+
+ Is it a product to read (in case of descriptive text)?
+ Is it user friendly?
+ Is it interactive and easy to navigate?
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+57
+
+THANK YOU
+
+7/31/2023
+
+© Nishchhal Shrestha
+
+58
+
+

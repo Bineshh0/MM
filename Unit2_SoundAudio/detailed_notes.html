@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 — Sound/Audio System | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}.container{max-width:900px;margin:0 auto}h1{font-size:1.8rem;background:linear-gradient(135deg,#ffd93d,#ffea80);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}h2{color:#ffd93d;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ffd93d10;border-left:4px solid #ffd93d;border-radius:0 8px 8px 0}h3{color:#ffe066;font-size:1.05rem;margin:20px 0 8px}h4{color:#ffea80;font-size:.95rem;margin:14px 0 6px}p{margin-bottom:10px;font-size:.92rem}ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}li{margin-bottom:6px}.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}.def strong{color:#ffd93d}.formula{background:#1a1a10;border:1px solid #ffd93d40;border-radius:8px;padding:12px 14px;margin:10px 0;font-family:monospace;font-size:.9rem;color:#ffd93d;text-align:center}.table-wrap{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:10px;border:1px solid #1e1e30;text-align:left}th{background:#1a1a2e;color:#ffd93d;font-weight:600}tr:nth-child(even){background:#0e0e18}.note{background:#0a1a0a;border:1px solid #6bcb7740;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}.note strong{color:#6bcb77}.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}.warn strong{color:#ffd93d}.example{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:14px;margin:12px 0;font-size:.88rem}.example strong{color:#4d96ff}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🔊 Unit 2: Sound/Audio System</h1>
+<p class="sub">Detailed Notes — CSC 319 Multimedia Computing | 6 Teaching Hours</p>
+
+<h2>2.1 Concepts of Sound System</h2>
+<div class="def"><strong>Sound</strong> = physical phenomenon caused by vibration of material (violin string, wood log). This triggers <strong>pressure wave fluctuations</strong> in the air. The pattern of oscillation is called <strong>waveform</strong>.</div>
+
+<ul>
+<li><strong>Sound</strong> = vibrations through materials (mechanical wave energy)</li>
+<li><strong>Audio</strong> = technology to hear sounds (electrical energy — analog or digital signals representing sound)</li>
+</ul>
+
+<h3>Frequency</h3>
+<ul>
+<li><strong>Period</strong> = interval at which periodic signal repeats</li>
+<li><strong>Pitch</strong> = human perception of how high/low a sound is</li>
+<li><strong>Frequency</strong> = reciprocal of period = number of oscillations per second, measured in <strong>Hertz (Hz)</strong></li>
+<li>1 kHz = 1000 Hz</li>
+<li><strong>Human audible range: 20 Hz — 20 kHz</strong></li>
+<li>Infra sound: 0-20 Hz | Ultra sound: 20 kHz-1 GHz | Hyper sound: 1 GHz-10 THz</li>
+</ul>
+
+<h3>Amplitude</h3>
+<ul>
+<li>Humans perceive amplitude as <strong>loudness/volume</strong></li>
+<li>Measures pressure wave deviation from mean value</li>
+<li>0 dB = no sound | 35 dB = quiet home | 70 dB = noisy street | 120 dB = discomfort</li>
+</ul>
+
+<h2>2.2 Computer Representation of Sound ⭐</h2>
+<p>Sound waves are continuous; computers handle discrete numbers. To store sound: <strong>digitization</strong> (analog → digital).</p>
+
+<h3>Three Steps of Digitization:</h3>
+<h4>1. Sampling</h4>
+<ul>
+<li>Measuring amplitude at regular time intervals → series of numbers</li>
+<li><strong>Sampling Rate</strong> = number of samples per second (fs = 1/Ts)</li>
+<li>Higher sampling rate → better quality → larger file</li>
+</ul>
+
+<h4>2. Quantization</h4>
+<ul>
+<li>Representing amplitude of each sample as integers</li>
+<li>8-bit = 256 values | 16-bit = 65,536 values (CD quality)</li>
+</ul>
+
+<h4>3. Encoding</h4>
+<ul>
+<li>Converting quantized values to binary code for storage</li>
+</ul>
+
+<h2>2.3 File Size Calculation ⭐⭐ (MOST IMPORTANT)</h2>
+<div class="warn"><strong>⚠️ Asked in EVERY exam!</strong> Memorize this formula.</div>
+
+<div class="formula">S = H × (b/8) × C × D</div>
+<ul>
+<li><strong>S</strong> = file size in <strong>bytes</strong></li>
+<li><strong>H</strong> = sampling rate (samples/second) — e.g., 44100 for 44.1 kHz</li>
+<li><strong>b</strong> = resolution in <strong>bits</strong> (8-bit or 16-bit)</li>
+<li><strong>C</strong> = channels (1 = mono, 2 = stereo)</li>
+<li><strong>D</strong> = duration in <strong>seconds</strong></li>
+</ul>
+
+<div class="example">
+<strong>Example 1:</strong> 10 sec stereo @ 44.1 kHz, 16-bit<br>
+S = 44100 × (16/8) × 2 × 10 = 44100 × 2 × 2 × 10 = <strong>1,764,000 bytes = 1,722.7 KB = 1.68 MB</strong>
+</div>
+
+<div class="example">
+<strong>Example 2:</strong> 30 sec stereo @ 44.1 kHz, 8-bit<br>
+S = 44100 × (8/8) × 2 × 30 = 44100 × 1 × 2 × 30 = <strong>2,646,000 bytes = 2,583.98 KB ≈ 2.52 MB</strong>
+</div>
+
+<div class="example">
+<strong>Example 3:</strong> 30 sec stereo @ 44.1 kHz, 16-bit<br>
+S = 44100 × (16/8) × 2 × 30 = 44100 × 2 × 2 × 30 = <strong>5,292,000 bytes = 5,167.97 KB ≈ 5.05 MB</strong>
+</div>
+
+<h3>Sound Hardware</h3>
+<ul>
+<li><strong>ADC (Analog-to-Digital Converter)</strong> — converts continuous analog audio into discrete digital data (sampling → quantization → encoding)</li>
+<li><strong>DAC (Digital-to-Analog Converter)</strong> — converts digital data back to analog signals for playback through speakers</li>
+</ul>
+
+<h3>Audio Software</h3>
+<ul>
+<li>Device Drivers, Device Manager, Mixer, Recording software, Editing software</li>
+<li>Examples: Logic Pro, Audacity, Adobe Audition</li>
+</ul>
+
+<h3>Audio File Formats</h3>
+<p>Common formats: WAV, MP3, AAC, FLAC, OGG, WMA, AIFF</p>
+
+<h2>2.4 MIDI (Musical Instrument Digital Interface) ⭐⭐</h2>
+<div class="def"><strong>MIDI</strong> = set of specifications for instrument development where instruments from different manufacturers can easily exchange <strong>musical information</strong>. It is a music description language in binary form.</div>
+
+<h3>Two Components:</h3>
+<ol>
+<li><strong>Hardware</strong> — physical connection of instruments; MIDI port, cable, electrical signal processing</li>
+<li><strong>Data Format</strong> — describes start/end of scores, frequency, loudness, instrument type. NOT individual sampling values — uses specific data format for each instrument</li>
+</ol>
+
+<h3>MIDI Devices</h3>
+<ul>
+<li><strong>Sound Generators</strong> — synthesize and change quality of sound</li>
+<li><strong>Microprocessor</strong> — communicates with keyboard/control panel, sends/receives MIDI messages</li>
+<li><strong>Keyboard</strong> — direct control of synthesizer</li>
+<li><strong>Control Panel</strong> — controls functions not related to notes</li>
+<li><strong>Auxiliary Controllers</strong> — more control over notes played</li>
+<li><strong>Memory</strong> — stores patches for sound generation</li>
+<li><strong>Drum Machine</strong> — percussion sounds and rhythms</li>
+<li><strong>Sequencer</strong> — storage server for MIDI data, music editor; transforms notes into MIDI messages</li>
+<li><strong>Channel</strong> — MIDI supports up to <strong>16 channels</strong></li>
+<li><strong>Track</strong> — sequence of MIDI events</li>
+</ul>
+
+<h2>2.5 MIDI Messages ⭐⭐</h2>
+<div class="warn"><strong>⚠️ Very Frequently Asked!</strong> Know the classification tree.</div>
+<p>MIDI messages = <strong>1 status byte</strong> + up to <strong>2 data bytes</strong></p>
+<ul>
+<li>Status byte: MSB = 1, 4 low-order bits = channel (16 channels), 3 remaining = message type</li>
+<li>Data byte: MSB = 0</li>
+</ul>
+
+<h3>Classification:</h3>
+<h4>1. Channel Messages (go to specified devices)</h4>
+<ul>
+<li><strong>a) Channel Voice Messages</strong> — actual performance data: Note On, Note Off, Channel Pressure, Control Change etc.</li>
+<li><strong>b) Channel Mode Messages</strong> — how device responds: Local Control, All Note Off, Omni Mode Off etc.</li>
+</ul>
+
+<h4>2. System Messages (go to ALL devices — no channel number)</h4>
+<ul>
+<li><strong>a) System Real-time</strong> — short (1 byte), synchronize timing (System Reset, MIDI Clock) — sent mid-message to avoid delay</li>
+<li><strong>b) System Common</strong> — prepare sequencer/synthesizer (Song Select, Tune Request)</li>
+<li><strong>c) System Exclusive</strong> — custom manufacturer-specific messages between devices</li>
+</ul>
+
+<h3>MIDI vs Digital Audio ⭐</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Digital Audio</th><th>MIDI</th></tr>
+<tr><td>Represents actual sound waves</td><td>Represents musical instructions/control data, NOT actual sound</td></tr>
+<tr><td>Captures & reproduces actual sounds</td><td>Communication & control between devices</td></tr>
+<tr><td>Continuous stream of numerical values</td><td>Discrete messages with specific event info</td></tr>
+<tr><td>Large file sizes (especially high sampling)</td><td>Very small files (only instructions)</td></tr>
+<tr><td>Can directly edit recorded sound</td><td>Editing affects how music is played back, not the source</td></tr>
+</table>
+</div>
+
+<h3>MIDI and SMPTE Timing Standards</h3>
+<ul>
+<li><strong>MIDI Clock</strong> — 24 identifiers per quarter note for sender-receiver synchronization</li>
+<li><strong>SMPTE (Society of Motion Picture and Television Engineers)</strong> — defines frame format: hours:minutes:seconds:frames:bits (e.g., 30 frames/s)</li>
+<li>MIDI time code used because SMPTE exceeds MIDI bandwidth</li>
+</ul>
+
+<h3>MIDI Software (4 Categories)</h3>
+<ol>
+<li><strong>Music recording & performance</strong> — recording, editing, playing MIDI messages</li>
+<li><strong>Musical notation & printing</strong> — write, play, print music (traditional notation)</li>
+<li><strong>Synthesizer patch editors</strong> — store/edit synthesizer patches on computer</li>
+<li><strong>Music education</strong> — teach music using computer</li>
+</ol>
+
+<h2>2.6 Speech Generation ⭐</h2>
+<p>Speech = based on spoken language → has <strong>semantic content</strong>. Speech can be perceived, understood, and generated by both humans and machines.</p>
+
+<h3>Basic Notions:</h3>
+<ul>
+<li><strong>Speech basic frequency</strong> — lowest periodic signal in speech</li>
+<li><strong>Phoneme</strong> — smallest unit of speech that distinguishes one utterance from another</li>
+<li><strong>Allophone</strong> — variant of a phoneme based on phonetic context</li>
+<li><strong>Morpheme</strong> — smallest meaningful linguistic unit</li>
+<li><strong>Voiced sounds</strong> — generated by vocal cord oscillations (speaker-dependent)</li>
+<li><strong>Unvoiced sounds</strong> — generated with vocal cords open (speaker-independent)</li>
+</ul>
+
+<h3>Reproduced Speech Output</h3>
+<ul><li>Speech is spoken, recorded, stored (PCM-coded), and played back. Speaker can always be recognized.</li></ul>
+
+<h3>Sound Concatenation Methods:</h3>
+<h4>A. Time-Dependent Sound Concatenation</h4>
+<ul>
+<li>Output by concatenating sounds in time — building blocks at different levels</li>
+<li>Levels: Phone → Diphone → Syllable → Word</li>
+<li>Best pronunciation = storing whole words</li>
+</ul>
+
+<h4>B. Frequency-Dependent Sound Concatenation</h4>
+<ul>
+<li>Based on <strong>formant synthesis</strong> — formants = frequency maxima in speech spectrum</li>
+<li>Simulates vocal tract through filter (multi-pole lattice filter for first 4-5 formants)</li>
+</ul>
+
+<h3>Speech Synthesis Components:</h3>
+<ol>
+<li><strong>Step 1: Sound Script Generation</strong> — text transcribed to sound script using letter-to-phone rules</li>
+<li><strong>Step 2: Speech Generation</strong> — sound script → speech signal (time or frequency concatenation)</li>
+</ol>
+
+<h2>2.7 Speech Recognition</h2>
+<ul>
+<li>Primary goal: correctly determine individual words</li>
+<li>Three aspects: <strong>Who</strong> (speaker identification), <strong>What</strong> (content detection), <strong>How</strong> (study method)</li>
+<li>Recognition probability ≤1; even p=0.95 is poor (5% wrong words)</li>
+</ul>
+
+<h3>Speech Recognition Steps:</h3>
+<ol>
+<li><strong>Acoustic and Phonetic Analysis</strong> — sound patterns and word models</li>
+<li><strong>Syntactic Analysis</strong> — detect errors from step 1; additional decision tool</li>
+<li><strong>Semantic Analysis</strong> — analyze meaning, remove errors (most difficult step)</li>
+</ol>
+
+<h2>2.8 Speech Transmission</h2>
+<p>Goal: efficient coding for low transmission rates while maintaining quality.</p>
+
+<h3>Three Principles:</h3>
+<ol>
+<li><strong>Signal Form Coding</strong> — no speech-specific properties; efficient coding of audio signal
+<ul><li>PCM stereo CD = 1,411,200 bits/s | Telephone = 64 Kbit/s</li>
+<li>DPCM → 56 Kbit/s | ADPCM → 32 Kbit/s</li></ul></li>
+<li><strong>Source Coding in Parameterized Systems</strong> — uses speech characteristics for data rate reduction (channel vo-coder, ~3 Kbit/s)</li>
+<li><strong>Recognition and Synthesis Systems</strong> — only characteristics transmitted, synthesized at receiver; data rate ~50 bit/s but poor quality</li>
+</ol>
+
+<div style="text-align:center;padding:30px;color:#444;font-size:.8rem">
+Unit 2 Detailed Notes — Multimedia Computing (CSC 319)<br>
+Source: MM_Unit 2.pdf by Nishchhal Shrestha
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 7 — Abstractions for Programming | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#ff6b6b10;border-left:3px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#ff8888}
+table{width:100%;border-collapse:collapse;font-size:.82rem;margin:10px 0}
+th,td{padding:8px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 7: Abstractions for Programming — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>7.1 Abstraction Levels (Bottom → Top)</h2>
+<ul>
+<li><strong>1. Hardware Level:</strong> Device drivers, DSP chips, GPU — direct hardware access</li>
+<li><strong>2. OS Level:</strong> DirectX, CoreAudio, ALSA — standardized APIs for hardware</li>
+<li><strong>3. Library Level:</strong> OpenGL, FFmpeg, SDL — pre-written functions for specific tasks</li>
+<li><strong>4. Toolkit Level:</strong> Qt, JavaFX, GTK — GUI components + media handling framework</li>
+<li><strong>5. Application Level:</strong> VLC, Premiere — complete end-user applications</li>
+<li><strong>6. Authoring Level:</strong> Director, PowerPoint, Canva — no-code content creation</li>
+</ul>
+
+<h2>7.2 Libraries</h2>
+<ul>
+<li>Pre-compiled functions for multimedia tasks (reusable, optimized, cross-platform)</li>
+<li>Graphics: OpenGL, Vulkan | Audio: OpenAL, FMOD | Video: FFmpeg | Image: OpenCV</li>
+</ul>
+
+<h2>7.3 System Software — Data Types</h2>
+<table>
+<tr><th>Data as Time Capsules</th><th>Data as Streams</th></tr>
+<tr><td>Complete data available at once</td><td>Data arrives progressively</td></tr>
+<tr><td>Random access</td><td>Sequential/real-time access</td></tr>
+<tr><td>Example: MP4 file on disk</td><td>Example: Live YouTube stream</td></tr>
+</table>
+
+<h2>7.4 Toolkits</h2>
+<ul>
+<li>High-level frameworks with GUI components (buttons, sliders, media players)</li>
+<li>Library = you call it | Toolkit = it calls you (Inversion of Control)</li>
+<li>Examples: Qt, JavaFX, Flutter, Electron</li>
+</ul>
+
+<h2>7.5 Higher Programming Languages</h2>
+<ul>
+<li><strong>Media as Types:</strong> Image, Audio, Video as data types with operations</li>
+<li><strong>Media as Files:</strong> File I/O operations (open, read, write, close)</li>
+<li><strong>Media as Processes:</strong> Concurrent threads for simultaneous media handling</li>
+<li><strong>IPC Mechanisms:</strong> Shared Memory, Message Passing, Pipes, Sockets, Signals</li>
+<li><strong>Languages:</strong> C/C++ (performance), Java (cross-platform), Python (rapid), JavaScript (web)</li>
+</ul>
+
+<h2>7.6 OOP in Multimedia</h2>
+<ul>
+<li><strong>Class/Object:</strong> Blueprint/instance. MediaPlayer class → myPlayer object</li>
+<li><strong>Inheritance:</strong> Media → Audio, Video, Image (shared properties, specialized behavior)</li>
+<li><strong>Polymorphism:</strong> media.play() works differently for Audio vs Video</li>
+<li><strong>OOP Metaphors as Classes:</strong>
+<ul>
+<li>App-specific: Playlist, Timeline, Scene</li>
+<li>App-generic: Window, Button, Slider</li>
+<li>Devices: Camera, Microphone, Speaker</li>
+<li>Processing: Encoder, Decoder, Filter, Mixer</li>
+<li>Media: Audio, Video, Image, Text</li>
+<li>Communication: Stream, Connection, Buffer</li>
+</ul>
+</li>
+<li><strong>BMO:</strong> Basic Multimedia Object (single media) | <strong>CMO:</strong> Compound (multiple BMOs composed)</li>
+</ul>
+
+<footer>
+Unit 7 Concise Revision — Multimedia Computing (CSC 319)
+</footer>
+</div>
+</body>
+</html>

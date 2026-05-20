@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 8 — Multimedia Applications | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+h4{color:#ffaaaa;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.warn strong{color:#ffd93d}
+.note{background:#0a1a0a;border:1px solid #6bcb7740;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.note strong{color:#6bcb77}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#ff8888}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🌐 Unit 8: Multimedia Applications</h1>
+<p class="sub">Detailed Notes — CSC 319 Multimedia Computing | 8 Teaching Hours</p>
+
+<!-- 8.1 MEDIA PREPARATION AND COMPOSITION -->
+<h2>8.1 Media Preparation and Composition</h2>
+
+<div class="def">
+<strong>Media Preparation</strong> refers to the process of creating, capturing, and organizing multimedia content before it is integrated into a final product. <strong>Composition</strong> is the process of arranging and combining different media elements together.
+</div>
+
+<h3>8.1.1 Menu</h3>
+<ul>
+<li>Menus provide <strong>navigation structure</strong> for multimedia applications</li>
+<li>Types of menus:
+<ul>
+<li><strong>Pull-down menus</strong>: Drop down from menu bar (File, Edit, View)</li>
+<li><strong>Pop-up menus</strong>: Appear on right-click (context menus)</li>
+<li><strong>Hierarchical menus</strong>: Nested submenus for deep navigation</li>
+<li><strong>Icon menus</strong>: Visual buttons/icons instead of text (toolbars)</li>
+</ul>
+</li>
+<li>In multimedia: menus control media playback, editing options, file management, and settings</li>
+</ul>
+
+<h3>8.1.2 Voice Support</h3>
+<ul>
+<li><strong>Speech Recognition</strong>: Converts spoken words to text or commands</li>
+<li><strong>Text-to-Speech (TTS)</strong>: Converts text to spoken words</li>
+<li><strong>Voice Commands</strong>: Hands-free control of multimedia applications</li>
+<li>Applications: virtual assistants (Siri, Alexa, Google Assistant), voice-controlled navigation, accessibility features for visually impaired users</li>
+<li>Technologies: Natural Language Processing (NLP), Deep Learning models</li>
+</ul>
+
+<h3>8.1.3 Scanner Devices</h3>
+<ul>
+<li>Convert physical documents and images into digital format</li>
+<li>Types:
+<ul>
+<li><strong>Flatbed scanners</strong>: Most common — document placed on glass surface</li>
+<li><strong>Sheet-fed scanners</strong>: Documents fed through automatically</li>
+<li><strong>Handheld scanners</strong>: Portable, user moves over document</li>
+<li><strong>Drum scanners</strong>: Highest quality, used in professional publishing</li>
+<li><strong>3D scanners</strong>: Capture three-dimensional objects</li>
+</ul>
+</li>
+<li>Key parameters: Resolution (DPI), Color depth, Scanning speed, OCR capability</li>
+</ul>
+
+<h3>8.1.4 Recognition Devices</h3>
+<ul>
+<li>Devices that identify and interpret user input or real-world data:
+<ul>
+<li><strong>OCR (Optical Character Recognition)</strong>: Converts images of text into editable text</li>
+<li><strong>Barcode/QR Code readers</strong>: Read encoded data from visual patterns</li>
+<li><strong>Fingerprint scanners</strong>: Biometric identification</li>
+<li><strong>Face recognition cameras</strong>: Identify individuals using facial features</li>
+<li><strong>Handwriting recognition tablets</strong>: Convert handwritten input to digital text</li>
+</ul>
+</li>
+</ul>
+
+<h3>8.1.5 Tracking Devices</h3>
+<ul>
+<li>Devices that detect and follow the position or movement of objects:
+<ul>
+<li><strong>Eye tracking</strong>: Monitors where users look on screen (UX research, VR)</li>
+<li><strong>Head tracking</strong>: Follows head position and orientation (VR headsets)</li>
+<li><strong>Hand tracking</strong>: Detects hand gestures (Leap Motion, Kinect)</li>
+<li><strong>Full body tracking</strong>: Motion capture suits for animation</li>
+<li><strong>GPS tracking</strong>: Location-based multimedia services</li>
+</ul>
+</li>
+</ul>
+
+<h3>8.1.6 Motion-Based Devices</h3>
+<ul>
+<li>Devices that use physical movement as input:
+<ul>
+<li><strong>Accelerometers</strong>: Detect tilt and acceleration (smartphones, Wii Remote)</li>
+<li><strong>Gyroscopes</strong>: Detect rotation and orientation</li>
+<li><strong>Motion controllers</strong>: Gaming controllers with motion sensing (PlayStation Move, VR controllers)</li>
+<li><strong>Data gloves</strong>: Capture finger and hand movements for VR</li>
+<li><strong>Motion capture suits</strong>: Full-body tracking for film animation</li>
+</ul>
+</li>
+</ul>
+
+<!-- 8.2 MEDIA INTEGRATION AND COMMUNICATION -->
+<h2>8.2 Media Integration and Communication</h2>
+
+<h3>8.2.1 Multimedia Editors</h3>
+<ul>
+<li>Software tools for creating and editing multimedia content</li>
+<li><strong>Video Editors</strong>: Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve — cut, splice, add effects to video</li>
+<li><strong>Audio Editors</strong>: Audacity, Adobe Audition — record, edit, mix audio</li>
+<li><strong>Image Editors</strong>: Adobe Photoshop, GIMP — edit, retouch, composite images</li>
+<li><strong>3D Editors</strong>: Blender, Maya, 3ds Max — create 3D models and animations</li>
+<li>Features: Timeline editing, multi-track support, real-time preview, plugin support, export in multiple formats</li>
+</ul>
+
+<h3>8.2.2 Hypermedia/Hypertext Editors</h3>
+<ul>
+<li><strong>Hypertext</strong>: Non-linear text navigation through links (HTML webpages)</li>
+<li><strong>Hypermedia</strong>: Extends hypertext to include multimedia (images, audio, video linked together)</li>
+<li>Editors allow creating interlinked multimedia content — web page builders, wiki editors</li>
+<li>Examples: Adobe Dreamweaver, WordPress, HyperCard (historical)</li>
+<li>The World Wide Web (WWW) is the largest hypermedia system</li>
+</ul>
+
+<h3>8.2.3 Authoring Tools</h3>
+<ul>
+<li>Software that allows creation of multimedia presentations <strong>without traditional programming</strong></li>
+<li>Use visual metaphors: timelines, stages, cards, pages</li>
+<li>Types:
+<ul>
+<li><strong>Timeline-based</strong>: Macromedia Flash/Adobe Animate — arrange media on timeline</li>
+<li><strong>Card/Page-based</strong>: HyperCard, ToolBook — each screen is a "card"</li>
+<li><strong>Icon-based</strong>: Authorware — flowchart of icons representing actions</li>
+<li><strong>Script-based</strong>: Macromedia Director (Lingo scripting) — visual + code hybrid</li>
+</ul>
+</li>
+</ul>
+
+<h3>8.2.4 Tele-Services</h3>
+<ul>
+<li>Services delivered remotely using telecommunications and multimedia:</li>
+<li><strong>Telephony</strong>: Voice communication over networks (VoIP, SIP)</li>
+<li><strong>Teletext</strong>: Text-based information service transmitted via TV signals</li>
+<li><strong>Teleshopping</strong>: Purchasing products remotely through multimedia catalogs</li>
+<li><strong>Telebanking</strong>: Online banking with multimedia interfaces</li>
+<li><strong>Telemedicine</strong>: Remote healthcare services (detailed in section 8.4)</li>
+</ul>
+
+<h3>8.2.5 Interactive Services</h3>
+<ul>
+<li>Services where the user actively participates and controls the experience:</li>
+<li><strong>Video-on-Demand (VOD)</strong>: User selects and watches video at their convenience</li>
+<li><strong>Interactive TV</strong>: Viewers interact with TV content (voting, shopping, gaming)</li>
+<li><strong>Interactive Kiosks</strong>: Touchscreen information terminals (airports, museums)</li>
+<li><strong>Online Gaming</strong>: Multiplayer games with real-time interaction</li>
+<li><strong>Educational software</strong>: Interactive learning with quizzes, simulations</li>
+</ul>
+
+<h3>8.2.6 Distributed Services</h3>
+<ul>
+<li>Multimedia services spread across multiple servers and networks:</li>
+<li><strong>Content Delivery Networks (CDN)</strong>: Distribute media content globally for fast access</li>
+<li><strong>Cloud-based multimedia</strong>: Storage and processing in the cloud (Google Photos, iCloud)</li>
+<li><strong>Peer-to-Peer (P2P)</strong>: Distributed media sharing without central server</li>
+<li><strong>Streaming platforms</strong>: Netflix, YouTube — distributed architecture for global delivery</li>
+</ul>
+
+<h3>8.2.7 Media Consumption</h3>
+<ul>
+<li>How end-users access and experience multimedia content:</li>
+<li><strong>Streaming</strong>: Real-time playback without downloading (Netflix, Spotify)</li>
+<li><strong>Download and Play</strong>: Full file downloaded before playback</li>
+<li><strong>Progressive Download</strong>: Playback starts while still downloading</li>
+<li><strong>Broadcast</strong>: One-to-many distribution (radio, TV)</li>
+<li><strong>On-demand</strong>: User-initiated content access at any time</li>
+</ul>
+
+<!-- 8.3 MEDIA ENTERTAINMENT -->
+<h2>8.3 Media Entertainment</h2>
+
+<h3>8.3.1 Virtual Reality (VR)</h3>
+
+<div class="def">
+<strong>Virtual Reality</strong> is a computer-generated simulation of a 3D environment that can be interacted with using specialized hardware (headsets, gloves, controllers). The user is fully <strong>immersed</strong> in the virtual world.
+</div>
+
+<ul>
+<li><strong>Key Components</strong>:
+<ul>
+<li>VR Headset (HMD — Head Mounted Display): Oculus Rift, HTC Vive, PlayStation VR</li>
+<li>Motion Controllers: Hand-held devices for interaction</li>
+<li>Tracking System: Sensors to track position and movement</li>
+<li>Powerful GPU: For real-time 3D rendering at high frame rates</li>
+</ul>
+</li>
+<li><strong>Applications of VR</strong>:
+<ul>
+<li>Gaming and entertainment — immersive game worlds</li>
+<li>Medical training — surgical simulation</li>
+<li>Architecture — virtual building walkthroughs before construction</li>
+<li>Military — flight and combat simulation</li>
+<li>Education — virtual science labs, historical site visits</li>
+<li>Therapy — treating phobias, PTSD through controlled exposure</li>
+</ul>
+</li>
+<li><strong>VR vs AR (Augmented Reality)</strong>: VR replaces the real world; AR overlays digital content on the real world</li>
+</ul>
+
+<h3>8.3.2 Interactive Video</h3>
+<ul>
+<li>Video content where viewers make choices that affect the storyline or outcome</li>
+<li>Unlike traditional video which is passive — interactive video is <strong>non-linear</strong></li>
+<li>Examples: Netflix's "Black Mirror: Bandersnatch" (choose-your-own-adventure), YouTube Cards/End Screens</li>
+<li>Applications: e-learning (decision-based training), marketing (product exploration), gaming (FMV games)</li>
+</ul>
+
+<h3>8.3.3 Interactive Audio</h3>
+<ul>
+<li>Audio that responds to user actions or environmental changes</li>
+<li>Video game soundtracks that change based on gameplay situation (calm vs battle music)</li>
+<li>Interactive music apps where users manipulate sounds in real-time</li>
+<li>Spatial audio in VR that changes based on head position (3D sound)</li>
+</ul>
+
+<h3>8.3.4 Games</h3>
+<ul>
+<li>Games are the most prominent multimedia entertainment application</li>
+<li><strong>Types</strong>: Action, RPG, Strategy, Simulation, Sports, Puzzle, Educational</li>
+<li><strong>Technologies used</strong>: 3D graphics (OpenGL, DirectX), spatial audio, physics engines, AI, networking (multiplayer), VR</li>
+<li><strong>Game Engines</strong>: Unity, Unreal Engine, Godot — provide frameworks for game development</li>
+<li>Games integrate ALL multimedia elements: text, graphics, audio, video, animation, user interaction</li>
+</ul>
+
+<!-- 8.4 TELEMEDICINE -->
+<h2>8.4 Telemedicine ⭐⭐⭐</h2>
+
+<div class="warn">
+<strong>⚠️ Board Exam + Pre-Board:</strong> "Explain the applications of multimedia in telemedicine." (5 marks) — Confirmed exam question!
+</div>
+
+<div class="def">
+<strong>Telemedicine</strong> is the use of multimedia and telecommunications technology to provide healthcare services <strong>remotely</strong>. It allows doctors and patients to interact without being in the same physical location.
+</div>
+
+<h3>Applications of Multimedia in Telemedicine</h3>
+
+<ol>
+<li><strong>Video Conferencing for Consultations</strong>
+<ul>
+<li>Real-time face-to-face interaction between doctor and patient</li>
+<li>Visual examination of symptoms, skin conditions, physical appearance</li>
+<li>Enables specialists to consult with patients in remote/rural areas</li>
+<li>Platforms: Zoom Health, Doxy.me, Teladoc</li>
+</ul>
+</li>
+
+<li><strong>Medical Imaging and Diagnostics</strong>
+<ul>
+<li>Transmission and viewing of high-resolution medical images remotely</li>
+<li>X-ray, MRI, CT scan, ultrasound images shared between facilities</li>
+<li><strong>Teleradiology</strong>: Radiologists can read scans from anywhere in the world</li>
+<li>3D visualization of medical images for surgical planning</li>
+</ul>
+</li>
+
+<li><strong>Remote Patient Monitoring</strong>
+<ul>
+<li>Wearable sensors transmit real-time health data to doctors</li>
+<li>Monitor: heart rate, blood pressure, blood oxygen, glucose levels</li>
+<li>Audio/video alerts for critical readings</li>
+<li>Reduces need for frequent hospital visits for chronic conditions</li>
+</ul>
+</li>
+
+<li><strong>Medical Education and Training</strong>
+<ul>
+<li>Live streaming of surgical procedures for training</li>
+<li>VR-based surgical simulations for practice</li>
+<li>Multimedia e-learning modules for continuing medical education</li>
+<li>3D anatomical models for medical students</li>
+</ul>
+</li>
+
+<li><strong>Electronic Health Records (EHR)</strong>
+<ul>
+<li>Digital storage of patient information with multimedia attachments</li>
+<li>Images, audio notes, video consultations linked to patient records</li>
+<li>Accessible from multiple locations simultaneously</li>
+<li>Improves coordination between healthcare providers</li>
+</ul>
+</li>
+</ol>
+
+<h3>Benefits of Telemedicine</h3>
+<ul>
+<li><strong>Remote Access</strong>: Healthcare reaches rural and underserved areas</li>
+<li><strong>Reduced Travel</strong>: Patients don't need to travel long distances</li>
+<li><strong>Faster Diagnosis</strong>: Quick access to specialists</li>
+<li><strong>Cost Reduction</strong>: Lower healthcare delivery costs</li>
+<li><strong>Emergency Response</strong>: Immediate expert consultation in emergencies</li>
+</ul>
+
+<!-- 8.5 E-LEARNING -->
+<h2>8.5 E-Learning</h2>
+
+<div class="def">
+<strong>E-Learning</strong> is the use of electronic and multimedia technologies to deliver educational content outside of traditional classrooms. It enables anywhere, anytime learning through digital platforms.
+</div>
+
+<h3>Multimedia in E-Learning</h3>
+<ul>
+<li><strong>Video Lectures</strong>: Pre-recorded or live-streamed classes (Coursera, Khan Academy, YouTube)</li>
+<li><strong>Interactive Simulations</strong>: Virtual laboratories, 3D model manipulation</li>
+<li><strong>Animated Explanations</strong>: Complex concepts visualized through animation</li>
+<li><strong>Audio Podcasts</strong>: Audio-based learning content for on-the-go</li>
+<li><strong>Interactive Quizzes</strong>: Immediate feedback on understanding</li>
+<li><strong>Discussion Forums</strong>: Text-based collaborative learning</li>
+<li><strong>Gamification</strong>: Game elements (points, badges, leaderboards) to motivate learners</li>
+</ul>
+
+<h3>Advantages of E-Learning</h3>
+<ul>
+<li>Flexibility — learn at own pace and time</li>
+<li>Accessibility — available on multiple devices (laptop, tablet, phone)</li>
+<li>Cost-effective — no travel, reusable content</li>
+<li>Personalization — adaptive learning paths based on performance</li>
+<li>Global reach — students from anywhere can access courses</li>
+</ul>
+
+<!-- 8.6 DIGITAL VIDEO EDITING -->
+<h2>8.6 Digital Video Editing and Production System</h2>
+
+<div class="def">
+<strong>Digital Video Editing</strong> is the process of manipulating and rearranging video clips using software to create a finished video product. It involves cutting, arranging, adding effects, color correction, and audio mixing.
+</div>
+
+<h3>Video Production Workflow</h3>
+<ol>
+<li><strong>Pre-Production</strong>: Planning — scripting, storyboarding, scheduling</li>
+<li><strong>Production</strong>: Capturing — filming with cameras, recording audio</li>
+<li><strong>Post-Production</strong>: Editing — cutting, effects, color grading, sound mixing</li>
+<li><strong>Distribution</strong>: Delivering — encoding for different platforms, uploading</li>
+</ol>
+
+<h3>Key Features of Video Editing Software</h3>
+<ul>
+<li><strong>Non-Linear Editing (NLE)</strong>: Access any frame at any time, unlike tape-based linear editing</li>
+<li><strong>Multi-Track Timeline</strong>: Multiple video and audio tracks layered together</li>
+<li><strong>Transitions and Effects</strong>: Dissolves, fades, wipes, visual effects (VFX)</li>
+<li><strong>Color Grading/Correction</strong>: Adjust colors for mood and consistency</li>
+<li><strong>Title/Graphics Overlay</strong>: Add text, logos, lower thirds</li>
+<li><strong>Audio Mixing</strong>: Balance music, dialogue, and sound effects</li>
+<li><strong>Export/Render</strong>: Output in various formats (MP4, MOV, AVI) and qualities</li>
+</ul>
+
+<h3>Popular Video Editing Software</h3>
+<table>
+<tr><th>Software</th><th>Publisher</th><th>Key Feature</th></tr>
+<tr><td>Adobe Premiere Pro</td><td>Adobe</td><td>Industry standard, comprehensive</td></tr>
+<tr><td>Final Cut Pro</td><td>Apple</td><td>Mac-optimized, magnetic timeline</td></tr>
+<tr><td>DaVinci Resolve</td><td>Blackmagic</td><td>Best color grading, free version</td></tr>
+<tr><td>Avid Media Composer</td><td>Avid</td><td>Film/TV industry standard</td></tr>
+<tr><td>iMovie</td><td>Apple</td><td>Free, beginner-friendly</td></tr>
+</table>
+
+<!-- 8.7 VIDEO CONFERENCING -->
+<h2>8.7 Video Conferencing</h2>
+
+<div class="def">
+<strong>Video Conferencing</strong> is a multimedia communication technology that allows two or more people in different locations to interact through simultaneous real-time audio and video transmission.
+</div>
+
+<h3>Components</h3>
+<ul>
+<li><strong>Camera</strong>: Captures video of participants</li>
+<li><strong>Microphone</strong>: Captures audio</li>
+<li><strong>Speaker/Headphones</strong>: Outputs remote audio</li>
+<li><strong>Display Screen</strong>: Shows remote participants</li>
+<li><strong>Network</strong>: High-bandwidth internet connection</li>
+<li><strong>Software</strong>: Zoom, Microsoft Teams, Google Meet, Webex</li>
+</ul>
+
+<h3>Features</h3>
+<ul>
+<li>Real-time audio and video communication</li>
+<li>Screen sharing for presentations and collaboration</li>
+<li>Chat messaging for text-based communication</li>
+<li>Recording for future reference</li>
+<li>Virtual backgrounds for privacy</li>
+<li>Breakout rooms for group discussions</li>
+<li>Whiteboard for collaborative drawing</li>
+</ul>
+
+<h3>Applications</h3>
+<ul>
+<li><strong>Business</strong>: Remote meetings, interviews, client presentations</li>
+<li><strong>Education</strong>: Online classes, virtual lectures, parent-teacher meetings</li>
+<li><strong>Healthcare</strong>: Telemedicine consultations</li>
+<li><strong>Legal</strong>: Virtual court hearings, depositions</li>
+<li><strong>Social</strong>: Family calls, virtual events, webinars</li>
+</ul>
+
+<!-- 8.8 VIDEO ON DEMAND -->
+<h2>8.8 Video-on-Demand (VOD)</h2>
+
+<div class="def">
+<strong>Video-on-Demand (VOD)</strong> is a multimedia service that allows users to select and watch video content <strong>whenever they want</strong>, rather than at a scheduled broadcast time. The viewer has full control over playback.
+</div>
+
+<h3>Types of VOD</h3>
+<table>
+<tr><th>Type</th><th>Full Name</th><th>Model</th><th>Example</th></tr>
+<tr><td><strong>SVOD</strong></td><td>Subscription VOD</td><td>Monthly fee for unlimited access</td><td>Netflix, Disney+</td></tr>
+<tr><td><strong>TVOD</strong></td><td>Transactional VOD</td><td>Pay per view/rental</td><td>iTunes, Google Play Movies</td></tr>
+<tr><td><strong>AVOD</strong></td><td>Advertising VOD</td><td>Free with ads</td><td>YouTube, Tubi</td></tr>
+<tr><td><strong>PVOD</strong></td><td>Premium VOD</td><td>Premium pricing for early/exclusive access</td><td>Theater-at-home releases</td></tr>
+</table>
+
+<h3>Technical Architecture</h3>
+<ul>
+<li><strong>Video Server</strong>: Stores and streams video content</li>
+<li><strong>Content Delivery Network (CDN)</strong>: Distributes content globally through edge servers</li>
+<li><strong>Adaptive Bitrate Streaming</strong>: Automatically adjusts video quality based on network speed</li>
+<li><strong>Digital Rights Management (DRM)</strong>: Protects content from piracy</li>
+<li><strong>User Interface</strong>: Browse, search, recommend, play content</li>
+</ul>
+
+<h3>User Controls in VOD</h3>
+<ul>
+<li>Play, Pause, Stop, Fast Forward, Rewind</li>
+<li>Skip chapters/scenes</li>
+<li>Resume from where stopped</li>
+<li>Select audio language and subtitles</li>
+<li>Adjust video quality (480p, 720p, 1080p, 4K)</li>
+</ul>
+
+<footer>
+Unit 8 Detailed Notes — Multimedia Computing (CSC 319)<br>
+Multimedia Applications — Telemedicine, E-Learning, VR, VOD & More
+</footer>
+</div>
+</body>
+</html>

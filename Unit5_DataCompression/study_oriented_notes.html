@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Data Compression | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#0a1a2e,#0a2a1a);border-radius:16px;margin-bottom:30px;border:1px solid #06b6d420}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#22d3ee,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#0891b2,#059669);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#22d3ee;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#22d3ee10,transparent);border-left:4px solid #22d3ee;border-radius:0 10px 10px 0}
+h3{color:#67e8f9;font-size:1.02rem;margin:18px 0 10px}
+h4{color:#a5f3fc;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#0a151e,#0a1a15);border:1px solid #0891b240;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#67e8f9}
+.mnemonic .label{color:#22d3ee;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#22d3ee}
+.formula{background:#0a151e;border:1px solid #0891b240;border-radius:8px;padding:12px 16px;margin:10px 0;font-family:monospace;font-size:.86rem;color:#67e8f9;line-height:1.7}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#0a151e;color:#22d3ee;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#0891b230;color:#67e8f9;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#67e8f9;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#0a1518,#08101a);border:1px solid #22d3ee40;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#22d3ee;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#67e8f9}
+.diagram{background:#0f0f1a;border:1px solid #22d3ee40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#67e8f9;font-family:monospace}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#22d3ee}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>📦 Unit 5: Data Compression</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ HUFFMAN • JPEG • MPEG • RLE • CALCULATION READY</span>
+</div>
+
+<!-- 5.1 WHY COMPRESSION -->
+<h2>5.1 Storage Space & Need for Compression ⭐ <span class="marks">3 marks</span></h2>
+
+<div class="def">
+<strong>Data Compression</strong> = the process of reducing the amount of data required to represent information. This saves <strong>storage space</strong> and <strong>transmission bandwidth</strong>.
+</div>
+
+<div class="formula">
+<strong>Why Compression is Essential:</strong><br>
+• 1 minute uncompressed CD audio ≈ 10 MB<br>
+• 1 minute uncompressed video (640×480, 24-bit, 30fps) ≈ 1.3 GB<br>
+• A 2-hour movie uncompressed ≈ 156 GB!<br>
+• With MPEG compression → reduces to 4-8 GB (DVD quality)
+</div>
+
+<div class="formula">
+<strong>Compression Ratio = Original Size / Compressed Size</strong><br>
+Example: 10 MB → 1 MB = Compression Ratio of 10:1
+</div>
+
+<!-- 5.2 CODING TYPES -->
+<h2>5.2 Types of Compression ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<table>
+<tr><th>Feature</th><th>Lossless Compression</th><th>Lossy Compression</th></tr>
+<tr><td><strong>Data Loss</strong></td><td>No data lost — exact original recoverable</td><td>Some data permanently removed</td></tr>
+<tr><td><strong>Compression Ratio</strong></td><td>Lower (2:1 to 3:1 typical)</td><td>Higher (10:1 to 100:1 possible)</td></tr>
+<tr><td><strong>Quality</strong></td><td>Perfect quality preservation</td><td>Quality degradation (may be imperceptible)</td></tr>
+<tr><td><strong>Use Cases</strong></td><td>Text, medical images, executables</td><td>Photos, music, video, streaming</td></tr>
+<tr><td><strong>Algorithms</strong></td><td>Huffman, RLE, LZW, Arithmetic</td><td>JPEG, MPEG, MP3, H.264</td></tr>
+<tr><td><strong>Formats</strong></td><td>PNG, GIF, ZIP, FLAC</td><td>JPEG, MP3, MP4, AAC</td></tr>
+</table>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"Explain the lossy compression with example." (5 marks)</strong> — appeared in model question!
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic</span>
+<strong>Lossless = "L"etter perfect</strong> (every bit preserved) | <strong>Lossy = "L"ess data, acceptable quality</strong>
+</div>
+
+<!-- 5.3 ENTROPY CODING -->
+<h2>5.3 Entropy Coding <span class="marks">2-3 marks</span></h2>
+
+<div class="def">
+<strong>Entropy Coding</strong> = lossless compression based on <strong>statistical properties</strong> of the data. Uses variable-length codes — more frequent symbols get shorter codes.
+</div>
+
+<ul>
+<li>Based on <strong>Shannon's Information Theory</strong></li>
+<li><strong>Entropy</strong> (H) = average number of bits needed per symbol</li>
+<li>Key techniques: Huffman Coding, Arithmetic Coding</li>
+</ul>
+
+<!-- 5.4 HUFFMAN CODING -->
+<h2>5.4 Huffman Coding ⭐⭐⭐ <span class="marks">10 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam — Most Important</span>
+<strong>"Explain the Huffman coding process to create Huffman code tree with example. Justify how Huffman code reduces file size."</strong> This is a 10-mark question from the model paper AND pre-board!
+</div>
+
+<div class="def">
+<strong>Huffman Coding</strong> = a lossless data compression algorithm that assigns <strong>variable-length codes</strong> to characters based on their frequency. More frequent characters get <strong>shorter codes</strong>.
+</div>
+
+<h3>Huffman Coding Steps</h3>
+<div class="mnemonic">
+<span class="label">Mnemonic — Steps</span>
+<strong>"FCMBA"</strong> — <strong>F</strong>requency count → <strong>C</strong>reate nodes → <strong>M</strong>erge smallest → <strong>B</strong>uild tree → <strong>A</strong>ssign codes
+</div>
+
+<ol>
+<li><strong>Count Frequency</strong>: Count occurrence of each character</li>
+<li><strong>Create Leaf Nodes</strong>: One node per character with its frequency</li>
+<li><strong>Build Tree</strong>: Repeatedly take 2 nodes with <strong>lowest frequency</strong>, merge into parent node (sum of frequencies)</li>
+<li><strong>Repeat</strong> until only ONE root node remains</li>
+<li><strong>Assign Codes</strong>: Left branch = 0, Right branch = 1. Read codes from root to leaf.</li>
+</ol>
+
+<h3>Worked Example (Pre-Board Exam)</h3>
+
+<div class="formula">
+<strong>Given:</strong> Encode "OUTSET" using Huffman coding<br>
+Characters and Frequencies:<br>
+A=10, E=15, I=12, O=3, U=4, S=13, T=1<br><br>
+
+<strong>Step 1: Sort by frequency (ascending)</strong><br>
+T(1), O(3), U(4), A(10), I(12), S(13), E(15)<br><br>
+
+<strong>Step 2: Build Huffman Tree</strong><br>
+• Merge T(1) + O(3) = TO(4)<br>
+• Merge TO(4) + U(4) = TOU(8)<br>
+• Merge TOU(8) + A(10) = TOUA(18)<br>
+• Merge I(12) + S(13) = IS(25)<br>
+• Merge TOUA(18) + E(15) = TOUAE(33)<br>
+• Merge IS(25) + TOUAE(33) = ROOT(58)<br><br>
+
+<strong>Step 3: Assign Codes (Left=0, Right=1)</strong><br>
+I = 00, S = 01, E = 10, A = 110, T = 11100, O = 11101, U = 1111<br><br>
+
+<strong>Step 4: Encode "OUTSET"</strong><br>
+O=11101 U=1111 T=11100 S=01 E=10 T=11100<br>
+Encoded: <strong>11101 1111 11100 01 10 11100</strong><br><br>
+
+<strong>File Size Reduction Justification:</strong><br>
+• Without Huffman: 7 chars × 3 bits (⌈log₂7⌉) = 21 bits per char = 6×3 = 18 bits for "OUTSET"<br>
+• With Huffman: 5+4+5+2+2+5 = 23 bits for "OUTSET"<br>
+• BUT for large text: frequent chars (E,S,I) get 2-bit codes instead of 3-bit → significant savings!<br>
+• Overall average: Huffman coding reduces file size by 20-90% depending on data redundancy.
+</div>
+
+<!-- 5.5 RUN LENGTH ENCODING -->
+<h2>5.5 Run Length Encoding (RLE) ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"How does Run Length Encoding (RLE) compress data? Given original data WWWWAAADEXXXXXX, what is its compressed data using RLE? Explain each step." (2+3 = 5 marks)</strong>
+</div>
+
+<div class="def">
+<strong>RLE</strong> = simplest compression technique. Replaces <strong>consecutive repeated characters</strong> (runs) with the character followed by its count.
+</div>
+
+<div class="formula">
+<strong>Example:</strong><br>
+Original: WWWWAAADEXXXXXX<br>
+Compressed: <strong>W4A3D1E1X6</strong><br><br>
+Original size: 15 characters = 15 bytes<br>
+Compressed size: 10 characters = 10 bytes<br>
+Compression ratio: 15/10 = <strong>1.5:1</strong><br><br>
+⚠️ RLE works best when data has many consecutive repetitions (e.g., simple images with large uniform areas).
+</div>
+
+<div class="real-world">
+<span class="label">When RLE Works vs Fails</span>
+<ul>
+<li>✅ <strong>Good for</strong>: Simple graphics, fax images, icons (large areas of same color)</li>
+<li>❌ <strong>Bad for</strong>: Photographs, complex images (few consecutive same pixels)</li>
+<li>❌ Can actually <strong>increase</strong> file size if no runs exist! (e.g., "ABCDE" → "A1B1C1D1E1" = 10 chars!)</li>
+</ul>
+</div>
+
+<!-- 5.6 ARITHMETIC CODING -->
+<h2>5.6 Arithmetic Coding (Introduction) <span class="marks">2 marks</span></h2>
+
+<div class="def">
+<strong>Arithmetic Coding</strong> = represents the entire message as a single <strong>floating-point number</strong> between 0 and 1. Unlike Huffman (which assigns codes to individual symbols), arithmetic coding encodes the whole message as one number.
+</div>
+
+<ul>
+<li>More efficient than Huffman for small alphabets or skewed probability distributions</li>
+<li>Each symbol narrows down a range within [0, 1)</li>
+<li>The final number within the narrowed range represents the entire encoded message</li>
+<li>Used in: JPEG 2000, H.264/AVC (CABAC), HEVC</li>
+</ul>
+
+<!-- 5.7 JPEG -->
+<h2>5.7 JPEG Compression ⭐⭐⭐ <span class="marks">10 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam — 10 Mark Question</span>
+<strong>"Explain with steps of the JPEG compression process in detail with example."</strong> — Model question! Learn ALL steps.
+</div>
+
+<div class="def">
+<strong>JPEG</strong> = Joint Photographic Experts Group. A <strong>lossy compression</strong> standard for still images. Achieves 10:1 to 20:1 compression with minimal visible quality loss.
+</div>
+
+<h3>JPEG Compression Steps</h3>
+<div class="mnemonic">
+<span class="label">Mnemonic — JPEG Steps</span>
+<strong>"Color Blocks Transform Quantize Zigzag Run Huffman"</strong><br>
+<strong>C-B-T-Q-Z-R-H</strong> — "Cute Boys Transform Quickly, Zigzagging, Running, Huffing"
+</div>
+
+<div class="diagram">
+Image → [Color Space] → [Block Split] → [DCT] → [Quantization] → [Zigzag] → [RLE] → [Huffman] → Compressed
+</div>
+
+<ol>
+<li><strong>Color Space Conversion</strong>: RGB → YCbCr (Y=luminance, Cb/Cr=chrominance). Human eye is more sensitive to brightness changes than color changes, so we can compress chrominance more aggressively.</li>
+
+<li><strong>Block Splitting</strong>: Divide image into <strong>8×8 pixel blocks</strong>. Each block processed independently.</li>
+
+<li><strong>DCT (Discrete Cosine Transform)</strong>: Convert spatial data to frequency data. Separates image into parts of different frequencies — low frequency (smooth areas) and high frequency (edges, details).</li>
+
+<li><strong>Quantization</strong> (LOSSY step!): Divide DCT coefficients by a <strong>quantization matrix</strong>. Higher frequencies divided by larger numbers → more zeros → more compression. This is where data is permanently lost.
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"What is quantization in JPEG compression, and how does it contribute to compression?" (2.5+2.5 = 5 marks)</strong>
+</div>
+</li>
+
+<li><strong>Zigzag Scanning</strong>: Read 8×8 matrix in zigzag order (low frequency to high frequency). Groups zeros together at the end.</li>
+
+<li><strong>Run-Length Encoding</strong>: Compress the long runs of zeros from zigzag scan.</li>
+
+<li><strong>Huffman Coding</strong>: Apply variable-length coding to RLE output for final compression.</li>
+</ol>
+
+<h3>Lossy Sequential DCT vs Expanded Lossy DCT</h3>
+<table>
+<tr><th>Mode</th><th>Description</th></tr>
+<tr><td><strong>Lossy Sequential DCT</strong></td><td>Standard mode — processes blocks left-to-right, top-to-bottom. One pass through image. Most commonly used.</td></tr>
+<tr><td><strong>Expanded Lossy DCT</strong></td><td>Progressive mode — multiple passes. First pass = coarse image, subsequent passes add detail. Good for web (image appears gradually).</td></tr>
+</table>
+
+<!-- 5.8 MPEG -->
+<h2>5.8 MPEG Compression ⭐⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Question</span>
+<strong>"Explain the MPEG compression with example." (5 marks)</strong> — Model question!
+</div>
+
+<div class="def">
+<strong>MPEG</strong> = Moving Picture Experts Group. Compression standard for <strong>video and audio</strong>. Uses both spatial compression (like JPEG for each frame) AND temporal compression (changes between frames).
+</div>
+
+<h3>Key MPEG Concept: Frame Types</h3>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Frame Types</span>
+<strong>"I Predict Bi-directionally"</strong> — <strong>I</strong>-frame, <strong>P</strong>-frame, <strong>B</strong>-frame
+</div>
+
+<table>
+<tr><th>Frame Type</th><th>Full Name</th><th>Description</th><th>Compression</th></tr>
+<tr><td><strong>I-frame</strong></td><td>Intra-coded</td><td>Complete frame (like JPEG). Self-contained — no reference to other frames.</td><td>Least compressed, largest</td></tr>
+<tr><td><strong>P-frame</strong></td><td>Predicted</td><td>Stores only <strong>differences</strong> from previous I or P frame (forward prediction)</td><td>Medium compression</td></tr>
+<tr><td><strong>B-frame</strong></td><td>Bi-directional</td><td>Stores differences from BOTH previous AND next frames (bidirectional interpolation)</td><td>Most compressed, smallest</td></tr>
+</table>
+
+<div class="diagram">
+<strong>Typical GOP (Group of Pictures) Pattern:</strong><br><br>
+I B B P B B P B B P B B I<br>
+|___________________________|<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;One GOP
+</div>
+
+<h3>MPEG Versions</h3>
+<table>
+<tr><th>Version</th><th>Use</th><th>Quality</th></tr>
+<tr><td><strong>MPEG-1</strong></td><td>VCD, early digital video</td><td>VHS quality (1.5 Mbps)</td></tr>
+<tr><td><strong>MPEG-2</strong></td><td>DVD, Digital TV, Blu-ray</td><td>Broadcast quality (4-15 Mbps)</td></tr>
+<tr><td><strong>MPEG-4</strong></td><td>Internet streaming, mobile</td><td>Efficient at low bitrates</td></tr>
+<tr><td><strong>H.264/AVC</strong></td><td>YouTube, Netflix, Blu-ray</td><td>Excellent quality at low bitrate</td></tr>
+<tr><td><strong>H.265/HEVC</strong></td><td>4K/8K streaming</td><td>50% better than H.264</td></tr>
+</table>
+
+<!-- PREDICTED QUESTIONS -->
+<h2>5.9 Predicted Questions & Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Explain JPEG compression process in detail" (10 marks)</h4>
+<p>✅ All 7 steps with diagram. Explain DCT and Quantization thoroughly. Mention lossy vs expanded modes.</p>
+
+<h4>Q2: "Explain Huffman coding with example. How does it reduce file size?" (10 marks)</h4>
+<p>✅ Full worked example with tree construction + encoding. Calculate savings vs fixed-length coding.</p>
+
+<h4>Q3: "Explain MPEG compression" (5 marks)</h4>
+<p>✅ Define MPEG. Explain I, P, B frames with GOP diagram. Mention temporal + spatial compression.</p>
+
+<h4>Q4: "How does RLE compress data? Solve: WWWAAADEXXXXXX" (5 marks)</h4>
+<p>✅ Define RLE. Show step-by-step encoding. Calculate compression ratio.</p>
+
+<h4>Q5: "Explain lossy compression with example" (5 marks)</h4>
+<p>✅ Define lossy. JPEG as example. Explain why acceptable (human perception limits). Compare with lossless.</p>
+
+<h4>Q6: "What is quantization in JPEG?" (5 marks)</h4>
+<p>✅ Explain DCT coefficients divided by quantization matrix. Higher values = more zeros = more loss = more compression. This is WHERE data is permanently lost in JPEG.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall</span>
+<ul>
+<li><strong>Lossless</strong>: exact recovery (Huffman, RLE, LZW) | <strong>Lossy</strong>: data lost (JPEG, MPEG, MP3)</li>
+<li><strong>Huffman</strong>: frequent chars → short codes. Build tree by merging 2 lowest. Left=0, Right=1.</li>
+<li><strong>RLE</strong>: replace runs with char+count. Best for uniform data. Can INCREASE size for random data!</li>
+<li><strong>JPEG Steps</strong>: Color→Blocks→DCT→Quantize→Zigzag→RLE→Huffman (C-B-T-Q-Z-R-H)</li>
+<li><strong>Quantization</strong> = the LOSSY step in JPEG. Divides DCT by matrix → creates zeros.</li>
+<li><strong>MPEG</strong>: temporal compression. I-frame (full), P-frame (predicted), B-frame (bidirectional).</li>
+<li><strong>Compression Ratio</strong> = Original / Compressed</li>
+<li><strong>MPEG-2</strong> = DVD, <strong>H.264</strong> = YouTube/Netflix, <strong>H.265</strong> = 4K streaming</li>
+</ul>
+</div>
+
+<footer>
+Unit 5 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with solved examples, mnemonics & exam strategies
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 — Sound/Audio System | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#1a2a0a,#0a1a2e);border-radius:16px;margin-bottom:30px;border:1px solid #22c55e20}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#4ade80,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#16a34a,#0891b2);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px;letter-spacing:.5px}
+h2{color:#4ade80;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#4ade8010,transparent);border-left:4px solid #4ade80;border-radius:0 10px 10px 0}
+h3{color:#86efac;font-size:1.02rem;margin:18px 0 10px}
+h4{color:#a7f3d0;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#0a1a10,#0a1a1e);border:1px solid #16a34a40;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#86efac}
+.mnemonic .label{color:#4ade80;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1520,#0a101a);border:1px solid #3b82f640;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#60a5fa}
+.real-world .label{color:#3b82f6;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#4ade80}
+.formula{background:#0a1a10;border:1px solid #16a34a40;border-radius:8px;padding:12px 16px;margin:10px 0;font-family:monospace;font-size:.88rem;color:#86efac}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#0a1a10;color:#4ade80;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#16a34a30;color:#86efac;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#86efac;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#0a1510,#0a1520);border:1px solid #22c55e40;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#4ade80;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#86efac}
+.diagram{background:#0f0f1a;border:1px solid #4ade8040;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#86efac;font-family:monospace}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#4ade80}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🔊 Unit 2: Sound/Audio System</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ ADVANCED • MIDI FOCUS • CALCULATION READY</span>
+</div>
+
+<!-- 2.1 CONCEPTS OF SOUND -->
+<h2>2.1 Concepts of Sound System ⭐⭐ <span class="marks">5 marks</span></h2>
+
+<div class="def">
+<strong>Sound</strong> is a vibration that travels through a medium (air, water) as a <strong>longitudinal wave</strong>. Computers represent sound by <strong>sampling</strong> the continuous analog wave at discrete intervals and converting to digital values.
+</div>
+
+<h3>Key Properties of Sound</h3>
+<table>
+<tr><th>Property</th><th>Definition</th><th>Unit</th><th>Real-World Example</th></tr>
+<tr><td><strong>Frequency</strong></td><td>Number of cycles per second</td><td>Hertz (Hz)</td><td>Human hearing: 20 Hz – 20,000 Hz</td></tr>
+<tr><td><strong>Amplitude</strong></td><td>Height of the wave (loudness)</td><td>Decibels (dB)</td><td>Whisper: ~30 dB, Rock concert: ~120 dB</td></tr>
+<tr><td><strong>Wavelength</strong></td><td>Distance between two peaks</td><td>Meters</td><td>Bass sounds have longer wavelengths</td></tr>
+<tr><td><strong>Period</strong></td><td>Time for one complete cycle</td><td>Seconds</td><td>Period = 1/Frequency</td></tr>
+</table>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Sound Properties</span>
+<strong>"FAWP"</strong> — <strong>F</strong>requency, <strong>A</strong>mplitude, <strong>W</strong>avelength, <strong>P</strong>eriod<br>
+Think: "FAWP" — the sound a dog makes! 🐕
+</div>
+
+<h3>Digital Representation of Sound</h3>
+<p>Converting analog sound to digital involves two key processes:</p>
+
+<h4>1. Sampling</h4>
+<ul>
+<li>Measuring the amplitude of the analog wave at regular time intervals</li>
+<li><strong>Sampling Rate</strong> = number of samples per second (measured in Hz or KHz)</li>
+<li>CD quality = <strong>44.1 KHz</strong> (44,100 samples/second)</li>
+<li><strong>Nyquist Theorem</strong>: Sampling rate must be ≥ 2× the highest frequency to be reproduced</li>
+</ul>
+
+<div class="exam-tip">
+<span class="label">Exam Tip — Nyquist</span>
+<strong>Nyquist Theorem</strong>: If human hearing goes up to 20 KHz, then sampling rate must be ≥ 40 KHz. CD uses 44.1 KHz (slightly above the minimum). This is a common exam question!
+</div>
+
+<h4>2. Quantization</h4>
+<ul>
+<li>Assigning a digital value to each sample</li>
+<li><strong>Bit Depth</strong> (Resolution) = number of bits per sample</li>
+<li>8-bit = 256 levels | 16-bit = 65,536 levels | 24-bit = 16.7 million levels</li>
+<li>Higher bit depth = more accurate representation but larger file size</li>
+</ul>
+
+<div class="formula">
+<strong>📐 File Size Formula (EXAM CRITICAL):</strong><br><br>
+File Size (bytes) = Sampling Rate × Bit Depth × Channels × Duration / 8<br><br>
+<strong>Example (Board Exam Question):</strong><br>
+30 seconds, 44.1 KHz, 8-bit, Stereo:<br>
+= 44,100 × 8 × 2 × 30 ÷ 8<br>
+= 44,100 × 60<br>
+= <strong>2,646,000 bytes ≈ 2.52 MB</strong><br><br>
+⚠️ For 16-bit: = 44,100 × 16 × 2 × 30 ÷ 8 = <strong>5,292,000 bytes ≈ 5.05 MB</strong>
+</div>
+
+<div class="exam-tip">
+<span class="label">Calculation Shortcut</span>
+<strong>Channels:</strong> Mono = 1, Stereo = 2. <strong>Always divide by 8</strong> to convert bits to bytes. Double-check your answer by estimating: 1 minute of CD-quality stereo ≈ 10 MB. So 30 seconds ≈ 5 MB for 16-bit.
+</div>
+
+<!-- 2.2 MIDI -->
+<h2>2.2 MIDI (Musical Instrument Digital Interface) ⭐⭐⭐ <span class="marks">5-10 marks</span></h2>
+
+<div class="def">
+<strong>MIDI</strong> = Musical Instrument Digital Interface — a <strong>protocol/standard</strong> for communication between electronic musical instruments and computers. It does NOT transmit actual sound — it transmits <strong>instructions</strong> (which note, how loud, how long).
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — MIDI vs Digital Audio</span>
+<strong>MIDI = Sheet Music</strong> (instructions for playing) vs <strong>Digital Audio = Recording</strong> (actual sound captured)<br>
+A MIDI file tells the computer "play note C for 0.5 seconds" — the computer's sound card/synthesizer actually produces the sound.
+</div>
+
+<h3>MIDI Concepts</h3>
+<ul>
+<li><strong>MIDI Channel</strong>: Up to 16 channels, each can play a different instrument</li>
+<li><strong>MIDI Port</strong>: Physical connection (IN, OUT, THRU)</li>
+<li><strong>MIDI Controller</strong>: Hardware device (keyboard, drum pad) that sends MIDI data</li>
+<li><strong>Synthesizer</strong>: Hardware/software that converts MIDI instructions to actual sound</li>
+</ul>
+
+<h3>MIDI Devices</h3>
+<table>
+<tr><th>Device</th><th>Function</th><th>Example</th></tr>
+<tr><td><strong>Controller</strong></td><td>Sends MIDI signals</td><td>MIDI keyboard, drum machine</td></tr>
+<tr><td><strong>Synthesizer</strong></td><td>Generates sound from MIDI</td><td>Hardware synth, software VST</td></tr>
+<tr><td><strong>Sequencer</strong></td><td>Records & plays back MIDI</td><td>DAW software (FL Studio, Ableton)</td></tr>
+<tr><td><strong>Sound Module</strong></td><td>Synth without keyboard</td><td>Roland Sound Canvas</td></tr>
+</table>
+
+<h3>Types of MIDI Messages ⭐</h3>
+
+<div class="exam-tip">
+<span class="label">Pre-Board Question</span>
+<strong>"Explain different types of MIDI messages with example." (5 marks)</strong> — appeared in pre-board exam!
+</div>
+
+<h4>A. Channel Messages</h4>
+<table>
+<tr><th>Message Type</th><th>What It Does</th><th>Example</th></tr>
+<tr><td><strong>Note On</strong></td><td>Start playing a note</td><td>Key pressed on keyboard</td></tr>
+<tr><td><strong>Note Off</strong></td><td>Stop playing a note</td><td>Key released</td></tr>
+<tr><td><strong>Aftertouch</strong></td><td>Pressure after key press</td><td>Vibrato effect on sustained note</td></tr>
+<tr><td><strong>Control Change</strong></td><td>Controller adjustments</td><td>Volume knob, modulation wheel</td></tr>
+<tr><td><strong>Program Change</strong></td><td>Switch instrument</td><td>Change from piano to guitar</td></tr>
+<tr><td><strong>Pitch Bend</strong></td><td>Bend pitch up/down</td><td>Guitar-like pitch bending</td></tr>
+</table>
+
+<h4>B. System Messages</h4>
+<ul>
+<li><strong>System Exclusive (SysEx)</strong> — manufacturer-specific data (e.g., custom patch data)</li>
+<li><strong>System Common</strong> — song select, tune request, timing</li>
+<li><strong>System Real-Time</strong> — timing clock, start, stop, continue (for synchronization)</li>
+</ul>
+
+<h3>MIDI vs Digital Audio</h3>
+<table>
+<tr><th>Feature</th><th>MIDI</th><th>Digital Audio</th></tr>
+<tr><td>Data Type</td><td>Instructions/commands</td><td>Actual recorded sound</td></tr>
+<tr><td>File Size</td><td>Very small (few KB)</td><td>Large (MB per minute)</td></tr>
+<tr><td>Editability</td><td>Highly editable (change notes, tempo)</td><td>Limited editing</td></tr>
+<tr><td>Sound Quality</td><td>Depends on synthesizer</td><td>Fixed at recording quality</td></tr>
+<tr><td>Voice/Speech</td><td>Cannot represent</td><td>Can represent any sound</td></tr>
+<tr><td>Formats</td><td>.mid, .midi</td><td>.wav, .mp3, .aac</td></tr>
+</table>
+
+<h3>MIDI Timing Standards</h3>
+<ul>
+<li><strong>MIDI Clock</strong>: 24 ticks per quarter note — internal MIDI timing</li>
+<li><strong>SMPTE (Society of Motion Picture & TV Engineers)</strong>: Time code used to sync MIDI with video/film — uses hours:minutes:seconds:frames format</li>
+</ul>
+
+<div class="real-world">
+<span class="label">Real-World</span>
+When a <strong>film composer</strong> writes music for a movie scene, they use <strong>SMPTE timecode</strong> to synchronize MIDI instruments with specific frames of the film. The MIDI sequence plays the orchestra parts in perfect sync with the action on screen.
+</div>
+
+<!-- 2.3 SPEECH -->
+<h2>2.3 Speech Processing ⭐ <span class="marks">5 marks</span></h2>
+
+<h3>Speech Correlation</h3>
+<ul>
+<li><strong>Basic Motion</strong>: Sound production involves vocal cords, air pressure, tongue, and lips</li>
+<li><strong>Reproduce/Speech Output</strong>: Converting stored text/data back to spoken words (Text-to-Speech, TTS)</li>
+<li><strong>Text-dependent sound characteristics</strong>: How pronunciation depends on context (e.g., "read" pronounced differently in past/present tense)</li>
+<li><strong>Frequency-dependent sound</strong>: Human speech is typically 300 Hz – 3400 Hz range (telephone bandwidth)</li>
+</ul>
+
+<h3>Speech Transmission Methods</h3>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 3 Speech Coding Methods</span>
+<strong>"SiSoRS"</strong> — <strong>Si</strong>gnal form coding, <strong>So</strong>urce coding, <strong>R</strong>ecognition & <strong>S</strong>ynthesis
+</div>
+
+<table>
+<tr><th>Method</th><th>How It Works</th><th>Quality</th><th>Bandwidth</th></tr>
+<tr><td><strong>Signal Form Coding</strong></td><td>Directly digitizes the waveform (PCM)</td><td>High quality</td><td>High bandwidth needed</td></tr>
+<tr><td><strong>Source Coding</strong></td><td>Models the vocal tract, transmits parameters</td><td>Lower quality</td><td>Very low bandwidth</td></tr>
+<tr><td><strong>Recognition & Synthesis</strong></td><td>Recognize speech → transmit text → re-synthesize</td><td>Variable</td><td>Lowest bandwidth</td></tr>
+</table>
+
+<div class="real-world">
+<span class="label">Real-World Examples</span>
+<ul>
+<li><strong>Signal Form Coding</strong>: Phone calls over landline (PCM at 64 kbps)</li>
+<li><strong>Source Coding</strong>: VoIP calls (Skype, WhatsApp) — parameters sent, voice reconstructed</li>
+<li><strong>Recognition & Synthesis</strong>: Google Translate's voice feature — recognizes speech, translates text, synthesizes in another language</li>
+</ul>
+</div>
+
+<!-- PCM -->
+<h2>2.4 PCM (Pulse Code Modulation) ⭐ <span class="marks">3-5 marks</span></h2>
+
+<div class="def">
+<strong>PCM</strong> = Pulse Code Modulation — the standard method of digitizing analog audio. It involves three steps: Sampling → Quantization → Encoding.
+</div>
+
+<div class="diagram">
+<strong>PCM Process</strong><br><br>
+Analog Signal → [SAMPLING] → [QUANTIZATION] → [ENCODING] → Digital Signal<br>
+(continuous) → (discrete time) → (discrete values) → (binary) → (0s and 1s)
+</div>
+
+<ul>
+<li><strong>Sampling</strong>: Measure amplitude at regular intervals (44.1 KHz for CD)</li>
+<li><strong>Quantization</strong>: Round each sample to nearest discrete level (16-bit = 65,536 levels)</li>
+<li><strong>Encoding</strong>: Convert quantized values to binary representation</li>
+</ul>
+
+<div class="exam-tip">
+<span class="label">Quick Comparison for Exam</span>
+<strong>PCM vs MIDI:</strong> PCM captures the actual sound waveform (like a photograph of sound). MIDI captures the instructions to create sound (like a recipe). PCM files are large; MIDI files are tiny.
+</div>
+
+<!-- MIDI SOFTWARE -->
+<h2>2.5 MIDI Software <span class="marks">2-3 marks</span></h2>
+
+<ul>
+<li><strong>Sequencers</strong>: Record, edit, and play MIDI data — FL Studio, Ableton Live, Logic Pro, Cubase</li>
+<li><strong>Notation Software</strong>: Convert MIDI to sheet music — Finale, Sibelius, MuseScore</li>
+<li><strong>Patch Editors</strong>: Modify synthesizer settings — allows fine-tuning instrument sounds</li>
+<li><strong>Virtual Instruments (VST)</strong>: Software synthesizers that respond to MIDI — Kontakt, Serum</li>
+</ul>
+
+<!-- PREDICTED QUESTIONS -->
+<h2>2.6 Predicted Questions & Answer Strategy</h2>
+
+<div class="compare-box">
+<h4>Q1: "Calculate file size for X seconds recording at Y KHz, Z bits, stereo/mono" (5 marks)</h4>
+<p>✅ Use formula. Show ALL steps. Write units. Final answer in bytes AND KB/MB.</p>
+
+<h4>Q2: "Explain different types of MIDI messages with example" (5 marks)</h4>
+<p>✅ Split into Channel Messages (6 types) + System Messages (3 types). Give one example each. Draw a table.</p>
+
+<h4>Q3: "What is MIDI? Explain basic MIDI concepts" (5 marks)</h4>
+<p>✅ Definition → NOT actual sound, just instructions → Channels, Ports, Devices → Compare with Digital Audio.</p>
+
+<h4>Q4: "Explain PCM process" (3-5 marks)</h4>
+<p>✅ Three steps: Sampling → Quantization → Encoding. Draw the block diagram.</p>
+
+<h4>Q5: "Compare MIDI and Digital Audio" (5 marks)</h4>
+<p>✅ Table with 6+ comparison points: data type, file size, editability, quality, voice capability, formats.</p>
+</div>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall</span>
+<ul>
+<li><strong>Sound</strong> = longitudinal wave; properties: Frequency (Hz), Amplitude (dB)</li>
+<li><strong>Sampling Rate</strong>: CD = 44.1 KHz (Nyquist: ≥ 2× max frequency)</li>
+<li><strong>Bit Depth</strong>: 8-bit = 256 levels, 16-bit = 65,536 levels</li>
+<li><strong>File Size</strong> = Rate × Depth × Channels × Duration ÷ 8</li>
+<li><strong>MIDI</strong> = instructions, not sound. 16 channels. Very small files.</li>
+<li><strong>MIDI Messages</strong>: Channel (Note On/Off, Control Change, Program Change, Pitch Bend) + System (SysEx, Common, Real-Time)</li>
+<li><strong>PCM</strong>: Sample → Quantize → Encode</li>
+<li><strong>SMPTE</strong>: hrs:min:sec:frames — syncs MIDI with video</li>
+<li><strong>Speech Coding</strong>: Signal form (high quality) → Source (low BW) → Recognition+Synthesis (lowest BW)</li>
+</ul>
+</div>
+
+<footer>
+Unit 2 Study-Oriented Notes — Multimedia Computing (CSC 319)<br>
+Enhanced with mnemonics, calculations & exam strategies
+</footer>
+</div>
+</body>
+</html>

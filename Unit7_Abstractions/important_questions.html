@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 7 — Abstractions for Programming | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:10px;margin:8px 0;font-size:.82rem}
+.warn strong{color:#ffd93d}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 7: Abstractions for Programming — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Board + Pre-Board Analysis</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ BOARD EXAM + MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q1: Discuss the abstraction levels of the programming of multimedia system. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Multimedia programming operates at multiple abstraction levels, each hiding complexity from the level above:
+
+<ol>
+<li><strong>Hardware Level (Lowest):</strong> Direct interaction with multimedia hardware — sound cards, GPUs, cameras, DSP chips. Programmers work with device drivers and assembly language. Example: Writing a GPU shader for video rendering.</li>
+<li><strong>Operating System Level:</strong> OS provides standardized APIs to access hardware. Manages memory, scheduling, and I/O. Examples: DirectX (Windows), CoreAudio (macOS), ALSA (Linux).</li>
+<li><strong>Library Level:</strong> Collections of pre-written functions for specific multimedia tasks. Examples: OpenGL (graphics rendering), FFmpeg (video encoding/decoding), OpenAL (3D audio), SDL (multimedia integration).</li>
+<li><strong>Toolkit Level:</strong> Higher-level frameworks providing reusable GUI components and media handling. Include widgets like buttons, sliders, and media player controls. Examples: Qt, JavaFX, GTK.</li>
+<li><strong>Application Level:</strong> Complete end-user multimedia applications built using toolkits and libraries. Examples: VLC Media Player, Adobe Premiere Pro, Spotify.</li>
+<li><strong>Authoring Level (Highest):</strong> No-code content creation tools with visual, drag-and-drop interfaces. Examples: Macromedia Director, Adobe Animate, PowerPoint. Uses metaphors like timelines and scenes.</li>
+</ol>
+
+Each level provides increasing abstraction, allowing developers to focus on application logic rather than hardware details. Moving up the hierarchy increases productivity but reduces fine-grained control.
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ PRE-BOARD — 5 MARKS</span><br>
+<strong>Q2: How can Object-Oriented Programming (OOP) principles be applied to the development of a multimedia application? Explain. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+OOP principles are fundamental to multimedia application development:
+
+<ol>
+<li><strong>Class and Object:</strong> Classes serve as blueprints for multimedia components. Example: <code>class MediaPlayer</code> defines attributes (currentPosition, volume, isPlaying) and methods (play(), pause(), stop()). Creating <code>myPlayer = new MediaPlayer()</code> instantiates a specific player object.</li>
+
+<li><strong>Inheritance:</strong> New classes can be derived from existing ones, reusing code and adding specialization. Example: Base class <code>Media</code> has properties like duration, size, format. Derived classes <code>Audio</code>, <code>Video</code>, <code>Image</code> inherit these common properties and add specific ones (bitrate for audio, resolution for video).</li>
+
+<li><strong>Polymorphism:</strong> Same method behaves differently based on object type. Example: <code>media.play()</code> — when called on an Audio object, it plays sound through speakers; when called on a Video object, it renders frames on screen AND plays audio. The calling code doesn't need to know the media type.</li>
+
+<li><strong>Encapsulation:</strong> Internal implementation details are hidden behind clean interfaces. Example: A <code>VideoDecoder</code> class hides the complex H.264 decoding algorithm. Users simply call <code>decoder.decode(frame)</code> without knowing the mathematical details.</li>
+
+<li><strong>Abstraction:</strong> Complex multimedia operations are simplified through abstract classes and interfaces. Example: An abstract <code>MediaEditor</code> class defines common editing operations (cut, copy, paste, trim). Concrete classes like <code>AudioEditor</code> and <code>VideoEditor</code> implement these differently.</li>
+</ol>
+
+OOP makes multimedia software more <strong>modular</strong> (easy to maintain), <strong>reusable</strong> (components shared across projects), and <strong>extensible</strong> (new media types easily added).
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ PRE-BOARD — 1+4=5 MARKS</span><br>
+<strong>Q3: What is multimedia object? Explain Compound Multimedia Object (CMO) and Basic Multimedia Objects (BMOs). (1+4 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<strong>Multimedia Object (1 mark):</strong> A multimedia object is a data entity that represents one or more media elements. It encapsulates media data along with its attributes (type, duration, format) and operations (play, edit, transform).
+
+<strong>Basic Multimedia Object — BMO (2 marks):</strong>
+<ul>
+<li>A single, indivisible media element</li>
+<li>Contains one type of media: a single image, one audio clip, one text block, one video segment</li>
+<li>Has its own attributes: format, size, duration (for temporal media), resolution (for visual media)</li>
+<li>Examples: A JPEG photograph, an MP3 song, a text paragraph, a short video clip</li>
+</ul>
+
+<strong>Compound Multimedia Object — CMO (2 marks):</strong>
+<ul>
+<li>A composition of multiple BMOs organized with temporal and spatial relationships</li>
+<li>Defines HOW different media elements relate to each other in time and space</li>
+<li>Temporal relationships: audio plays while video shows; text appears after 5 seconds</li>
+<li>Spatial relationships: image positioned top-left, text below, video centered</li>
+<li>Example: A PowerPoint slide (CMO) contains:
+<ul>
+<li>Title text (BMO)</li>
+<li>Background image (BMO)</li>
+<li>Embedded video (BMO)</li>
+<li>Background music (BMO)</li>
+</ul>
+All arranged spatially on the slide and temporally during the presentation.</li>
+<li>CMOs can be distributed across networks — different BMOs may reside on different servers</li>
+</ul>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+<span class="tag">PREDICTED — 5 MARKS</span><br>
+<strong>Q4: Explain the concepts of "Data as Time Capsules" and "Data as Streams" in multimedia systems. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<strong>Data as Time Capsules:</strong>
+<ul>
+<li>Media data stored as complete, self-contained units (files) on storage devices</li>
+<li>Entire data object exists at once — accessible in any order (random access)</li>
+<li>Suitable for time-independent media and pre-recorded content</li>
+<li>Examples: JPEG image file on hard disk, MP3 audio file, downloaded MP4 video</li>
+</ul>
+
+<strong>Data as Streams:</strong>
+<ul>
+<li>Media data arrives as a continuous flow of data over time</li>
+<li>Data is processed as it arrives — not all available at once (sequential access)</li>
+<li>Requires real-time processing, buffering, and timing management</li>
+<li>Suitable for time-dependent, continuous media</li>
+<li>Examples: Live microphone input, video conferencing feed, internet radio broadcast, live YouTube stream</li>
+</ul>
+
+<strong>Key Difference:</strong> Time capsules = complete data stored (like a book), Streams = data flowing in real-time (like a river). The choice between them affects system design — streams require real-time processing capabilities and buffering strategies that time capsules don't.
+</div>
+
+<!-- Q5 -->
+<div class="q">
+<span class="tag">PREDICTED — 5 MARKS</span><br>
+<strong>Q5: Differentiate between Libraries and Toolkits in multimedia programming. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<table style="width:100%;border-collapse:collapse;font-size:.85rem">
+<tr style="background:#1a1a2e"><th style="padding:8px;border:1px solid #1e1e30;color:#ff8888">Feature</th><th style="padding:8px;border:1px solid #1e1e30;color:#ff8888">Library</th><th style="padding:8px;border:1px solid #1e1e30;color:#ff8888">Toolkit</th></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30"><strong>Scope</strong></td><td style="padding:8px;border:1px solid #1e1e30">Specific task (audio processing, image rendering)</td><td style="padding:8px;border:1px solid #1e1e30">Complete application framework</td></tr>
+<tr style="background:#0e0e18"><td style="padding:8px;border:1px solid #1e1e30"><strong>Control Flow</strong></td><td style="padding:8px;border:1px solid #1e1e30">You call the library functions</td><td style="padding:8px;border:1px solid #1e1e30">Toolkit calls your code (Inversion of Control)</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30"><strong>GUI Support</strong></td><td style="padding:8px;border:1px solid #1e1e30">Usually no GUI components</td><td style="padding:8px;border:1px solid #1e1e30">Built-in GUI widgets (buttons, sliders)</td></tr>
+<tr style="background:#0e0e18"><td style="padding:8px;border:1px solid #1e1e30"><strong>Complexity</strong></td><td style="padding:8px;border:1px solid #1e1e30">Simpler, focused on one domain</td><td style="padding:8px;border:1px solid #1e1e30">More complex, comprehensive solution</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30"><strong>Examples</strong></td><td style="padding:8px;border:1px solid #1e1e30">OpenGL, FFmpeg, OpenAL</td><td style="padding:8px;border:1px solid #1e1e30">Qt, JavaFX, Flutter, GTK</td></tr>
+</table>
+</div>
+
+<div class="warn">
+<strong>⚠️ Other Possible Questions:</strong>
+<ul>
+<li>Explain Media as Types, Media as Files, and Media as Processes.</li>
+<li>What are the programming language requirements for multimedia systems?</li>
+<li>Explain interprocess communication mechanisms in multimedia.</li>
+<li>Describe OOP metaphors used in multimedia programming.</li>
+</ul>
+</div>
+
+<footer>
+Unit 7 Important Questions — Multimedia Computing (CSC 319)<br>
+Based on Board Exam, Pre-Board, and Model Question Analysis
+</footer>
+</div>
+</body>
+</html>

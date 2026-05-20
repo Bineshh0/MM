@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Video and Animation | Detailed Notes</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}.container{max-width:900px;margin:0 auto}h1{font-size:1.8rem;background:linear-gradient(135deg,#4d96ff,#7ab8ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}h2{color:#4d96ff;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#4d96ff10;border-left:4px solid #4d96ff;border-radius:0 8px 8px 0}h3{color:#7ab8ff;font-size:1.05rem;margin:20px 0 8px}h4{color:#a0c8ff;font-size:.95rem;margin:14px 0 6px}p{margin-bottom:10px;font-size:.92rem}ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}li{margin-bottom:6px}.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}.def strong{color:#4d96ff}table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}th,td{padding:10px;border:1px solid #1e1e30;text-align:left}th{background:#1a1a2e;color:#4d96ff;font-weight:600}tr:nth-child(even){background:#0e0e18}.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}.warn strong{color:#ffd93d}.example{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:14px;margin:12px 0;font-size:.88rem}.example strong{color:#4d96ff}
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🎬 Unit 4: Video and Animation</h1>
+<p class="sub">Detailed Notes — CSC 319 | 6 Teaching Hours</p>
+
+<h2>4.1 Video Signal Representation</h2>
+<div class="def"><strong>Video Signal</strong> = displayed using cathode ray tube in conventional TV sets. An electron beam carries pattern information (intensity). Representation includes: <strong>Visual Representation, Transmission, Digitization</strong>.</div>
+
+<h3>A. Visual Representation</h3>
+<p>Offers viewer sense of presence in scene. Important measures:</p>
+
+<h4>1. Vertical Detail and Viewing Distance</h4>
+<ul>
+<li><strong>Aspect Ratio</strong> = width/height. Standard = 4:3 (1.33). Modern = 16:9 (widescreen)</li>
+<li>Common ratios: 16:9 (YouTube, streaming), 9:16 (vertical/Reels), 1:1 (square/Instagram), 4:3 (fullscreen old), 21:9 (cinematic ultrawide)</li>
+<li>Viewing distance D determines angle subtended by picture height</li>
+</ul>
+
+<h4>2. Horizontal Detail and Picture Width</h4>
+<ul><li>Width = aspect ratio × picture height</li></ul>
+
+<h4>3. Total Detail Content</h4>
+<ul><li>= Vertical Detail × Horizontal Detail (total pixels)</li></ul>
+
+<h4>4. Perception of Depth</h4>
+<ul><li>In flat TV: depth perceived through perspective, focal length, depth of focus</li></ul>
+
+<h4>5. Luminance and Chrominance</h4>
+<ul>
+<li>Color vision through RGB signals from camera</li>
+<li>Transmission uses <strong>luminance</strong> (brightness, Y) + <strong>chrominance</strong> (color info, Cb, Cr)</li>
+<li>Human eye more sensitive to luminance than chrominance</li>
+</ul>
+
+<h4>6. Temporal Aspects</h4>
+<ul>
+<li>Discrete pictures perceived as continuous if repetition rate high enough</li>
+<li><strong>Continuity of motion</strong> recognized at >15 fps; smooth at 30 fps; movies use 24 fps</li>
+<li><strong>Flicker</strong> avoided at ≥50 refresh cycles</li>
+</ul>
+
+<h3>B. Transmission Standards</h3>
+<table>
+<tr><th>Feature</th><th>NTSC</th><th>PAL</th></tr>
+<tr><td>Origin</td><td>USA</td><td>Western Europe (1963)</td></tr>
+<tr><td>Lines/Field</td><td>525/60</td><td>625/50</td></tr>
+<tr><td>Vertical Freq</td><td>60 Hz</td><td>50 Hz</td></tr>
+<tr><td>Video Bandwidth</td><td>4.2 MHz</td><td>5.0 MHz</td></tr>
+<tr><td>Color Subcarrier</td><td>3.58 MHz</td><td>4.43 MHz</td></tr>
+<tr><td>Color carrier</td><td>Suppressed</td><td>Not suppressed</td></tr>
+</table>
+
+<h4>Signal Types:</h4>
+<ol>
+<li><strong>RGB Signal</strong> — separate coding for R, G, B; transmitted separately</li>
+<li><strong>YUV Signal</strong> — brightness (Y) + chrominance (U, V) separated; exploits human sensitivity difference</li>
+<li><strong>YIQ Signal</strong> — similar to YUV; used in NTSC</li>
+<li><strong>Composite Signal</strong> — all components combined into one signal</li>
+</ol>
+
+<h3>C. Digitization</h3>
+<ul>
+<li>Process: continuous signal → discrete. Uses <strong>Sampling</strong> (M×N array) and <strong>Quantization</strong> (gray levels)</li>
+<li>Digital motion video = digitizing pictures temporally</li>
+</ul>
+
+<h2>4.2 Computer Video Formats ⭐</h2>
+<table>
+<tr><th>Standard</th><th>Year</th><th>Resolution</th><th>Colors</th><th>Storage/Frame</th></tr>
+<tr><td><strong>CGA</strong></td><td>1981</td><td>320×200</td><td>4</td><td>16 KB</td></tr>
+<tr><td><strong>EGA</strong></td><td>1984</td><td>640×350</td><td>16</td><td>112 KB</td></tr>
+<tr><td><strong>VGA</strong></td><td>1987</td><td>640×480</td><td>256</td><td>307.2 KB</td></tr>
+<tr><td><strong>SVGA</strong></td><td>Late 1980s</td><td>1024×768</td><td>16.7M (24-bit)</td><td>2.35 MB</td></tr>
+<tr><td><strong>XGA</strong></td><td>1990</td><td>1024×768</td><td>256</td><td>786 KB</td></tr>
+<tr><td><strong>HD</strong></td><td>—</td><td>1920×1080</td><td>—</td><td>—</td></tr>
+<tr><td><strong>4K UHD</strong></td><td>—</td><td>3840×2160</td><td>—</td><td>—</td></tr>
+</table>
+
+<h3>Video File Formats</h3>
+<ul>
+<li><strong>MP4</strong> — most common, high quality, small files, uses codecs for compression</li>
+<li><strong>MOV</strong> — Apple/Quicktime, higher quality but larger</li>
+<li><strong>AVI</strong> — Microsoft, works on all platforms, large files</li>
+<li><strong>WMV</strong> — Windows, small files, good quality</li>
+</ul>
+
+<h2>4.3 Computer-Based Animation ⭐</h2>
+<div class="def"><strong>Animation</strong> = bringing something to life; making it look and feel live. Two categories:<br>
+• <strong>Motion Dynamics</strong> — changing position (bouncing ball)<br>
+• <strong>Update Dynamics</strong> — changing shape/size/structure (flower blooming)</div>
+
+<h3>Basic Steps of Computer Animation:</h3>
+<ol>
+<li><strong>Input Process</strong> — drawings digitized; key frames created through scanning, data tablet, or drawing program</li>
+<li><strong>Composition Stage</strong> — foreground + background figures combined using image-composition techniques</li>
+<li><strong>Inbetween Process</strong> — creating intermediate frames between key frames using <strong>interpolation</strong> (linear, splines)</li>
+<li><strong>Changing Colors</strong> — using <strong>CLUT</strong> (Color Lookup Table) + <strong>double buffering</strong>; cycle colors in LUT for fast animation</li>
+</ol>
+
+<h2>4.4 Animation Languages ⭐</h2>
+<h3>1. Linear-list Notations</h3>
+<ul>
+<li>Each event described by start frame, end frame, and action</li>
+<li>Parameters: degree of rotation, axis, etc.</li>
+<li>Example: <code>42, 53, B, ROTATE "PALM", 1, 30</code> — rotate PALM about axis 1 by 30° between frames 42-53</li>
+<li>Example: <strong>Scefo (SCEne FOrmat)</strong></li>
+</ul>
+
+<h3>2. General-purpose Languages</h3>
+<ul>
+<li>Animation embedded within general programming language</li>
+<li>Variables used as parameters for animation routines</li>
+<li>Example: <strong>ASAS</strong> — (grasp my-cube); (cw 0.05); etc.</li>
+</ul>
+
+<h3>3. Graphical Languages</h3>
+<ul>
+<li>Visual/pictorial description instead of textual</li>
+<li>Animator provides picture of the action rather than writing descriptions</li>
+<li>Examples: <strong>GENESYS™, S-Dynamics System</strong></li>
+<li>Good for expressing, editing, comprehending simultaneous changes</li>
+</ul>
+
+<h2>4.5 Methods of Controlling Animation ⭐⭐ (VERY IMPORTANT)</h2>
+<div class="warn"><strong>⚠️ Asked 4 times!</strong> Know all 5 methods.</div>
+
+<h3>1. Full Explicit Control</h3>
+<ul>
+<li>Simplest type; animator specifies everything</li>
+<li>Scaling, translation, rotation, or key frame info with interpolation methods</li>
+<li>Interpolation can be given explicitly or by direct manipulation (mouse, joystick, data glove)</li>
+<li>Example: <strong>BBOP system</strong></li>
+</ul>
+
+<h3>2. Procedural Control</h3>
+<ul>
+<li>Based on <strong>communication between objects</strong></li>
+<li>In physically-based systems: one object's position influences another's motion (balls can't pass through walls)</li>
+<li>In actor-based systems: actors pass positions to affect others' behaviors</li>
+</ul>
+
+<h3>3. Constraint-based Systems</h3>
+<ul>
+<li>Objects move determined by other objects they're in contact with (compound, non-linear motion)</li>
+<li>Easier than explicit control for complex interactions</li>
+<li>Example: <strong>Sutherland's Sketchpad</strong></li>
+</ul>
+
+<h3>4. Tracking Live Action</h3>
+<ul>
+<li>Trajectories generated by tracking live action</li>
+<li>Tracking positions of indicators → key points in animated model</li>
+<li>Example: <strong>Data Glove</strong> (measures hand position, orientation, finger flexion)</li>
+</ul>
+
+<h3>5. Kinematics and Dynamics</h3>
+<ul>
+<li><strong>Kinematics</strong> = position and velocity of points</li>
+<li><strong>Dynamics</strong> = physical laws governing kinematics (Newton's laws)</li>
+<li>Knowledge at one point determines next point in motion</li>
+</ul>
+
+<h2>4.6 Display of Animation</h2>
+<ul>
+<li>Animated objects scan-converted into pixmap in frame buffer</li>
+<li>Must be done ≥10 times/sec (preferably 15-20) for smooth effect</li>
+<li>New image every 100ms or less</li>
+<li><strong>Double buffering</strong> used to remove distracting effects</li>
+</ul>
+
+<h2>4.7 Transmission of Animation</h2>
+<p>Two representations:</p>
+
+<h3>1. Symbolic Representation</h3>
+<ul>
+<li>Symbolic representation (e.g., "circle") of objects + operation commands ("roll") transmitted</li>
+<li>Animation displayed at receiver side</li>
+<li>✅ Short transmission time (small byte size) | ❌ Longer display time (scan-conversion at receiver)</li>
+<li>✅ Less bandwidth | ✅ Flexible modification at receiver</li>
+</ul>
+
+<h3>2. Pixmap Representation</h3>
+<ul>
+<li>Actual pixel images transmitted and displayed directly</li>
+<li>❌ Longer transmission time (large file) | ✅ Shorter display time (no scan-conversion needed)</li>
+<li>✅ High visual fidelity | ❌ More bandwidth needed | ❌ Less flexibility</li>
+<li>Example: <strong>GIF animations</strong></li>
+</ul>
+
+<div style="text-align:center;padding:30px;color:#444;font-size:.8rem">Unit 4 Detailed Notes — Source: MM_Unit 4.pdf</div>
+</div>
+</body>
+</html>

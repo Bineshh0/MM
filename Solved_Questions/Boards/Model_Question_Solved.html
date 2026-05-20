@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Computing Model Question - Solved</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e4e4e4;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .header-info {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        h2 {
+            color: #ff6b6b;
+            border-bottom: 2px solid #ff6b6b;
+            padding-bottom: 10px;
+            margin: 30px 0 20px;
+        }
+
+        h3 {
+            color: #4ecdc4;
+            margin: 25px 0 15px;
+            padding: 10px;
+            background: rgba(78, 205, 196, 0.1);
+            border-left: 4px solid #4ecdc4;
+            border-radius: 0 8px 8px 0;
+        }
+
+        h4 {
+            color: #ffd93d;
+            margin: 20px 0 10px;
+        }
+
+        .question {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul,
+        ol {
+            margin: 10px 0 10px 25px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        code {
+            background: #2d2d44;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+            color: #00ff88;
+        }
+
+        pre {
+            background: #1e1e30;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            border: 1px solid #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            background: rgba(0, 212, 255, 0.1);
+            color: #00d4ff;
+        }
+
+        .marks {
+            color: #ffd93d;
+            font-weight: bold;
+        }
+
+        .formula {
+            background: #2a2a40;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-family: 'Consolas', monospace;
+            margin: 10px 0;
+            border-left: 3px solid #ff6b6b;
+        }
+
+        .answer {
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎬 Multimedia Computing - Solved</h1>
+        <div class="header-info"><strong>Full Marks: 60 | Pass Marks: 24 | Credit Hrs: 3</strong></div>
+
+        <h2>Section A <span class="marks">(2 × 10 = 20)</span></h2>
+
+        <div class="question">
+            <h3>Q1: Multimedia Application Development Life Cycle <span class="marks">(10)</span></h3>
+            <ol>
+                <li><strong>Analysis & Planning:</strong> Requirements, content inventory, technical analysis</li>
+                <li><strong>Design:</strong> Storyboarding, navigation, interface, system architecture</li>
+                <li><strong>Content Development:</strong> Create/acquire graphics, audio, video; optimize media</li>
+                <li><strong>Integration:</strong> Assemble media, add scripting, synchronize</li>
+                <li><strong>Testing:</strong> Functionality, compatibility, usability, performance</li>
+                <li><strong>Delivery:</strong> Packaging, documentation, distribution</li>
+                <li><strong>Maintenance:</strong> Bug fixes, updates, support</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q2: JPEG Compression Process <span class="marks">(10)</span></h3>
+            <ol>
+                <li><strong>Color Space:</strong> RGB → YCbCr</li>
+                <li><strong>Downsampling:</strong> Reduce Cb, Cr (4:2:0)</li>
+                <li><strong>Block Division:</strong> 8×8 pixel blocks</li>
+                <li><strong>DCT:</strong> Apply Discrete Cosine Transform</li>
+                <li><strong>Quantization:</strong> Divide by quantization matrix (LOSSY)</li>
+                <li><strong>Zigzag Scan:</strong> Order coefficients</li>
+                <li><strong>RLE:</strong> Run-length encode zeros</li>
+                <li><strong>Huffman:</strong> Entropy coding</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q3: Huffman Coding <span class="marks">(10)</span></h3>
+            <p><strong>Example:</strong> A(45), B(13), C(12), D(16), E(9), F(5)</p>
+            <table>
+                <tr>
+                    <th>Symbol</th>
+                    <th>Freq</th>
+                    <th>Code</th>
+                    <th>Bits</th>
+                </tr>
+                <tr>
+                    <td>A</td>
+                    <td>45</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>12</td>
+                    <td>100</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>B</td>
+                    <td>13</td>
+                    <td>101</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>E</td>
+                    <td>9</td>
+                    <td>1101</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>F</td>
+                    <td>5</td>
+                    <td>1100</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>16</td>
+                    <td>111</td>
+                    <td>3</td>
+                </tr>
+            </table>
+            <p><strong>Compression:</strong> Fixed 3-bit = 300 bits, Huffman = 224 bits</p>
+            <div class="formula">Compression Ratio = 300/224 = <span class="answer">1.34</span></div>
+        </div>
+
+        <hr>
+
+        <h2>Section B <span class="marks">(8 × 5 = 40)</span></h2>
+
+        <div class="question">
+            <h3>Q4: Quality vs File Size <span class="marks">(5)</span></h3>
+            <table>
+                <tr>
+                    <th>High Quality</th>
+                    <th>Low Quality</th>
+                </tr>
+                <tr>
+                    <td>Large file</td>
+                    <td>Small file</td>
+                </tr>
+                <tr>
+                    <td>Better visual/audio</td>
+                    <td>Artifacts visible</td>
+                </tr>
+                <tr>
+                    <td>Slower transmission</td>
+                    <td>Faster transmission</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="question">
+            <h3>Q5: Bitmap vs Vector <span class="marks">(5)</span></h3>
+            <p><strong>Bitmap advantages:</strong> Photorealistic, pixel control, universal support</p>
+            <p><strong>Bitmap disadvantages:</strong> Large files, pixelation on scaling, resolution-dependent</p>
+        </div>
+
+        <div class="question">
+            <h3>Q6: Video vs Animation <span class="marks">(5)</span></h3>
+            <table>
+                <tr>
+                    <th>Video</th>
+                    <th>Animation</th>
+                </tr>
+                <tr>
+                    <td>Camera capture</td>
+                    <td>Frame-by-frame creation</td>
+                </tr>
+                <tr>
+                    <td>Real events</td>
+                    <td>Drawings/CGI</td>
+                </tr>
+                <tr>
+                    <td>24-60 fps</td>
+                    <td>Variable fps</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="question">
+            <h3>Q7: Audio File Size Calculation <span class="marks">(5)</span></h3>
+            <p>30 sec, 44.1 KHz, 8-bit, Stereo</p>
+            <div class="formula">Size = 30 × 44,100 × 1 byte × 2 channels</div>
+            <div class="formula">= <span class="answer">2,646,000 bytes ≈ 2.52 MB</span></div>
+        </div>
+
+        <div class="question">
+            <h3>Q8: Lossy Compression <span class="marks">(5)</span></h3>
+            <p>Achieves high compression by discarding imperceptible data.</p>
+            <p><strong>MP3 Example:</strong> Uses psychoacoustic model to remove masked frequencies. 50MB WAV → 5MB MP3
+                (10:1 ratio)</p>
+        </div>
+
+        <div class="question">
+            <h3>Q9: MPEG Compression <span class="marks">(5)</span></h3>
+            <ul>
+                <li><strong>I-frames:</strong> Complete image (reference)</li>
+                <li><strong>P-frames:</strong> Predicted from previous</li>
+                <li><strong>B-frames:</strong> Bidirectional prediction</li>
+            </ul>
+            <p>Uses motion estimation, DCT, quantization. Ratio: 20:1 to 200:1</p>
+        </div>
+
+        <div class="question">
+            <h3>Q10: Abstraction Levels in MM Programming <span class="marks">(5)</span></h3>
+            <ol>
+                <li>Hardware Level (device drivers)</li>
+                <li>OS Level (DirectShow, DirectSound)</li>
+                <li>Library Level (FFmpeg, SDL)</li>
+                <li>Toolkit Level (Qt Multimedia)</li>
+                <li>Application/Authoring Level</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q11: User Interface Design <span class="marks">(5)</span></h3>
+            <ul>
+                <li><strong>Consistency:</strong> Uniform appearance</li>
+                <li><strong>Simplicity:</strong> Clear, uncluttered</li>
+                <li><strong>Feedback:</strong> Response to actions</li>
+                <li><strong>User Control:</strong> Undo, pause, volume</li>
+                <li><strong>Accessibility:</strong> Color contrast, alternatives</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <h3>Q12: Multimedia in Telemedicine <span class="marks">(5)</span></h3>
+            <ul>
+                <li>Video conferencing for remote consultations</li>
+                <li>Medical imaging transmission (X-ray, MRI)</li>
+                <li>Remote vital signs monitoring</li>
+                <li>Medical education with recordings</li>
+                <li>Electronic health records with media</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

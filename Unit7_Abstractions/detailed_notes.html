@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 7 — Abstractions for Programming | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+h4{color:#ffaaaa;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+.warn{background:#1a1a0a;border:1px solid #ffd93d40;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.warn strong{color:#ffd93d}
+.note{background:#0a1a0a;border:1px solid #6bcb7740;border-radius:8px;padding:12px;margin:10px 0;font-size:.85rem}
+.note strong{color:#6bcb77}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff;font-family:monospace}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:.85rem;color:#ff8888}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚙️ Unit 7: Abstractions for Programming</h1>
+<p class="sub">Detailed Notes — CSC 319 Multimedia Computing | 2 Teaching Hours</p>
+
+<!-- 7.1 ABSTRACTION LEVELS -->
+<h2>7.1 Abstraction Levels in Multimedia Programming</h2>
+
+<div class="def">
+<strong>Abstraction</strong> in programming refers to hiding complex implementation details and presenting a simpler interface to the programmer. In multimedia systems, abstraction levels insulate developers from low-level hardware complexities, allowing them to focus on application logic.
+</div>
+
+<div class="warn">
+<strong>⚠️ Board Exam + Pre-Board:</strong> "Discuss the abstraction levels of the programming of multimedia system." (5 marks) — This is a confirmed exam question!
+</div>
+
+<p>Multimedia programming operates at multiple abstraction levels, from lowest (closest to hardware) to highest (closest to the user):</p>
+
+<div class="diagram">
+<strong>Abstraction Level Hierarchy (Bottom → Top)</strong><br><br>
+┌──────────────────────────────────────┐<br>
+│  6. AUTHORING LEVEL                 │ ← Highest (No coding needed)<br>
+│  (Macromedia Director, PowerPoint)  │<br>
+├──────────────────────────────────────┤<br>
+│  5. APPLICATION LEVEL               │<br>
+│  (End-user multimedia applications) │<br>
+├──────────────────────────────────────┤<br>
+│  4. TOOLKIT LEVEL                   │<br>
+│  (Qt, Java Swing, GTK, MFC)        │<br>
+├──────────────────────────────────────┤<br>
+│  3. LIBRARY LEVEL                   │<br>
+│  (OpenGL, FFmpeg, SDL, OpenAL)      │<br>
+├──────────────────────────────────────┤<br>
+│  2. OPERATING SYSTEM LEVEL          │<br>
+│  (DirectX, CoreAudio, ALSA)        │<br>
+├──────────────────────────────────────┤<br>
+│  1. HARDWARE LEVEL                  │ ← Lowest (Direct hardware access)<br>
+│  (Device Drivers, DSP, GPU)         │<br>
+└──────────────────────────────────────┘
+</div>
+
+<h3>Level 1: Hardware Level</h3>
+<ul>
+<li>Direct interaction with physical multimedia devices</li>
+<li>Device drivers for sound cards, graphics cards, cameras, microphones</li>
+<li>Digital Signal Processing (DSP) chips that encode/decode audio and video</li>
+<li>GPU for graphics rendering and video processing</li>
+<li>Programmers at this level write code in assembly language or specialized hardware description languages</li>
+</ul>
+
+<h3>Level 2: Operating System Level</h3>
+<ul>
+<li>OS provides standardized APIs to access hardware</li>
+<li>Manages resources: memory, CPU time, I/O scheduling</li>
+<li>Multimedia APIs: DirectX/DirectShow (Windows), CoreAudio/CoreVideo (macOS), ALSA/PulseAudio (Linux)</li>
+<li>Handles synchronization, buffering, and scheduling of media streams</li>
+<li>Provides uniform interfaces regardless of specific hardware models</li>
+</ul>
+
+<h3>Level 3: Library Level</h3>
+<ul>
+<li>Collections of pre-written functions for specific multimedia tasks</li>
+<li>Graphics libraries: OpenGL (3D rendering), SDL (2D graphics), Cairo (vector graphics)</li>
+<li>Audio libraries: OpenAL (3D audio), PortAudio (cross-platform audio I/O)</li>
+<li>Video libraries: FFmpeg (encoding/decoding), GStreamer (media framework)</li>
+<li>Image libraries: OpenCV (computer vision), libpng, libjpeg</li>
+</ul>
+
+<h3>Level 4: Toolkit Level</h3>
+<ul>
+<li>Higher-level frameworks that provide reusable UI components</li>
+<li>Include GUI widgets: buttons, sliders, menus, media players</li>
+<li>Hide complex process structures from developers</li>
+<li>Examples: Qt (cross-platform GUI), Java Swing/JavaFX, GTK, MFC (Windows)</li>
+<li>Toolkits often integrate multimedia capabilities with GUI elements</li>
+</ul>
+
+<h3>Level 5: Application Level</h3>
+<ul>
+<li>Complete multimedia applications built using toolkits and libraries</li>
+<li>End-user software: VLC Media Player, Adobe Premiere, Spotify</li>
+<li>Developers focus on application logic, not multimedia internals</li>
+</ul>
+
+<h3>Level 6: Authoring Level</h3>
+<ul>
+<li>Highest level — allows creation of multimedia content <strong>without programming</strong></li>
+<li>Visual, drag-and-drop tools for content creation</li>
+<li>Examples: Macromedia Director, Adobe Animate, PowerPoint, Canva</li>
+<li>Uses metaphors like timelines, stages, and scenes</li>
+</ul>
+
+<!-- 7.2 LIBRARIES -->
+<h2>7.2 Libraries</h2>
+
+<div class="def">
+<strong>A library</strong> is a collection of pre-compiled functions, classes, and routines that programmers can use to perform common multimedia operations without writing code from scratch.
+</div>
+
+<h3>Types of Multimedia Libraries</h3>
+<table>
+<tr><th>Category</th><th>Library</th><th>Purpose</th></tr>
+<tr><td><strong>Graphics</strong></td><td>OpenGL, DirectX, Vulkan</td><td>2D/3D rendering, GPU acceleration</td></tr>
+<tr><td><strong>Audio</strong></td><td>OpenAL, PortAudio, FMOD</td><td>Audio playback, 3D spatial audio</td></tr>
+<tr><td><strong>Video</strong></td><td>FFmpeg, GStreamer, libav</td><td>Video encoding, decoding, streaming</td></tr>
+<tr><td><strong>Image</strong></td><td>OpenCV, Pillow, ImageMagick</td><td>Image processing, computer vision</td></tr>
+<tr><td><strong>Multimedia</strong></td><td>SDL, SFML, Pygame</td><td>Multi-media integration (graphics + audio + input)</td></tr>
+</table>
+
+<h3>Advantages of Using Libraries</h3>
+<ul>
+<li><strong>Code Reuse</strong>: Don't reinvent the wheel — use tested, optimized code</li>
+<li><strong>Abstraction</strong>: Hide hardware-specific details behind clean APIs</li>
+<li><strong>Cross-Platform</strong>: Many libraries work on multiple operating systems</li>
+<li><strong>Performance</strong>: Libraries are often heavily optimized, sometimes using hardware acceleration</li>
+<li><strong>Community Support</strong>: Well-maintained libraries have documentation, tutorials, and community forums</li>
+</ul>
+
+<!-- 7.3 SYSTEM SOFTWARE -->
+<h2>7.3 System Software: Data as Time Capsules and Data as Streams</h2>
+
+<h3>Data as Time Capsules</h3>
+<ul>
+<li>Media data stored as <strong>complete, self-contained units</strong></li>
+<li>The entire data object exists at once — like a file on disk</li>
+<li>Examples: A JPEG image file, an MP3 audio file, a complete video file</li>
+<li>Can be accessed in any order (random access)</li>
+<li>Suitable for <strong>time-independent</strong> media and pre-recorded content</li>
+</ul>
+
+<h3>Data as Streams</h3>
+<ul>
+<li>Media data arrives as a <strong>continuous flow of data over time</strong></li>
+<li>Data is processed as it arrives — not all available at once</li>
+<li>Examples: Live audio from microphone, video conferencing, radio broadcast, live streaming</li>
+<li>Must be processed in order (sequential access)</li>
+<li>Suitable for <strong>time-dependent, continuous</strong> media</li>
+<li>Requires real-time processing and buffering</li>
+</ul>
+
+<table>
+<tr><th>Feature</th><th>Time Capsule</th><th>Stream</th></tr>
+<tr><td>Data Availability</td><td>Complete data available</td><td>Data arrives progressively</td></tr>
+<tr><td>Access Pattern</td><td>Random access</td><td>Sequential/real-time</td></tr>
+<tr><td>Storage</td><td>Stored on disk</td><td>Buffered in memory</td></tr>
+<tr><td>Example</td><td>Saved MP4 movie file</td><td>Live YouTube stream</td></tr>
+<tr><td>Processing</td><td>At any time, any pace</td><td>Must keep up with incoming rate</td></tr>
+</table>
+
+<!-- 7.4 TOOLKITS -->
+<h2>7.4 Toolkits</h2>
+
+<div class="def">
+<strong>A toolkit</strong> is a high-level software framework that provides a set of reusable GUI components, media handling capabilities, and development tools for building multimedia applications.
+</div>
+
+<ul>
+<li>Toolkits abstract away low-level details of both hardware AND operating system</li>
+<li>Provide pre-built GUI widgets: buttons, sliders, media players, timelines</li>
+<li>Support event-driven programming (user clicks, key presses, timer events)</li>
+<li>Example toolkits: Qt (C++), JavaFX (Java), Electron (JavaScript), Flutter (Dart)</li>
+</ul>
+
+<h3>Libraries vs Toolkits</h3>
+<table>
+<tr><th>Feature</th><th>Library</th><th>Toolkit</th></tr>
+<tr><td>Scope</td><td>Specific task (audio, graphics)</td><td>Complete application framework</td></tr>
+<tr><td>Control Flow</td><td>You call the library</td><td>Toolkit calls your code (Inversion of Control)</td></tr>
+<tr><td>GUI Support</td><td>Usually none</td><td>Built-in GUI components</td></tr>
+<tr><td>Complexity</td><td>Simpler, focused</td><td>More complex, comprehensive</td></tr>
+</table>
+
+<!-- 7.5 HIGHER PROGRAMMING LANGUAGES -->
+<h2>7.5 Higher Programming Languages for Multimedia</h2>
+
+<h3>Media as Types</h3>
+<ul>
+<li>In programming languages, media can be represented as <strong>data types</strong></li>
+<li>Just like <code>int</code>, <code>float</code>, <code>string</code> — we can have <code>Image</code>, <code>Audio</code>, <code>Video</code> types</li>
+<li>Operations on media types: load, save, transform, compress, play, render</li>
+<li>Type checking ensures media operations are valid (can't "play" an image)</li>
+</ul>
+
+<h3>Media as Files</h3>
+<ul>
+<li>Media treated as files with specific formats and I/O operations</li>
+<li>File-based operations: open, read, write, close, seek</li>
+<li>Format awareness: understanding JPEG headers, WAV chunks, MP4 atoms</li>
+<li>File abstraction hides format complexity from application code</li>
+</ul>
+
+<h3>Media as Processes</h3>
+<ul>
+<li>Media handling as <strong>concurrent processes or threads</strong></li>
+<li>Audio playback as a separate process from video rendering</li>
+<li>Required for real-time multimedia — multiple streams must be processed simultaneously</li>
+<li>Process management: creation, scheduling, synchronization, termination</li>
+</ul>
+
+<h3>Programming Language Requirements for Multimedia</h3>
+<ul>
+<li><strong>Real-time Processing</strong>: Support for timing constraints and deadlines</li>
+<li><strong>Concurrent Execution</strong>: Multi-threading for parallel media processing</li>
+<li><strong>Memory Management</strong>: Efficient handling of large media buffers</li>
+<li><strong>Hardware Access</strong>: Ability to interface with multimedia hardware</li>
+<li><strong>Type System</strong>: Rich type system for representing different media types</li>
+</ul>
+
+<h3>Interprocess Communication (IPC) Mechanisms</h3>
+<ul>
+<li><strong>Shared Memory</strong>: Multiple processes access same memory region for data exchange</li>
+<li><strong>Message Passing</strong>: Processes communicate by sending/receiving messages</li>
+<li><strong>Pipes</strong>: One-way data channels between processes</li>
+<li><strong>Sockets</strong>: Communication between processes on same or different machines</li>
+<li><strong>Signals</strong>: Asynchronous notifications between processes</li>
+</ul>
+
+<h3>Languages Used in Multimedia</h3>
+<table>
+<tr><th>Language</th><th>Strength</th><th>Use in Multimedia</th></tr>
+<tr><td><strong>C/C++</strong></td><td>Performance, hardware access</td><td>Game engines, media codecs, video players</td></tr>
+<tr><td><strong>Java</strong></td><td>Cross-platform, OOP</td><td>Android apps, web multimedia, JavaFX</td></tr>
+<tr><td><strong>Python</strong></td><td>Rapid development, libraries</td><td>Scripting, image processing (OpenCV), prototyping</td></tr>
+<tr><td><strong>JavaScript</strong></td><td>Web native</td><td>Web multimedia (HTML5 Canvas, WebGL, Web Audio API)</td></tr>
+<tr><td><strong>Swift/Kotlin</strong></td><td>Mobile native</td><td>iOS/Android multimedia apps</td></tr>
+</table>
+
+<!-- 7.6 OOP APPROACHES -->
+<h2>7.6 Object-Oriented Approaches in Multimedia</h2>
+
+<div class="warn">
+<strong>⚠️ Pre-Board Question:</strong> "How can OOP principles be applied to the development of a multimedia application? Explain." (5 marks)
+</div>
+
+<h3>Core OOP Concepts Applied to Multimedia</h3>
+
+<h4>1. Class</h4>
+<ul>
+<li>A <strong>blueprint/template</strong> for creating objects</li>
+<li>In multimedia: <code>class MediaPlayer</code>, <code>class AudioTrack</code>, <code>class VideoFrame</code></li>
+<li>Defines attributes (data) and methods (behavior)</li>
+</ul>
+
+<h4>2. Object</h4>
+<ul>
+<li>An <strong>instance</strong> of a class — a specific entity created from the blueprint</li>
+<li>Example: <code>myPlayer = new MediaPlayer()</code> — a specific player instance</li>
+<li>Each object has its own state (current position, volume, playing status)</li>
+</ul>
+
+<h4>3. Inheritance</h4>
+<ul>
+<li>Creating new classes from existing ones — <strong>reuse and extension</strong></li>
+<li>Example: <code>class VideoPlayer extends MediaPlayer</code> — VideoPlayer inherits all MediaPlayer features and adds video-specific functionality</li>
+<li>Base class: <code>Media</code> → Derived: <code>Image</code>, <code>Audio</code>, <code>Video</code>, <code>Animation</code></li>
+</ul>
+
+<h4>4. Polymorphism</h4>
+<ul>
+<li><strong>Same method, different behavior</strong> depending on the object type</li>
+<li>Example: <code>media.play()</code> — for Audio object it plays sound; for Video object it renders frames + plays sound</li>
+<li>Enables writing generic code that works with any media type</li>
+</ul>
+
+<h3>Multimedia-Specific OOP Metaphors</h3>
+
+<h4>Application-Specific Metaphors as Classes</h4>
+<ul>
+<li>Classes representing domain-specific concepts: <code>Playlist</code>, <code>Timeline</code>, <code>Scene</code>, <code>Project</code></li>
+<li>Example: A video editor has <code>Project</code> containing multiple <code>Timeline</code>s, each with <code>Clip</code>s</li>
+</ul>
+
+<h4>Application-Generic Metaphors as Classes</h4>
+<ul>
+<li>General-purpose classes reusable across applications: <code>Window</code>, <code>Button</code>, <code>Slider</code>, <code>ProgressBar</code></li>
+<li>These are the basic building blocks of any GUI</li>
+</ul>
+
+<h4>Devices as Classes</h4>
+<ul>
+<li>Hardware devices abstracted as objects: <code>Camera</code>, <code>Microphone</code>, <code>Speaker</code>, <code>Display</code></li>
+<li>Each has methods: <code>camera.capture()</code>, <code>mic.record()</code>, <code>speaker.output()</code></li>
+</ul>
+
+<h4>Processing Units as Classes</h4>
+<ul>
+<li>Data processing components as objects: <code>Encoder</code>, <code>Decoder</code>, <code>Filter</code>, <code>Mixer</code></li>
+<li>Example: <code>h264Encoder.encode(videoFrame)</code></li>
+</ul>
+
+<h4>Media as Classes</h4>
+<ul>
+<li>Different media types as a class hierarchy with common interface</li>
+<li>Base: <code>Media</code> (duration, size, format) → <code>Audio</code>, <code>Video</code>, <code>Image</code>, <code>Text</code></li>
+<li>Common operations: <code>load()</code>, <code>save()</code>, <code>transform()</code>, <code>compress()</code></li>
+</ul>
+
+<h4>Communication-Specific Metaphors as Classes</h4>
+<ul>
+<li>Network/streaming abstractions: <code>Stream</code>, <code>Connection</code>, <code>Protocol</code>, <code>Buffer</code></li>
+<li>Example: <code>rtspStream = new RTSPStream("rtsp://server/video")</code></li>
+</ul>
+
+<h4>Distribution of Media and CMOS (Compound Multimedia Objects)</h4>
+<ul>
+<li><strong>Basic Multimedia Object (BMO)</strong>: A single media element — one image, one audio clip</li>
+<li><strong>Compound Multimedia Object (CMO)</strong>: A composition of multiple BMOs with temporal and spatial relationships</li>
+<li>Example: A presentation slide (CMO) contains text (BMO), image (BMO), and background music (BMO)</li>
+<li>Distribution: CMOs can be distributed across networks — different BMOs may come from different servers</li>
+</ul>
+
+<div class="note">
+<strong>Pre-Board Question:</strong> "What is multimedia object? Explain Compound Multimedia Object (CMO) and Basic Multimedia Objects (BMOs)." (1+4 marks)
+</div>
+
+<footer>
+Unit 7 Detailed Notes — Multimedia Computing (CSC 319)<br>
+Abstractions for Programming — Levels, OOP, Libraries & Toolkits
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — User Interfaces | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#ff6b6b10;border-left:3px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#ff8888}
+table{width:100%;border-collapse:collapse;font-size:.82rem;margin:10px 0}
+th,td{padding:8px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 6: User Interfaces — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>6.1 Basic Design Issues</h2>
+<ul>
+<li><strong>Architectural Issues:</strong> Separate UI from logic; handle real-time constraints; support scalability; integrate diverse media</li>
+<li><strong>Information Characteristics:</strong> Data type (text/audio/video), temporal nature, spatial properties, volume, update frequency</li>
+<li><strong>Presentation Function:</strong> Information mapping (data → appropriate visual), media selection, layout organization</li>
+<li><strong>Presentation Design Knowledge:</strong> Visual hierarchy, color theory, typography, Gestalt principles (proximity, similarity, closure)</li>
+<li><strong>Effective HCI (8 principles):</strong>
+<ul>
+<li>Consistency | Simplicity | Feedback | User Control</li>
+<li>Error Prevention | Accessibility | Learnability | Efficiency</li>
+</ul>
+</li>
+</ul>
+
+<div class="key">
+<strong>Multimedia-specific HCI:</strong> Media player controls, timeline visualization, thumbnail previews, responsive design, touch vs mouse interaction, buffering indicators.
+</div>
+
+<h2>6.2 Video & Audio at UI</h2>
+<ul>
+<li><strong>System Software:</strong> OS, Device Drivers, Multimedia APIs (DirectX, CoreAudio), Codec Libraries (FFmpeg)</li>
+<li><strong>Application Software:</strong> Media players (VLC), Editors (Premiere, Audacity), Communication (Zoom), Browsers</li>
+<li><strong>Audio at UI:</strong> Notifications, voice commands, audio feedback, background music, TTS, narration</li>
+<li><strong>Video at UI:</strong> Embedded playback, conferencing, video backgrounds, tutorials, PiP, hover previews</li>
+</ul>
+
+<h2>6.3 User-Friendliness</h2>
+<ul>
+<li><strong>Easy to Learn:</strong> Clear labels, tooltips, progressive disclosure, context-help, tutorials, familiar metaphors</li>
+<li><strong>Presentation:</strong> Visual clarity, low clutter, consistent design, responsive, aesthetically pleasing</li>
+<li><strong>Dialogue Boxes:</strong>
+<ul>
+<li>Modal = blocks main window (critical decisions)</li>
+<li>Modeless = allows main window interaction (ongoing tasks)</li>
+<li>Principles: clear title, actionable text, labeled buttons, default action, Escape to close</li>
+</ul>
+</li>
+<li><strong>Additional Criteria:</strong> Response time (0.1s/1s/10s), helpful error messages, undo/redo, customization, documentation</li>
+<li><strong>Design-Specific:</strong> Media sync controls, timeline, preview, multi-format support, real-time feedback, batch processing, export options</li>
+</ul>
+
+<h2>Key Comparison: Modal vs Modeless Dialogue</h2>
+<table>
+<tr><th>Feature</th><th>Modal</th><th>Modeless</th></tr>
+<tr><td>Blocks main window?</td><td>Yes</td><td>No</td></tr>
+<tr><td>Use case</td><td>Critical decisions (save, delete)</td><td>Ongoing tasks (find & replace)</td></tr>
+<tr><td>User freedom</td><td>Restricted until resolved</td><td>Full freedom</td></tr>
+</table>
+
+<footer>
+Unit 6 Concise Revision — Multimedia Computing (CSC 319)
+</footer>
+</div>
+</body>
+</html>

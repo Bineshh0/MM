@@ -1,0 +1,1445 @@
+Unit 4
+Video and Animation 
+
+Video Signal Representation
+ In conventional TV sets, the video signal is displayed using a
+
+cathode ray tube.
+
+ An electron beam carries corresponding pattern information
+
+such as intensity in a viewed scene.
+
+ Video signal representation includes three aspects:
+
+ Visual Representation
+ Transmission
+ Digitization
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+2
+
+Visual Representation
+ It offer the viewer a sense of presence in the scene and of
+
+participation in the events portrayed.
+
+ The televised images should convey spatial and temporal content of
+
+the scene for the visual representation.
+
+ Important measures for better visual representation are as follows.
+
+1. Vertical Detail and the Viewing Distance
+2. Horizontal Detail and Picture Width
+3. Total Detail Content of the Image
+4. Perception of Depth
+Luminance and Chrominance
+5.
+6. Temporal Aspects of Illumination
+7. Continuity of Motion
+8. Flicker
+9. Temporal Aspect of Video Bandwidth
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+3
+
+1. Vertical Detail and the Viewing Distance
+
+ Geometry of the field occupied by the television image is
+
+based on the ratio of picture width and height, called as
+
+aspect ratio (W/L=4/3=1.33)
+
+ Viewing distance D determines the angle h subtended by the
+
+picture height.
+
+ The angle is usually measured by the ration of the viewing
+
+distance to the picture height (D/H).
+
+ This is the ratio of the screen width to the screen height.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+4
+
+16:9
+
+(widescreen)
+
+9:16
+
+Vertical
+
+1:1
+
+Square
+
+4:3
+
+FullScreen
+
+21:9
+
+Cinematic 
+WideScreen (ultra-
+widescreen)
+
+• Videos on youtube,
+streaming services.
+
+television shows, and
+
+• Dslrs, recording landscape (horizontal) video
+
+on smartphone or tablet.
+
+• Vertical videos we view on our phones
+• 90-degree flip of a 16:9 video
+•
+Instagram reels and tiktok
+
+• Square video
+•
+
+Instagram, facebook and other social media
+video posts
+
+ Just a little wider than a square
+
+•
+• Standard “fullscreen” format
+• Camcorders and video cameras before the
+
+2000s recorded in 4:3
+
+• Used in filmmaking to create a super cinematic
+
+feel.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+5
+
+2. Horizontal Detail and Picture Width
+
+Picture width chosen for the conventional television
+
+services is 4/3 × picture height.
+
+Using the aspect
+
+ratio, we can determine the
+
+horizontal field of view from the horizontal angle.
+
+The horizontal detail or
+
+the picture width is
+
+dependent upon the aspect ratio and is given as
+
+aspect ratio × height of picture
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+6
+
+3. Total Detail Content of the Image
+The vertical resolution is equal to the number of
+picture elements separately presented in the picture
+height, while the number of elements in the picture
+width is equal to the horizontal resolution times the
+aspect ratio.
+
+The product of horizontal and vertical elements gives
+
+the total picture elements in the image.
+
+The total detail content of the image is given by the
+number of pixels used to represent the image and is
+given by the resolution.
+
+Total detail content of the image is the product of
+Vertical Detail * Horizontal Detail.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+7
+
+4. Perception of Depth
+ In natural vision, perception of
+
+the third spatial
+dimension depth depends primarily on the angular
+separation of the images received by the two eyes of the
+viewer.
+
+ In the flat image television, a considerable degree of
+depth perception is inferred from the perspective
+appearance of the subject matter.
+
+ As the screen is two dimensional, a special measure is
+
+taken to give the sense of depth.
+
+ This involves the perspective representation of the image
+
+content.
+
+ This is by the focal length of the lenses and changes in
+
+depth of focus in camera.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+8
+
+5. Luminance and Chrominance
+ Color
+
+vision is
+
+signals,
+proportional to the relative intensities of Red, green and
+blue lights (RGB) in each portion of the scene.
+
+achieved through three
+
+ During the transmission of the signals from the camera
+to the television (display), a different division of signals in
+comparison to the RGB division is often used.
+
+ This color encoding during transmission uses luminance
+
+and chrominance.
+
+ Luminance refer to the brightness of a source, and the
+
+color information is referred by the chrominance.
+
+ Human eye is more sensitive to luminance than to
+
+chrominance.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+9
+
+ The color encoding during transmission uses luminance
+
+and two chrominance signals (for hue and saturation).
+
+ Luminance (Ys) and two chrominance blue chrominance
+
+(Cb ), and the red chrominance (Cr ) are used to represent
+
+the video content where,
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+10
+
+6. Temporal Aspects of Illumination
+ In contrast to continuous pressure waves of an acoustic signal,
+a discrete sequence of individual pictures can be perceived as
+a continuous sequence.
+
+ To represent visual reality following two condition needs to be
+
+satisfied.
+
+ The rate of repetition of the images must be high enough to
+
+guarantee smooth motion from frame to frame.
+
+ The persistence of vision extends over the interval between
+
+flashes.
+
+7. Continuity of Motion
+ Continuity of motion is recognized at any frame rate faster
+
+than 15 frames per second.
+
+ Smooth video motion is achieved at 30 fps. Movies basically
+
+uses 24 frames per seconds.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+11
+
+8. Fliker
+ Through a slow motion, a flicker effect arises.
+ The marginal value to avoid flicker is at least 50 refresh cycles.
+ To achieve continuous flicker-free motion, a relatively high refresh
+
+frequency is needed.
+
+9. Temporal Aspect of Video Bandwidth
+ The most important factor to determine at which bandwidth the
+
+video can be transmitted is its temporal specification.
+
+ Temporal specification depends on the rate of the visual system to
+scan pixels, as well as on the human eye’s scanning capabilities.
+ In a HDTV (High Definition TV) device, a pixel can be scanned in less
+
+than a tenth of a millionth of a second.
+
+ From the human visual perspective, the eye requires that a video
+
+frame be scanned every 1/25 second.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+12
+
+Transmission
+ Standards for transmission of video are: NTSC (National
+Television System Committee) and PAL (Phase Alternating
+Line).
+
+ Approaches of color encoding are: RGB, YUV (luminance
+Y, two chrominance channels U and V), YIQ, Composite,
+etc.
+
+1) RGB signal
+ In this case, separate signal coding is done for the
+individual R, G and B components of the image and these
+components are transmitted separately.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+13
+
+2) YUV signal
+ This model exploits the fact that the human eye is more
+luminance than to color
+
+sensitive to brightness i.e.
+information i.e. chrominance.
+
+ Instead of
+
+separating the color
+
+component,
+
+the
+
+brightness and the coloration of the image is separated.
+ Luminance (Ys ) and two chrominance blue chrominance
+(Cb ), and the red chrominance (Cr ) are used to represent
+the video content where
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+14
+
+3) YIQ signal
+ This model is very much similar to YUV model and is used in NTSC
+
+system.
+
+ The image information is broken down into three components a
+luminance component and two chrominance component given by
+following relation.
+
+4) Composite signal
+ The alternative to component coding composes all information into
+
+one signal; consequently,
+
+ the individual components (RGB, YUV, and YIQ) must be combined
+
+into one signal. The basic
+
+ information consists of luminance information and chrominance
+
+difference signals.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+15
+
+Digitalization
+ Digitalization is a process of changing the continuously
+
+varying signal into discrete components.
+
+ This basically uses mathematical process like Fourier
+analysis or a series of step consisting of sampling and
+quantizing.
+
+ Sampling is the process that actually digitizes the spatial
+position of the image. It involves dividing the picture at
+M*N array of points.
+
+ Quantizing digitizes its color information.
+
+It involves
+
+dividing the signal into a range of gray level values.
+
+ Finally the digital motion video is created by digitizing
+
+the pictures temporally.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+16
+
+Computer Video Format
+ Computer video format depends on the input and output
+
+devices for the motion video medium
+
+ Current video digitizers differ in digital image resolution,
+
+quantization and frame rate.
+
+ Mostly used display is raster display.
+ The raster display architecture is as follows.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+17
+
+ The graphics program is used to create the high-level
+
+version of the image interactively.
+
+ The display controller part of the program interprets
+sequences of display commands and converts them into
+displayed objects by writing the appropriate pixel values
+into the refresh buffer.
+
+ A range of color values are stored in a table and each
+pixel value is used as an address to a location within the
+table which contains the corresponding three color
+values.
+
+ The table is known as color look up table.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+18
+
+Some computer video controller standards are,
+
+S.N. 
+
+Standards
+
+Resolution
+
+Color depth
+
+Image size No. of colors
+
+Storage Capacity
+
+1. 
+
+Color Graphics 
+Adapter (CGA)
+
+320*200
+
+2 bits/pixel
+
+16 KB
+
+4
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+Enhanced 
+Graphics 
+Adapter (EGA)
+
+Video Graphics 
+Array (VGA)
+
+8514/A Display 
+Adapter Mode
+
+Extended 
+Graphics Array 
+(XGA)
+
+Super VGA 
+(SVGA)
+
+640*480
+
+4 bits/pixel
+
+112 KB
+
+16
+
+640*480
+
+8 bits/pixel
+
+307.2 KB
+
+256
+
+1024*768
+
+640*480 / 
+1024*768
+
+65,000 colors / 
+256 colors
+
+256
+
+256
+
+1024*768
+
+24 bits/pixel
+
+2.35 MB
+
+224
+
+320*200*4/8=16,000 
+bytes
+
+640*480*4/8=112,00
+0 bytes
+
+640*480*8/8=307,20
+0 bytes
+
+1024*768*8/8=786,4
+32 byte
+
+1024*768*8/8=786,4
+32 bytes
+
+1024*768*24/8=2,35
+9,296 bytes
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+19
+
+Color Graphics Adapter (CGA)
+ CGA was introduced by IBM in 1981.
+ It is one of the earliest computer graphics video formats.
+ CGA played a foundational role in introducing color
+
+displays to personal computing.
+
+ It has a resolution of 320× 200 pixels with simultaneous
+
+display of 4 colors, from a palette of 16 colors.
+ The necessary storage capacity per frame is thus
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+20
+
+Enhanced Graphics Adapter (EGA) 
+ EGA was introduced by IBM in 1984.
+ EGA offered higher resolutions compared to CGA.
+ It supports display resolution of 640×350 pixels with 16 
+
+simultaneous colors from a palette of 64 colors 
+
+ The necessary storage capacity per frame is
+
+Video Graphics Array (VGA)
+ VGA was introduced by IBM in 1987.
+ VGA works mostly with a resolution of 640×480 pixels 
+
+with 256 simultaneous colors from a palette of 262,144 
+colors.
+
+ The monitor is controlled via an analog RGB output.
+ The necessary storage capacity per frame is
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+21
+
+Super Video Graphics Array (SVGA)
+ SVGA emerged in the late 1980s and early 1990s as a
+
+successor to VGA.
+
+ It can present 256 colors at a resolutions higher than
+VGA such as 800x600, 1024x768, 1,280×1,024 pixels
+and 1,600×1,280 pixels.
+
+ SVGA's higher resolutions and color depths made it
+
+suitable for graphics-intensive applications.
+
+ It contributed to the growth of PC gaming during the
+
+1990s.
+
+ The necessary storage capacity per frame for 1024x768
+
+is
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+22
+
+Other computer video formats are
+1) Extended Graphics Array (XGA)
+ XGA further improved upon VGA by offering higher
+
+resolutions, such as 1024x768 pixels.
+
+ It was introduced in 1990.
+
+2) Wide XGA (WXGA)
+ This format introduced widescreen aspect ratios, catering
+to the growing demand for cinematic and multimedia
+content.
+
+ Common resolutions include 1280x800 and 1366x768.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+23
+
+3) High Definition (HD)
+ HD formats, such as 720p (1280x720) and 1080p (1920x1080),
+brought a new level of clarity to displays, particularly for
+televisions and monitors.
+
+ It became the standard for modern multimedia,
+
+including
+
+movies, TV shows, and online streaming.
+
+4) 4K Ultra High Definition (UHD)
+ 4K UHD offers four times the resolution of 1080p, common
+
+resolutions being 3840x2160 or 4096x2160 pixels.
+
+ This format provides incredibly sharp and detailed visuals,
+making it popular for large displays, high-end monitors, and
+professional applications.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+24
+
+Video file format
+ Video file formats are the digital containers used to
+store video, audio, and related data in a structured way.
+ They are extension at the end of a video file, such as
+
+AVI, MP4, or MOV.
+
+ They enable efficient storage, playback, and sharing of
+
+video content.
+
+ Since video files can be large, programs called codecs
+were developed to make them easier to store and
+share.
+
+ Codecs encode data to compress it for storing and
+sharing. Then they decode that data to decompress it
+for viewing and editing.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+25
+
+1) MP4: MPEG-4 is the most common file type for videos. The
+videos are high quality with relatively small file sizes.
+Hence, is the standard format for web videos. The encoding
+and decoding processes require a lot of resources.
+
+2) MOV: The MOV file format was designed by Apple to
+support the Quicktime player and is used primarily for
+video editing. These files tend to be quite large which
+means that they offer higher quality than MP4s and other
+video types.
+
+3) AVI: AVI (Audio Video Interleave) works with nearly every
+web browser on Windows, Mac, and Linux machines.
+Developed by Microsoft, AVI offers the audio and video
+quality but also large file sizes.
+
+4) WMV: WMV (Windows Media Viewer) was developed by
+Microsoft for use with Windows operating systems. WMV
+files offer excellent quality with small file sizes, which
+makes them a popular choice for web use in some cases.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+26
+
+Analog Television Systems (Color Coding System in Television)
+1. NTSC ( National Television Systems Committee)
+ Developed in the U.S.
+ Oldest and most widely used television standard
+ Color carrier is used with approximately 4.429 MHz or with approximately
+
+3.57 MHz.
+
+ Uses a quadrature amplitude modulation with a suppressed color carrier
+ Works with a motion frequency of approximately 30 Hz
+ A picture consists of 525 lines
+ 4.2 MHz is used for the luminance and 1.5 MHz is used for each of the two
+
+chrominance channels.
+
+Lines/Field
+
+525/60
+
+Horizontal Frequency
+
+15.734 kHz
+
+Vertical Frequency
+
+60 Hz
+
+Color Subcarrier Frequency 3.579545 MHz
+
+Video Bandwidth
+
+4.2 MHz
+
+8/14/2023
+
+Sound Carrier
+
+© Nishchhal Shrestha
+
+4.5 MHz
+
+27
+
+2. PAL (Phase Alternating Line)
+ Invented in 1963 by W. Bruch
+ Used in parts of Western Europe
+ Uses a quadrature amplitude modulation similar to NTSC, but
+
+the color carrier is not suppressed
+
+System
+
+Lines/Field
+
+Horizontal 
+Frequency
+
+Vertical 
+Frequency
+
+PAL
+
+625/50
+
+15.625 KHz
+
+50 Hz
+
+PAL N
+
+625/50
+
+15.625 
+KHz
+
+50 Hz
+
+PAL M
+
+525/60
+
+15.750 KHz
+
+60 Hz
+
+Color Subcarrier 
+Frequency
+
+4.433618 
+MHz
+
+3.582056 
+MHz
+
+3.5756211 
+MHZ
+
+Video Bandwidth
+
+5.0 MHz
+
+4.2 MHz
+
+4.2 MHz
+
+Sound Carrier
+
+5.5 MHz
+
+4.5 MHZ
+
+4.5 MHz
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+28
+
+Computer-Based Animation
+ To animate something means to bring it life.
+ Animation is the processes of making something look and feel
+
+live.
+
+ Animation can broadly be categorized into two categories:
+ Motion Dynamics : Induction of life by changing the position
+
+of the object. eg. animation of a bouncing ball.
+
+ Update Dynamics : Induction of life by changing the shape,
+size and/or structure of the object. Eg. animation of flower
+blooming from bud
+
+ computer based animation gives better efficiency, simplicity
+
+and save time.
+
+ A range of special programming languages is available for
+
+creating computer animation.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+29
+
+ An animation covers all changes that have a visual effect.
+Visual effect can include time varying positions (motion
+dynamics), shape, color, transparency, structure and texture
+of an object (update dynamics), and changes is lighting
+camera position, orientation and focus.
+
+ A computer-based animation is an animation performed by a
+
+computer using graphical tools to provide visual effects.
+
+Basic Steps
+1) Input process
+ Before computer can be used, drawing must be digitized
+because key frames, in which the entities being animated are
+at extreme or characteristic positions, must be drawn through
+optical scanning, tracing the drawings with a data tablet or
+producing the original drawings with a drawing program.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+30
+
+2) Composition stage
+ In this
+
+stage,
+
+foreground and background figures are
+the final
+
+combined to generate individual
+animation. This is done by image-composition techniques.
+
+frames
+
+for
+
+3) Inbetween process
+ Animation of movement from one position (starting frame) to
+another (ending frame) needs a composition of frames with
+intermediate positions (intermediate frames) in between the
+key frames. This is called inbetween process.
+
+ This process is performed in computer-based animation
+
+through interpolation.
+
+ Some interpolation are linear, Splines etc.
+ Inbetweening also involves interpolating the shapes of objects
+
+in intermediate frames.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+31
+
+4) Changing colors
+
+ For changing colors, computer based animators use CLUT or
+
+lut (color lookup table) in a frame buffer and the process of
+
+double buffering.
+
+ The lut animation is generated by manipulating the lut.
+
+ The simplest method is to cycle the colors in the lut, thus
+
+changing the colors of various pieces of the image.
+
+ Using lut animation is faster than sending an entire new
+
+pixmap to the frame buffer for each frame.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+32
+
+Animation Languages
+
+ Various languages exist to describe animations and new
+
+formal specification are currently being researched and
+
+further developed.
+
+ These can be divided into the following three categories.
+
+1) Linear-list Notations
+
+ Each event in the animation is described by a starting and
+
+ending frame number and an action that is to take place
+
+(event).
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+33
+
+ The actions typically take parameters, such as degree of
+
+rotation, axis of rotation, etc.
+
+e.g. 42, 53, B, ROTATE "PALM", 1, 30
+
+means "between 42 and 53 rotate object called PALM
+
+about axis 1 by 30 degrees, determining the amount of
+
+rotation at each frame from table B.
+
+ A table determines the rotation in each individual frame,
+
+allowing for animations with either uniform or accelerated
+
+movement.
+
+ Example of linear list is Scefo (SCEne FOrmat).
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+34
+
+2) General-purpose languages
+ Another way to describe animation is to embed an animation
+capability within a general purpose programming language.
+ The values of variables in the language can be used as
+parameters to the routines, which perform the animation.
+e.g.: ASAS.
+
+(grasp my-cube);
+(cw 0.05);
+(grasp camera);
+(right 5);
+
+/* cube becomes the current object
+/* spin clockwise by a small amount
+/* make the camera the current object
+/*move right by 5 units
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+35
+
+3) Graphical languages
+ Graphical animation languages describe animation in a more
+
+visual way than textual animation languages.
+
+ These languages are used for expressing, editing and
+comprehending the simultaneous changes taking place in an
+animation.
+
+ Rather than writing out description of actions, the animator
+
+provides a picture of the action.
+e.g.: GENESYSTM, S-Dynamics System.
+
+ Graphical languages provide user the ability to visualize the
+
+action clearly.
+
+ It can be used for expressing, editing and comprehending
+
+simultaneous changes.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+36
+
+Methods of Controlling Animation
+ Controlling animation is independent of the language used for
+
+describing it.
+
+ Animation control mechanisms can employ different techniques.
+
+1) Full Explicit Control
+ It is a simplest type of animation control.
+ Animator provides a description of everything that occurs in the
+animation, either by specifying simple changes, such as scaling,
+translation, and rotation, or by providing key frame information
+and interpolation methods to use between key frames.
+
+ This
+
+interpolation may be given explicitly or by direct
+manipulation with a mouse, joystick, data glove or other input
+device (in an interactive system). e.g. BBOP system
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+37
+
+2) Procedural Control
+ It is based on communication between various objects to determine
+
+their properties.
+
+ It is a significant part of several other control mechanisms.
+ In physically-based systems,
+
+the position of one object may
+influence the motion of another (eg: balls cannot pass through
+walls).
+
+ In actor-based systems, the individual actors may pass their
+
+positions to other actors to affect the other actors' behaviors.
+
+3) Constraint-based Systems
+ Many objects move in a manner determined by other objects with
+which they are in contact, and this compound motion may not be
+linear at all.
+
+ Such motion can be modeled by constraints.
+ Specifying an animated sequence using constraints is often much
+easier to do than using explicit control. eg. Sutherland’s Sketchpad
+© Nishchhal Shrestha
+
+8/14/2023
+
+38
+
+4) Tracking Live Action
+ Trajectories of objects in the course of an animation can be
+
+generated by tracking live action.
+
+ By tracking the positions of the indicators, one can get
+location for corresponding key points in an animated model.
+eg: data glove, which measures the position and orientation
+the wearer's hand as well as the flexion and
+
+of
+hyperextension of each finger point.
+
+5) Kinematics and Dynamics
+ Kinematics refers to the position and velocity of points.
+ Dynamics takes into account physical
+
+laws that govern
+kinematics (eg: Newton's laws of motion for large bodies etc.).
+ The knowledge of kinematics and dynamics of the object at a
+
+point can determine the next point in motion.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+39
+
+Display of Animation
+ Animated objects must be scan-converted into their pixmap in
+
+frame buffer.
+
+ To show a rotating object, scan-convert into the pixmap gives
+successive views from slightly different locations, one after
+another.
+
+ This scan-conversion must be done at least 10 (preferably 15
+
+to 20) times per sec to give a reasonably smooth effect.
+
+ Hence, a new image must be created in no more than 100
+
+milliseconds.
+
+ To remove distracting effect (due to slow scan-conversion),
+
+double buffering is used.
+
+ To display animations with raster systems, animated objects
+must be scan-converted into their pixmap in the frame buffer.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+40
+
+ The display of the rotation animation is describe by following
+example. Let us assume that the two halves of the pixmap are
+image0 and image1.
+
+Load look-up table to display values as background color
+Scan-convert object into image0
+Load look-up table to display only image0
+Repeat
+
+Scan-convert object into image1
+Load look-up table to display only image1
+Rotate object data structure description
+Scan-convert object into image0
+Load look-up table to display only image0
+Rotate object data structure description
+
+Until (frame no. is 15)
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+41
+
+Transmission of Animation
+ The transmission of animation refers to the process of
+delivering animated content from one source to another so
+that it can be viewed or experienced by an audience.
+
+ Animation can be transmitted through various mediums and
+and
+
+each with its own characteristics
+
+technologies,
+considerations.
+
+ Animated objects can be represented symbolically using
+
+graphical objects or scan converted pixmap images.
+
+1) Symbolic Representation
+ The symbolic representation (e.g. circle) of animation objects
+(e.g. ball)
+transmitted together with the operation
+commands (e.g. roll the ball) performed on the object, and at
+the receiver side the animation is displayed.
+
+is
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+42
+
+ The transmission time is
+
+short because the symbolic
+representation of an animated object is smaller in byte size
+than its pixmap representation.
+
+ The display time at the receiver takes longer because the
+scan-converting operation has to be performed at the receiver
+side.
+
+ The transmission rate (bits/sec or bytes/sec) of animated
+
+objects depends on,
+ The size of the symbolic representation structure, where
+
+the animated object is encoded.
+
+ The size of the structure, where the operation command is
+
+encoded
+
+ The number of animated objects and operation commands
+
+sent per second.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+43
+
+Example: 
+
+📁 Animation File → 🌐 Internet → 📱 Mobile Device
+
+Animation File: This is a representation of an animation file
+that is kept on a server or computer. It is where the animation
+comes from.
+
+The Internet: This represents the data transmission medium
+known as the internet. The animation file is transmitted
+online.
+
+Mobile Device: This is a representation of the location where
+It might be a smartphone or
+the animation will appear.
+another gadget with the ability to play animations.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+44
+
+Advantages:
+
+Smaller file sizes, resulting in shorter transmission
+
+times.
+
+Less bandwidth required for transmission.
+Flexibility to modify animations on the receiver's
+
+end.
+
+Disadvantages:
+
+ Longer display time because the receiver needs to
+
+generate the visual representation.
+
+ Limited
+
+visual
+representations.
+
+fidelity
+
+compared
+
+to
+
+pixel
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+45
+
+2) Pixmap Representation
+ The pixmap representation of
+
+the animated objects is
+
+transmitted and displayed on the receiver side.
+
+ The transmission time is longer in comparison to the previous
+
+because of the size of the pixmap representation.
+
+ The display time is shorter because the scan-conversion of the
+
+animated objects is avoided at the receiver side.
+
+ It is performed at the sender side where animation objects
+
+and operation commands are generated.
+
+ The transmission rate of the animation is equal to the size of
+the pixmap representation of an animated object (graphical
+images per
+image) multiplied by the number of graphical
+second.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+46
+
+Example:
+GIF Animation (Graphics Interchange Format)
+
+Description: GIF is a widely used format for simple
+It stores a sequence of
+pixel-based animations.
+frames, each as a complete image.
+
+Transmission Method:
+transmitted as standalone image files.
+
+GIF
+
+animations
+
+are
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+47
+
+Advantages:
+ Shorter display
+
+time because
+
+the
+
+receiver
+
+can
+
+immediately display received frames.
+
+ High visual fidelity and accuracy since it transmits the
+
+actual images.
+
+ Suitable for animations with complex details and high-
+
+quality visuals.
+
+Disadvantages:
+ Larger file sizes, leading to longer transmission times.
+ Requires more bandwidth for transmission, especially for
+
+high-resolution animations.
+
+ Less flexibility to modify animations on the receiver's
+
+end.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+48
+
+THANK YOU
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+49
+
+

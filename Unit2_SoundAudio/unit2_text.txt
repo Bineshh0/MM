@@ -1,0 +1,1279 @@
+Unit 2
+Sound / Audio System
+
+Concepts of Sound System
+Sound is a physical phenomenon caused by vibration of material,
+
+such as a violin string or a wood log.
+
+This type of vibration triggers pressure wave fluctuations in the air
+
+around the material.
+
+The pressure waves propagate in the air. The pattern of this
+
+oscillation is called wave form.
+
+2023/08/03
+
+Fig.: Pressure wave oscillation in the air.
+
+© Nishchhal Shrestha
+
+2
+
+Sound vs Audio
+
+ Sound is vibrations through materials as action.
+
+ Audio is the end result or technology to hear sounds coming from natural
+
+or human-made sources
+
+ The key difference between sound and audio is their form of energy.
+
+ Sound is mechanical wave energy (longitudinal sound waves)
+
+that
+
+propagate through a medium causing variations in pressure within the
+
+medium.
+
+ Audio is made of electrical energy (analog or digital signals) that represent
+
+sound electrically.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+3
+
+Frequency
+ Period is the interval at which a periodic signal repeats regularly.
+
+ Pitch is a perception of sound by human beings that measures how high is
+
+the sound as it is perceived by a listener.
+
+ Musical instruments are tuned to produce a set of fixed pitches.
+
+ The frequency of a sound is the reciprocal value of the period.
+
+ It represents the number of times the pressure rises and falls, or oscillates,
+
+in a second and is measured in hertz (Hz) or cycles per second (cps).
+
+ A frequency of 100 Hz means 100 oscillations per second.
+
+ A convenient abbreviation, kHz for kilohertz, is used to indicate thousands
+
+of oscillations per second. i.e. 1 kHz = 1000 Hz.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+4
+
+ Frequency represents the number of periods in a second (measured
+
+in hertz, cycles/second).
+
+ The frequency range of normal human hearing extends from around
+
+20 Hz up to about 20 kHz.
+
+ Human audible sound is also called audio or acoustic signals (waves).
+
+Speech is an acoustic signal produced by the humans.
+
+ Some of the frequency ranges are:
+
+ Infra sound: 0 - 20 Hz
+ Human audible sound: 20 Hz - 20KHz
+ Ultra sound: 20KHz - 1GHz
+ Hyper sound: 1GHz - 10THz
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+5
+
+Amplitude
+
+ A sound has a property called amplitude, which humans perceive subjectively as
+
+loudness or volume.
+
+ The amplitude of a sound is a measuring unit used to deviate the pressure wave
+
+from its mean value (idle state).
+
+ Different level of frequency for hearing are;
+
+0 db - essentially no sound heard
+
+35 db - quiet home
+
+ 70 db - noisy street
+
+ 120db - discomfort
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+6
+
+Computer Representation of Sound
+Sound waves are continuous while computers handle discrete
+
+numbers.
+
+To store a sound wave in a computer, samples of the wave are taken
+and then each sample is represented by a number i.e. code. This
+process is known as digitization.
+
+Digitization is a process of converting the analog signals to a digital
+
+signal.
+
+Three steps of digitization of sound are;
+
+Sampling
+Quantization
+Encoding
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+7
+
+Sampling
+ It is the process of measuring amplitude of wave in regular time interval to 
+
+produce series of the numbers.
+
+ A sampling rate is the number of times the analog sound is taken per second. 
+ A higher sampling rate implies that more samples are taken during the given time 
+
+interval and the quality of reconstruction is also better.
+
+ To discretize the signals, the gap between the samples should be fixed. That gap 
+
+can be termed as a sampling period Ts. 
+
+ Sampling Frequency also known as sampling rate. 
+
+= fs
+
+i.e.  
+
+1
+Ts
+where, 
+
+Ts is the sampling time 
+fs  is the sampling frequency or the sampling rate 
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+8
+
+Fig.:  Sampling a wave.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+9
+
+The size of a digital recording depends on the sampling rate,
+
+resolution and number of channels.
+
+i.e. S = H x (b/8) x C x D
+
+where, S file size measured in bytes
+
+H sampling rate measured in samples per second
+b resolution measured in bits
+C channels measured in 1 – mono, , 2 - stereo
+D recording duration measured in seconds 
+
+ Higher sampling rote, higher resolution gives higher quality but
+
+bigger file size .
+
+ High quality sound files are very big, however, the file size can be
+
+reduced by compression.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+10
+
+For example
+If we record 10 seconds of stereo music at 44.1 kHz, 16 bits resolution sound,
+the size will be:
+
+S = 44100 x (16/8) x 2 x 10
+
+= 1764,000 bytes
+= 1722.7 Kbytes
+= 1.68 Mbytes
+
+Note:
+1Kbytes = 1024bytes
+1 Mbytes = 1024Kbytes
+
+1) Calculate the file size in bytes for a 30 second recording at 44.1 KHz, 8
+
+bits resolution stereo sound. [2076]
+
+2) Calculate the file size in bytes for a 60 second recording at 44.1 kHz, 8 bit
+
+resolution stereo sound. [2078]
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+11
+
+Quantization
+ Quantization is a process of representing the amplitude of each sample as
+
+integers or numbers.
+
+ It describes how many numbers are used to represent the value of each
+
+sample.
+
+ The digitization process requires two steps.
+ First analog signal must be sampled (only a discrete set of values is
+
+retained at regular time intervals).
+
+ The second step involves quantization. The quantization process consists
+of converting a sampled signal into a signal that can take only a limited
+number of values.
+
+ An 8-bit quantization provides 256 possible values, 16-bit quantization in
+
+CD quality results in more than 65,536 possible values.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+12
+
+Sound Hardware
+The mechanism that converts an audio signal into a sequence of
+
+digital samples is called an analog-to-digital converter (ADC).
+
+A digital-to-analog converter (DAC) is used to achieve the opposite
+
+conversion.
+
+Devices that are connected to ADC and DAC for input and output of
+
+audio to the computers are known as sound hardware.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+13
+
+Audio Hardware vs Audio Software
+All these hardware devices are integrated into a few chips on a sound
+
+card.
+
+Different sound card have different capability of processing digital
+sounds with sampling rate, stereo or mono, duplex or simplex etc.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+14
+
+1) Analog To Digital Converter (ADC)
+ Converts continuous analog audio signals into discrete digital data.
+ Captures audio from the environment and converts it into digital format.
+ Involves sampling, quantization, and encoding processes.
+ Provides a digital representation of sound for processing, storage, or
+
+transmission.
+
+2) Digital To Analog Converter(DAC)
+ Converts digital audio data back into analog audio signals.
+ Enables playback through speakers, headphones, and other analog
+
+devices.
+
+ Involves decoding, reconstruction, filtering, and amplification processes.
+ Transforms digital data into a continuous waveform for audible sound.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+15
+
+Audio Software
+ Device Drivers : They allow the operating system to recognize, control,
+
+and utilize the features of audio hardware.
+
+ Device Manager :The device manager is a system utility in the operating
+
+system that provides an interface to manage hardware devices.
+
+ Mixer: It allows users to adjust audio levels, balance, and various audio
+
+settings for different applications and devices.
+
+ Recording: Audio recording software allows users to capture sound from
+
+various sources (microphone, instruments, etc.).
+
+ Editing: Audio editing software enables users to manipulate recorded
+
+audio files.
+
+ Editing: Audio editing software enables users to manipulate recorded
+
+audio files.
+
+ Example: Logic pro (professional music production), Audacity (editing),
+Adobe audition (post production editing) etc.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+16
+
+Audio File Format
+Audio file formats are used to store digital audio data on a computer
+
+system.
+
+Audio files format capture sound waves and store them as binary
+
+data.
+
+They are used for various purposes,
+
+including music production,
+
+broadcasting, streaming, podcasting, and more.
+
+Audio files can be compressed to reduce their size while maintaining
+
+acceptable sound quality.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+17
+
+Common Audio File Format
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+18
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+19
+
+Music and Speech
+MIDI (Music Instrument Digital Interface) 
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+20
+
+ MIDI represents a set of specifications used in instrument development
+where instruments from different manufacturers can easily exchange
+musical information.
+
+ The MIDI protocol is an entire music description language in binary form.
+ Each word describing an action of a musical performance is assigned a
+
+specific binary code.
+
+ A MIDI interface is composed of two different components:
+
+1) Hardware
+It is used to connect the equipment.
+MIDI hardware specifies the physical connection of musical instruments.
+It adds a MIDI port to an instrument, it specifies a MIDI cable (that
+connects two instruments), and processes electrical signals received
+over the cable.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+21
+
+2) Data format
+ It encodes information to be processed by the hardware.
+ The MIDI data format does not include the encoding of individual
+sampling values, such as audio data formats. Instead, MIDI uses a specific
+data format for each instrument, describing things like the start and end
+of scores, the basis frequency, and loudness, in addition to the instrument
+itself.
+
+ The MIDI data format is digital and data are grouped into MIDI messages.
+ When a musician plays a key, the MIDI interface generates a MIDI message
+that defines the start of each score and its intensity. This message is
+transmitted to machines connected to the system. When musician
+is created and
+releases
+transmitted.
+
+the key, another
+
+(MIDI message)
+
+signal
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+22
+
+MIDI Devices
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+23
+
+Fig.: Basic MIDI Hardware Setup
+
+source: https://cecm.indiana.edu/361/midi-prev.html  
+
+Fig.: Connecting Multiple MIDI Devices
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+24
+
+ An instrument that complies with both components defined by the MIDI
+
+standard is a MIDI device.
+
+ Devices are able to communicate with other MIDI devices over channels.
+ The MIDI standard specifies 16 channels.
+ There are many types of MIDI devices that play different role in making
+
+music.
+1) Sound generators: It synthesizes the sound, change quality of sound.
+2) Microprocessor: It communicates with the keyboard, control panel etc.
+
+to sends and receives the MIDI message.
+
+3) Keyboard: It affords the musician’s direct control of the synthesizer.
+4) Control panel: Controls those function that are not directly concerned
+
+with notes and duration.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+25
+
+5) Auxiliary controllers: Gives more control over the notes played on
+
+keyboard.
+
+6) Memory: Stores patches for the sound generation and settings on
+
+the control panel.
+
+7) Drum machine: Specialize by percussion (a type of act) sounds and
+
+rhythms.
+
+8) Master keyboard: Increases the quality of the synthesizer keyboard,
+Guitar Synthesizer, Drum pad controllers, Guitar controllers and
+many more.
+
+9) Channel: MIDI supports upto 16 different channels.
+10) Sequencer: It is used as storage server for generated MIDI data,
+music editor. Sequencer transforms the notes into MIDI message.
+
+11) Track: It is a sequence of MIDI events.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+26
+
+MIDI Messages
+ MIDI messages are used by MIDI devices to communicate with each other
+and to determine what kinds of musical events can be passed from device
+to device.
+
+ MIDI message includes a status byte and up to two data bytes.
+
+1) Status byte
+
+ The most significant bit of status byte is set to 1.
+ The 4 low-order bits identify which channel it belongs to (four bits
+
+produce 16 possible channels).
+
+ The 3 remaining bits identify the message.
+
+2) Data Byte
+
+ The most significant bit of data byte is set to 0.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+27
+
+Classification of MIDI Messages
+
+1. Channel Message:
+
+Channel message are specified i.e. the channel messages go only to specified devices.
+There are 2 types of channel messages:
+a) Channel voice messages: Sends actual performance data between MIDI devices,
+describing keyboard action, controller action and control panel changes. e.g. note
+on, Note off, channel pressure, control change etc.
+
+b) Channel mode messages: Determine the way that a receiving MIDI device
+responds to channel voice messages. e.g. local control, All note off, Omni mode
+off etc.
+28
+
+© Nishchhal Shrestha
+
+2023/08/03
+
+2. System Message:
+
+System messages go to all devices in a MIDI system because no
+channel numbers are specified. There are three types of system
+messages:
+
+a) System real time messages: These messages are short and simple
+(one byte).
+in
+performance. To avoid delay, they are sent in the middle of other
+messages. E.g. System reset, Timing clock i.e. MIDI clock etc.
+
+the timing of MIDI devices
+
+synchronizes
+
+It
+
+b) System common messages: Commands that prepare sequencer and
+
+synthesizer to play a song. E.g. song select, tune request etc.
+
+c) System exclusive messages: Allows MIDI manufacturers to create
+customized MIDI messages to send between their MIDI devices.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+29
+
+MIDI and SMPTE Timing Standards
+ The MIDI clock is used by a receiver to synchronize itself to the sender’s
+
+clock.
+
+ To allow synchronization, 24 identifiers for each quarter note are
+
+transmitted.
+
+ Alternatively, the SMPTE (Society of Motion Picture and Television
+to allow receiver-sender
+
+code can be sent
+
+timing
+
+Engineers)
+synchronization.
+
+ SMPTE defines a frame format by hours:minutes:seconds:frames:bits, (e.g.
+
+30 frames/s).
+
+ This information is transmitted in a rate that would exceed the bandwidth
+
+of existing MIDI connections.
+
+ MIDI time code is normally used for synchronization because it does not
+
+transmit the entire time representation of each frame.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+30
+
+MIDI Software
+The software applications generally fall into 4 major categories:
+1) Music recording and performance applications:
+
+Provides function as recording of MIDI messages. Editing and playing the
+messages in performance.
+
+2) Musical notations and printing applications:
+
+Allows writing music using traditional musical notation. User can play and
+print music on paper for live performance or publication.
+
+3) Synthesizer path editor and librarians:
+
+Allows information storage of different synthesizer patches in the
+computer’s memory and disk drives. Editing of patches in computer.
+
+4) Music education applications:
+
+Teaches different aspects of music using the computer monitor, keyboard
+and other controllers of attached MIDI instruments.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+31
+
+Example
+
+LMMS (Linux MultiMedia Studio) : LMMS is a free, open-source 
+
+software that includes full MIDI functionality, allowing create, edit, 
+
+and manipulate MIDI files. It’s a great tool for MIDI sequencing and 
+
+virtual instrument usage.
+
+MidiEditor
+
+MuseScore : Notation Software
+
+Denemo : music notation program
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+32
+
+Digital Audio
+Digital audio refers to the representation and storage of sound in a
+digital format, where sound waves are converted into a series of
+binary numbers.
+
+This allows audio information to be processed, transmitted, and
+
+stored using computers and digital devices.
+
+Once the analog audio is converted into digital data,
+
+it can be
+processed, manipulated, and stored using digital devices and
+software.
+
+Digital audio data can be edited, mixed, and enhanced using various
+software tools, and it can also be transmitted over digital networks
+or stored on digital media.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+33
+
+Difference between Digital Audio and MIDI
+
+Digital Audio
+
+MIDI
+
+Digital audio represents the actual sound
+waves produced by musical
+instruments or
+voices.
+
+represents musical
+
+instructions and
+MIDI
+control data, not the actual sound itself. It
+carries data that instructs devices on how to
+produce sound.
+
+Digital audio is used to capture, reproduce,
+and manipulate actual sounds
+
+MIDI is used for communication and control
+between musical devices and software
+
+Digital audio is a continuous stream of
+numerical values representing the amplitude
+of sound waves at specific points in time.
+
+MIDI data consists of discrete messages,
+each containing specific information about a
+musical event.
+
+Digital audio files can be quite large,
+especially at higher sampling rates and bit
+depths.
+
+files are typically very small
+
+MIDI
+in size
+because they only contain instructions and
+data about how to play the music, rather than
+the actual sound samples.
+
+In digital audio, you can manipulate and edit
+the actual recorded sound itself.
+
+MIDI editing does not directly affect
+sound source but
+back.
+© Nishchhal Shrestha
+
+the
+rather how it's played
+
+34
+
+2023/08/03
+
+Speech Generation
+Speech is based on spoken languages, which means that it has a semantic
+
+content.
+
+Human beings use their speech organs without the need to knowingly
+
+control the generation of sounds.
+
+Speech can be perceived, understood and generated by humans and by
+
+machines.
+
+Speech signals have two important characteristics that can be used by
+
+speech processing applications:
+
+1. Voiced speech signals have an periodic structure over a certain time
+interval, so that these signals remain quasi-stationary for about 30ms.
+2. The spectrum of some sounds have characteristic maxima also known
+
+as formants occur because of resonances of the vocal tract.
+
+For speech generation, signal must be real-time.
+Generated speech must be understandable and must sound natural.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+35
+
+Basic Notions
+The most important technical terms used in speech analysis are;
+Speech basic frequency means the lowest periodic signal share in the
+
+speech signal. It occurs in voiced sounds.
+
+A phoneme is a member of the set of the smallest units of speech that
+serve to distinguish one utterance from another in a language or dialect.
+Allophones specify variants of a phoneme as a function of its phonetic
+
+environment.
+
+A morpheme is a meaningful linguistic unit whether in free form or bound
+
+form that contains no smaller meaningful parts.
+
+A voiced sound is generated by oscillations of the vocal cords. Voiced
+
+sounds depend strongly on the speaker.
+
+Unvoiced sounds are generated with the vocal cords open. These sounds
+
+are relatively independent of the speaker.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+36
+
+Reproduced Speech Output
+
+ It is a straightforward method of speech output.
+
+ The speech is spoken by a human and recorded and to output the information,
+
+the stored sequence is played out. The speaker can always be recognized.
+
+ The speech can be PCM-coded and stored.
+
+ The Pulse Code Modulation (PCM) samples the speech signal at a fixed rate and
+
+quantizes each sample with a fixed number of bits.
+
+ PCM offers high-quality speech reproduction, but
+
+it also requires high
+
+bandwidth and storage capacity.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+37
+
+Time Dependent Sound Concatenation
+ Speech can be output by concatenating sounds in the time range by
+
+putting speech units like building blocks.
+
+ Individual
+
+speech units are composed of building blocks, where
+
+composition can occur at different levels.
+
+ The individual phones are understand as speech units.
+ Figure 1 shows individual phones of the word crumb.
+ Figure 2 shows the word crumb which consists if an ordered set of
+
+diphones.
+
+ Figure 3 shows the syllable sound of the word crumb through the set of
+
+syllables.
+
+ The best pronunciation of word is achieved through storage of whole
+word. This leads towards synthesis of the speech sequence as in figure 4.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+38
+
+Fig. 1: Phone Sound Concatenation
+
+Fig. 2: Diphone Sound Concatenation
+
+Fig. 3: Syllable Sound
+
+Fig. 4: Word Sound Concatenation
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+39
+
+Frequency Dependent Sound Concatenation
+ Speech generation/output can also be based on a frequency-dependent
+
+sound concatenation, e-g, through a formant-synthesis.
+
+ Formants are frequency maxima in the spectrum of the speech signal.
+ Formant synthesis simulates the vocal tract through a filter.
+ Individual speech elements (e.g., phones) are defined through the
+
+characteristic values of the formants.
+
+ New sound-specific methods provide a sound concatenation with
+
+combined time and frequency dependencies.
+
+ Human speech can be generated using a multi-pole lattice filter. The first
+four or five formants, occurring in human speech are modeled correctly
+with this filter type.
+
+ Using speech synthesis, an existent text can be transformed into an
+
+acoustic signal.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+40
+
+The typical components of a speech synthesis system with time-
+
+dependent concatenation are;
+Step 1: Generation of a Sound Script
+ Performs transcription
+ Text is translated into sound script
+ This process is done using letter-to-phone rules and dictionary of 
+
+exceptions
+
+ User recognizes the formula deficiency in the transcription and 
+
+improves the pronunciation manual
+
+Step 2: Generation of Speech 
+Sound script is translated into a speech signal.
+Time or frequency dependent concatenation can follow
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+41
+
+Figure: Components of a speech synthesis system with time dependent sound concatenation
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+42
+
+Speech Analysis
+ The primary goal of speech analysis in multimedia systems is to
+
+correctly determine individual words i.e. speech recognition.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+43
+
+Who:
+
+What:
+
+Human speech has certain speaker-dependent characteristics,
+which means that speech input can serve to recognize a speaker.
+A speech signal is input into the system to identify the correct
+speaker. The system has to determine whether or not the speech
+sample belongs to the speaker.
+
+The central issue of speech input is to detect the speech contents
+themselves. A speech sequence is normally input to generate a
+piece of text.
+
+How:
+
+How a speech sample should be studied.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+44
+
+Speech Recognition
+ In combination with speech synthesis, it enables to implement media
+
+transformations.
+
+ The primary quality characteristic of each speech recognition session is
+
+determined by a probability of ≤1 to recognize a word correctly.
+
+ A word is always recognized only with a certain probability with different
+factors like environmental noise, room acoustics, and the physical and
+psychical state of the speaker play an important role.
+
+ A poor recognition rate is p=0.95, which corresponds to five percent
+
+wrongly recognized words.
+
+ With a sentence of only three words, the probability that the system will
+
+recognize all triples correctly drops to p=0.05×0.95× 0.95=0.86.
+
+ This small example shows that a speech recognition system should have a
+
+very high single-word recognition rate.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+45
+
+Fig.: Speech Recognition Principle
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+46
+
+The tasks are distributed to system components by the basic
+
+principle “extract characteristics to reduce data.”
+
+The speech recognition principle compares special characteristics of
+individual utterances with a sentence of previously extracted speech
+elements.
+
+These characteristics are normally quantized for
+
+the speech
+
+sequence to be studied.
+
+The result is compared with existing references to allocate it to one
+
+of the existing speech elements.
+
+Identified utterances can be stored, transmitted, or processed as a
+
+parametrized sequence of speech elements.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+47
+
+Fig.: Speech Recognition Components.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+48
+
+Speech Recognition Principle can be divided into the following steps.
+1. Acoustic and Phonetic Analysis
+
+The first step applies to sound patterns and/or word models.
+
+2. Syntactic Analysis
+
+The second step uses the speech units determined in the first step
+to run a syntactic analysis on them. This process can detect errors in
+the first run. It serves as an additional decision tool because the first
+step does not normally provide a final decision.
+
+3. Semantic Analysis
+
+The third step analyzes the semantics of the speech sequence
+recognized to this point. This step can detect errors from the
+previous decision process and remove them by using another
+interplay with other analytical methods. This step is difficult steps.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+49
+
+Speech Transmission
+ It deals with efficient coding of the speech signal to allow speech/sound
+
+transmission at low transmission rates over networks.
+
+ The goal is to provide the receiver with the same speech/sound quality as
+
+was generated at the sender side.
+
+ Some principles that are connected to speech generation and recognition
+
+are;
+Signal Form Coding
+Source Coding In Parametrized Systems
+Recognition And Synthesis Systems
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+50
+
+Signal Form Coding
+It considers no speech-specific properties and parameters.
+The goal is to achieve the most efficient coding of the audio signal.
+The data rate of a PCM-coded stereo-audio signal with CD-quality
+requirements is: 1,411,200 bits/s Telephone quality, in comparison to
+CD-quality, needs only 64 Kbit/s.
+
+Using Difference Pulse Code Modulation (DPCM), the data rate can
+
+be lowered to 56 Kbits/s without loss of quality.
+
+Adaptive Pulse Code Modulation (ADPCM) allows a further rate
+
+reduction to 32 Kbits/s.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+51
+
+Source Coding in Parametrized Systems
+Parameterized systems work with source coding algorithms.
+Here, the specific speech characteristics are used for data rate reduction. eg.
+
+Channel vo-coder which is an extension of a sub-channel coding.
+
+The signal is divided into a set of frequency channels during speech analysis
+
+because only certain frequency maxima are relevant to speech.
+
+Additionally, the differences between voiced and unvoiced sounds are taken into
+
+account.
+
+Voiceless sounds are simulated by the noise generator.
+For generation of voiced sounds, the simulation comes from a sequence of
+pulses. The rate of the pulses is equivalent to the a priori measured basic speech
+frequency.
+
+The data rate of about 3 Kbits/s can be generated with a channel vo-coder;
+
+however the quality is not always satisfactory.
+
+Major effort and work on further data rate reduction from 64 Kbits/s to 6 Kbits/s
+is being conducted, where the compressed signal quality should correspond,
+after a decompression, to the quality of an uncompressed 64 Kbits/s signal.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+52
+
+Fig.: Components of a Speech Transmission System Using Source Encoding
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+53
+
+Recognition and Synthesis Systems
+There have been attempts to reduce the transmission rate using pure
+
+recognition/synthesis methods.
+
+Speech analysis (recognition) follows on the sender side of a speech
+transmission system and speech synthesis (generation) follows on
+the receiver side.
+
+Only the characteristics of the speech elements are transmitted.
+For example, the speech elements with their characteristics are the
+
+formants with their middle frequency bandwidths.
+
+The frequency bandwidths are used in the corresponding digital filter
+
+which reduce the data rate down to 50 bits/s.
+
+The quality of the reproduced speech and its recognition rate are not
+
+acceptable by today's standards.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+54
+
+Fig.: Components of a Recognition-Synthesis System for Speech Transmission
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+55
+
+Achieved Quality
+One of the most important aspects of speech and audio transmission
+in multimedia systems is the minimal achievable data rate in a
+defined quality.
+
+A data rate of less than 8Kbit/s for telephone quality can be
+
+achieved.
+
+Figure below relates the audio quality to the number of bits per
+
+sampling value.
+
+This ratio provides an excellent CD quality at a reduction of 16 bits
+per sampling value to 2 bits per sampling value, which means that
+only one eighth of the actual data rate is required to achieve this
+quality.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+56
+
+Fig.: Quality of Compressed Speech in Relation to the Compressed Signal’s Data Rate.
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+57
+
+THANK YOU
+
+2023/08/03
+
+© Nishchhal Shrestha
+
+58
+
+

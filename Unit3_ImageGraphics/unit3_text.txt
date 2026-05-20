@@ -1,0 +1,1521 @@
+Unit 3 
+Images and Graphics
+
+Digital Image
+ Image is the spatial representation of an object.
+ It may be 2D or 3D scene or another image.
+ Images may be real or virtual.
+ It can be abstractly thought of as continuous function
+
+defining usually a rectangular region of plane.
+
+Example:
+
+Recorded image- photographic, analog video signal or
+in digital format
+Computer vision- video image, digital image or picture
+Computer graphics- digital image
+Multimedia- deals about all above formats
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+2
+
+Representation
+ A digital image is represented by a matrix of numeric values
+
+each representing a quantized intensity value.
+
+ When I
+
+is a two-dimensional matrix, then I(r, c) is the
+intensity value at the position corresponding to row r and
+column c of the matrix.
+
+ The points at which an image is sampled are known as
+
+picture elements, or pixels.
+
+ The pixel values of intensity images are called gray scale
+
+levels.
+
+ If there are just two intensity values (e.g., black and white),
+they are represented by the numbers 0 and 1. Such images
+are called binary-valued images.
+
+ When 8-bit integers are used to store the intensity values,
+
+the gray levels range from 0 (black) to 255 (white).
+ The accuracy of original image is affected by resolution.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+3
+
+ Digital images are often very large, because a number of
+bits (e.g., 8 bits for 256 discrete gray levels) are required
+for each pixel, and a large number of pixels (e.g., 640 X
+480) are required for representing the images.
+
+ An image is represented by its dimensions (height and
+
+width) based on the number of pixels.
+
+ For example, if the dimensions of an image are 500 x 400
+(width x height), the total number of pixels in the image is
+200000.
+
+ The smallest element on a digital image is known as a
+
+pixel i.e. a picture element.
+
+ A digital image consists of a (usually rectangular) matrix of
+
+pixels.
+
+ This pixel is a point on the image that takes on a specific 
+
+shade, opacity or color. 
+
+ It is usually represented in one of the following:
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+4
+
+ Grayscale
+
+A pixel is an integer with a value between 0 to 255 (0 is
+completely black and 255 is completely
+
+white).
+
+ RGB
+
+A pixel is made up of 3 integers between 0 to 255
+(the
+integers represent the intensity of red, green, and blue).
+
+ RGBA
+
+It is an extension of RGB with an added alpha field, which
+represents the opacity of the image.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+5
+
+Depth : The depth of ail image is the number of bits used to represent
+
+1-bit :
+4-bit :
+8-bit :
+
+image,
+
+each pixel.
+black-and-white
+image.
+also
+can represent 16 colors, used in low resolution screens(EGA/VGA)
+can have 256 colors. The 256 color linages are often known as
+indexed color images. The values are actually indexes to a table of
+many more different colors. For example. Color 3 is mapped to
+(200, 10, 10).
+
+bitmap
+
+called
+
+8-bit (grey) : 256 grey-levels. The image contains only brightness/intensity data
+
+without color information.
+
+16-bit : can have 65536 colors, also known as hi-color
+
+in Windows systems.
+The 16 bits are divided into 5 bits for RED. 6 bits for GREEN and 5
+bits for BLUE
+
+24-bit : 224 = 16,777,216 color's, true color. Each byte is used to represent
+the intensity of a primary color RED, GREEN and BLUE. Each color
+can have 256 different levels.
+
+32-bit : 232 = 4 . 294, 907 290 (4G). Usually, 3 bytes are used to represent the
+
+three primary colors and the fourth byte is used as the alpha channel
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+6
+
+Intensity
+If n bit integers are used to store each pixel’s intensity value, 2n
+different intensities (colors) are possible numbered from 0 to 2n-1.
+
+Image resolution
+It depends on the distance between pixel grids and imaging system
+also (persistence and spot profile).
+
+Image file-size
+It depends on total number of pixels and no. of bits per pixel
+(quantization).
+
+Image file size = W*L*n
+where
+
+W = width (pixels)
+L = length or height (pixels)
+n = number of bits per pixel
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+7
+
+Image Formats
+Image formats are basically of two kinds:
+1) Captured Image Format
+ This is the format that comes out from an image frame
+
+grabber, such as VideoPix card, Parallax XVideo, etc.
+
+ It is specified by mainly two parameters:
+
+Spatial Resolution (specified by pixel × pixel)
+Color encoding (specified by bits per pixel)
+
+ Both these parameter values depend on hardware and
+
+software for the input/output of images.
+
+ For example, for image capturing on a SPARCstation, the
+
+VideoPix card and its software are used.
+
+ The spatial resolution is 320 X 240 pixels and the color
+can be encoded with 1-bit (a binary image format), 8-bit
+(color or grayscale) or 24-bit (color-RGB)
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+8
+
+2) Stored Image Format
+ For storing an image, a two-dimensional array of values is
+used in which each value represents the data associated
+with a pixel in the image.
+
+ For a bitmap, this value is a binary digit.
+ For a color image (pixmap), the value may be a collection
+
+of:
+Three numbers representing the intensities of the red,
+green and blue components of the color at that pixel.
+Three numbers that are indices to tables of the red,
+
+green and blue intensities.
+
+A single number that is an index to a table of color
+
+triples.
+
+An index to any number of other data structures that
+
+can represent a color.
+
+Four or five spectral samples for each other.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+9
+
+Each pixel may have other information associated
+with it; e.g., three numbers indicating the normal to
+the surface drawn at that pixel.
+
+Information associated with the image as a whole,
+e.g., width, height, depth, name of the creator, etc.
+may also have to be stored.
+
+The image may be compressed before storage for
+
+saving storage space.
+
+Some current image file formats for storing images
+include GIF, X11 Bitmap, Sun Rasterfile, PostScript,
+IRIS, JPEG, TIFF, etc.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+10
+
+Vector Drawings
+ Vector Drawings are completely computer generated also
+known as object oriented graphics as they consist of
+objects such as shapes.
+
+ Vectors are used to create graphics such as interface
+elements (banners, buttons) text, line art and detailed
+drawings (plans, maps).
+
+ Effects can be added to vector graphics to add realism,
+
+but need to be converted to bitmaps.
+
+ Vectors don’t consist of pixels. Instead, they are made up
+
+of co-ordinates, shapes, line, and color data.
+
+ They aren’t resolution dependent.
+ Vector graphics can be scaled without losing their quality.
+ Vectors are also easier to edit.
+ In comparison to bitmaps, vectors have nice clean edges.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+11
+
+ Some image file formats are Bitmap (BMP), Graphics
+Interchange Format (GIF), Joint Photographic Experts Group
+(JPEG), Exchangeable Image File (Exif), Portable Network
+Graphics (PNG), Tag Image File Format (TIFF) etc.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+12
+
+Graphics Format
+ Graphic image formats are specified through graphics
+
+primitives and their attributes.
+ Graphic primitive
+
+line, rectangle, circle, ellipses, specification 2D and 3D
+objects.
+
+ Graphic attribute
+
+line style, line width, color.
+
+ Graphics
+
+formats
+
+image
+represent a higher
+representation, i.e., they are not represented by a pixel matrix
+initially.
+
+level of
+
+ Graphics types are;
+
+ PHIGS (Programmer’s Hierarchical Interactive Graphics)
+ GKS (Graphical Kernel System)
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+13
+
+Advantages
+Reduction of the graphical image data
+Easier manipulation of graphical images
+Disadvantages
+Additional conversion step from graphical primitives
+
+and attributes to its pixel representation
+
+Difference between
+1) Raster graphics vs Vector Graphics
+2) Bitmap vs Vector Graphics
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+14
+
+Computer Image Processing
+ Image processing is the process of transforming an image into
+a digital form and performing certain operations to get some
+useful information from it.
+
+ The image processing system usually treats all images as 2D
+signal
+
+predetermined
+
+applying
+
+certain
+
+signals when
+processing methods.
+
+ Computer image processing comprises of image synthesis
+
+(generation) and image analysis (recognition).
+
+ Two methods used for image processing are analogue and
+
+digital image processing.
+
+ Analogue image processing can be used for the hard copies
+
+like printouts and photographs.
+
+ Digital image processing techniques help in manipulation of
+
+the digital images by using computers.
+
+ Image processing has mainly three phases as pre-processing,
+enhancement and display, information extraction of image.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+15
+
+Dynamics in Graphics
+
+Graphics are not confined to static pictures.
+
+Dynamic graphics means
+
+simulating motion or
+
+movement using the computer.
+
+It may be multiple plots linked by time frame.
+
+Pictures can be dynamically varied. (e.g. the portion
+
+of the total scene in view, amount of detail shown,
+
+etc. of an animation can be controlled by the user. )
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+16
+
+ Dynamics can be of two kinds:
+
+1. Motion Dynamics:
+
+ Objects can be moved and enabled with respect to a
+
+stationary observer.
+
+ The object can remain stationary and the view around it
+
+can move.
+
+ Both the objects and the camera can move.
+
+2. Update Dynamics:
+
+ Update Dynamics is the actual change of the shape, color,
+
+or other properties of the objects being viewed.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+17
+
+Framework of Interactive Graphics Systems
+ In interactive Computer Graphics, user have some
+controls over the picture, i.e., the user can make any
+change in the produced image.
+
+ Interactive
+
+Computer Graphics
+
+require
+
+two-way
+
+communication between the computer and the user.
+ A User can see the image and make any change by
+
+sending his command with an input device.
+
+ Advantages:
+
+ Higher Quality
+ More precise results or products
+ Greater Productivity
+ Lower analysis and design cost
+ Significantly enhances our ability to understand data and
+
+to perceive trends.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+18
+
+The framework of interactive graphics systems have
+following three components:
+1) Application Model
+It represents the data or objects to be pictured on
+
+the screen.
+
+It typically stores descriptions of primitives that
+define the shape of components of the object, object
+that
+attributes
+describe how the components fit together.
+
+relationships
+
+connectivity
+
+and
+
+It is stored in an application database.
+The model
+
+is application-specific and is created
+
+independently of any display system.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+19
+
+2) Application Program
+It converts the description of the primitives from
+the application model into the procedure calls or
+commands the graphics system uses to create an
+image.
+
+This conversion involves two steps:
+
+1. Extraction of the portions to be viewed (from
+the application database) using some selection
+or query system
+
+2. Conversion of the extracted geometry into
+
+proper format.
+
+Hence, the application program produces views
+by sending to the graphics system, a series of
+graphics output commands.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+20
+
+3) Graphics System
+The graphics system is an intermediary between the
+
+application program and the display hardware.
+It is responsible for actually producing the picture.
+It performs two kinds of transformations:
+
+1) Output
+
+transformations (from objects in the
+
+application model to a view of the model)
+
+2) Input
+
+transformations
+application program inputs
+application to make changes
+and/or/picture)
+
+(from user actions
+that
+
+to
+cause the
+in the model
+
+The application program consists of a graphics
+subroutine library or package, which includes output
+subroutines corresponding to various primitives,
+attributes and other elements.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+21
+
+Graphics Input/output Hardware
+
+Graphics hardware receives input from interaction devices
+
+and outputs images to display devices.
+
+Input Hardware
+
+ Modern graphical
+
+input devices include mice (with or
+
+without cables), tablets, and transparent, highly sensitive
+
+screens.
+
+ Input devices that allow three-dimensional or higher-
+
+dimensional
+
+input values (degrees of
+
+freedom),
+
+in
+
+addition to the x and y positions on the screen are
+
+trackballs, spaceballs, or data gloves.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+22
+
+1) Trackball
+ Some trackball models available today rotate
+around the vertical axis in addition to the two
+horizontal axes, but there is no direct relationship
+between hand movements on the device and the
+corresponding movement in 3D space.
+
+2) Spaceball
+ It is a solid ball positioned on an elastic base.
+ Pressing or pulling the ball in any direction produces
+
+a 3D translation and a 3D orientation.
+
+ The directions of movement correspond to the
+user’s attempts to move the solid ball although the
+hand does not actually move.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+23
+
+3) Data Glove
+It records hand position and orientation as well as
+
+finger movements.
+
+It is a glove covered with small, lightweight sensors.
+Each sensor is a short length of fiber-optic cable,
+with a Light-Emitting Diode (LED) at one end and a
+photo- transistor at the other.
+
+Wearing the data glove, a user can grasp objects,
+
+move and rotate them and then release them.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+24
+
+Graphics Output
+ Output from the graphics hardware is displayed through
+
+the output devices such as raster displays.
+
+ Raster displays have a display controller, which can be a
+receives and interprets
+that
+software
+a
+
+hardware component
+commands or
+sequences of output
+component of the graphics library package.
+
+ Raster displays store display primitives in a refresh buffer
+
+in terms of their component pixels.
+
+ The complete image on a raster display is formed from
+the raster, which is a set of horizontal raster lines (rows
+of pixels).
+ The raster
+
+stored as a matrix of pixels
+
+thus
+
+is
+
+representing the entire screen area.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+25
+
+The entire image is scanned out sequentially by the
+image display subsystem, called the video controller.
+An important property of raster displays is the
+
+refresh rate, which is 60 Hz or higher.
+
+Raster displays can be used for areas filled with solid
+
+colors or patterns.
+
+Also, the refresh process
+
+is independent of the
+
+image complexity.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+26
+
+Fig.: Raster Scan
+
+Fig.: Architecture of Raster Display 
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+27
+
+Dithering
+ Dithering is a process used in output devices (monitor screens
+and some printers) to produce shades of gray or tints of
+colors.
+
+ The idea is to visually produce an effect on the image that is
+as close to the original image as possible but using less color.
+ It is a process used to expand the range of available intensity.
+ Dithering uses the eye’s capability for spatial
+integration,
+which means that if we view a very small area from a
+sufficiently large viewing distance, our eyes average fine detail
+within the small area and record only the overall intensity of
+the area.
+
+ Dithering is a process of creating the illusion of new colors 
+
+and shades by varying the pattern of dots. 
+
+ Dithering is usually called halftoning, and shades of gray are 
+
+called halftones.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+28
+
+Grey valued image
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+29
+
+ A simple example is an image with only black and white
+pixels palette. By combining black and white pixels in
+complex patterns a graphic system, program like adobe
+Photoshop can create the illusion of gray values.
+
+ Most images are dithered in diffusion or randomized
+pattern to diminish the harsh transition from one color to
+another.
+
+ Dithering also reduces the overall sharpness of an image
+and it often introduces a grainy pattern in the image.
+
+ Dithering uses two techniques:
+
+Clustered-dot ordered dithering (halftoning)
+Dispersed-dot Ordered Dithering
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+30
+
+1) Clustered-dot ordered dithering (halftoning)
+ Four adjacent pixels are used for presenting the desired
+
+intensity of a single color.
+
+ By illuminating none, any one, two, three or all four of the
+adjacent pixels, different intensities of the color are displayed.
+ The dither matrix can be used to represent the patterns used.
+ This technique is used in devices that are not able to display
+
+individual dots (e.g., laser printers).
+
+Fig.: Five Intensity Levels Approximated with Two 2*2 Dither Patterns 
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+31
+
+2) Dispersed-dot Ordered Dithering
+This technique is used for devices such as CRT
+
+displays that can display individual dots.
+
+Using the 2X 2 dither pattern, a color CRT display can
+
+present 125 colors as follows:
+
+Each pattern can display five intensities for each
+color (Red, Green or Blue), by using the halftone
+patterns as in clustered-dot ordered dithering. Hence
+total number of resultant intensities = 5 X 5 X 5 = 125
+color combinations.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+32
+
+Thresholding value used
+
+halftoning
+
+Ordered Dithering
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+33
+
+Source:  https://www.crisluengo.net/archives/355/
+
+Image Analysis
+Image analysis is concerned with techniques for
+
+extracting descriptions of objects from images.
+
+Image analysis involves activities where the different
+properties of the image, its orientation and other
+data related to it is extracted, evaluated, compared
+in order to get some result.
+
+It may deal with calculating the intensity, hue,
+saturation of
+and
+image,
+identification of noise, detection of patterns or
+recognition of the image itself.
+
+centroid,
+
+the
+
+the
+
+Image analysis has importance in several areas such
+aerial
+as
+surveillance photographs, medicine, machine vision
+etc.
+
+criminology, biometrics,
+
+analysis of
+
+Some application area are as follows;
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+34
+
+ Aerial surveillance photographs 
+ Slow scan images of the moon or of planets gathered from 
+
+space probes
+
+ Television images taken from an industrial robot’s visual 
+
+sensor
+
+ X-ray images and computerized axial tomography (CAT) scans
+ Image Enhancement 
+
+ It deals with improving image quality by eliminating noise 
+(extraneous or missing pixels) or by enhancing contrast.
+
+ Pattern Detection and Recognition
+
+ It deals with detecting and clarifying standard patterns and 
+
+finding distortions from these patterns.
+
+ Scene Analysis and Computer Vision
+
+ It deals with recognizing and reconstructing 3D models of a 
+
+8/14/2023
+
+scene from several 2D images.
+
+© Nishchhal Shrestha
+
+35
+
+Image Recognition
+ To fully recognize an object in an image means knowing that
+there is an agreement between the sensory projections and
+the observed image.
+
+ Agreement between the observed spatial configuration and
+following
+
+projections
+
+expected
+
+sensory
+
+require
+
+the
+capabilities.
+
+ Infer explicitly or
+
+implicitly an object’s position and
+
+orientation from the spatial configuration.
+ This requires the capability to infer which pixels are parts
+features such as special
+
+of
+markings, curves, lines, etc. have to be distinguished.
+
+the object. Also, object
+
+ Confirm that the inference is correct.
+
+ This depends on matching the distinguishing image
+
+features with corresponding object features.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+36
+
+Image recognition is usually performed on digital
+
+images that are represented by a pixel matrix.
+
+The only
+
+information available to an image
+recognition system is the light intensities of each
+in relation to its
+pixel and the location of a pixel
+neighbors.
+
+Image recognition systems must recover information
+that enables objects to be located and recognized
+A recognition methodology have following six steps:
+
+image formatting, conditioning, labelling, grouping,
+extracting and matching.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+37
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+38
+
+Fig.: Steps Involved in Image Recognition.
+
+1) Image Formatting
+It refers to capturing an image from a camera and
+
+bringing it into a digital form.
+
+It is the process of generating a digital representation
+
+of an image in the form of pixels.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+39
+
+Fig.: Observed Image 
+
+2) Conditioning
+The
+
+image usually
+
+some unwanted
+variations or noise that makes the recognition
+process difficult and complex.
+
+contains
+
+Conditioning is a process in which the image are
+eliminated or suppressed so that they do not have
+influence over the recognition process.
+
+Conditioning estimates the informative pattern on
+
+the basis of the observed image.
+
+Conditioning is typically applied uniformly and is
+
+context-independent.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+40
+
+3) Labeling
+The object of
+
+interest usually exhibit some
+pattern or structure dependent on the spatial
+position and the connectivity of the individual
+pixels.
+
+Labelling determines in what kinds of spatial
+
+events each pixel participates.
+
+Edge Detection is an example of labeling in which
+is
+
+the object of
+
+interest
+
+the boundary of
+determined.
+
+An edge is said to occur at a point in the image if
+value
+
+some
+discontinuously at that point. eg. Intensity edge
+
+attribute
+
+changes
+
+image
+
+in
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+41
+
+It may result in locating many edges of which some
+may not be the part of object of interest so they
+need to be filtered or ignored.
+
+An ideal edge, in one dimension, may be viewed as a
+step change in intensity i.e. a step between high-
+valued and low-valued pixels.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+42
+
+Fig.: One Dimensional Edge
+
+ Edge detection recognizes many edges, but not all of them are
+
+significant.
+
+ So another labelling operation must occur after edge detection i.e.
+
+thresholding.
+
+ Thresholding specifies which edges should be accepted and which
+
+should not.
+
+ The thresholding operation filters only the significant edges from
+
+the image and labels them and other edges are removed.
+
+ Other labelling operations are corner finding and identification of
+
+pixels that participate in various shape primitives.
+
+Fig.: Edge Detection of Image 
+
+Fig.: Thresholding the Image 
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+43
+
+4) Grouping
+ Grouping involves arranging the pixels or the events (e.g. edge)
+so that they produce some meaningful shape and structure.
+calculation
+
+operation may
+neighborhood, connectivity and adjacency of the pixels.
+
+grouping
+
+involve
+
+ The
+
+of
+
+ The edges may be grouped into lines (line fitting operation),
+curves may be grouped to form circle or any other structure.
+ It may result in identifying the pixels of interest or creation of
+
+data structures of spatial event.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+44
+
+Fig.: Line-fitting of the image 
+
+5) Extracting
+ Extraction is a process in which the data and attributes
+
+related to the images are computed or calculated.
+
+ It ends up creating a list of pixel properties like
+centroid, angular orientation, intensity, spatial position
+etc.
+
+ The groups are evaluated for regions. e.g. if the group
+is an arc, average curvature is a candidate property.
+ Extraction can also measure topological or spatial
+relationships between two or more groupings. eg. an
+two
+extracting operation may make explicit
+groupings touch, or are spatially close, or that one
+grouping is above another.
+
+that
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+45
+
+6) Matching
+ Matching is the phase in which the image under
+consideration is related with some pre-defined object,
+properties, shape or structure.
+
+ Matching may involve template matching in which the
+templates are already stored in the database and the
+image under consideration is compared with it or it
+may involve complex neural process to identify and
+classify the image.
+
+ It is the matching operation that determines the
+interpretation of some related set of image events,
+associating these events with some given three-
+dimensional object or two-dimensional shape.
+
+ eg.
+
+the
+tem- plate matching, which compares
+examined pattern with stored models (templates) of
+known patterns and chooses the best match.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+46
+
+Fig.: Image Recognition Steps
+
+Source:- https://www.slideshare.net/NimishaT1/multimediaimage-recognition-steps
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+47
+
+Image Transmission
+ Image transmission takes into account transmission of digital
+
+images through computer networks.
+
+ There are several requirements on the networks when images
+
+are transmitted.
+ The network must accommodate bursty transport data,
+because image transmission is bursty (due to large image
+sizes).
+
+ Transport should be reliable.
+ Time-dependence is not dominant as in audio/video
+
+transmission.
+
+ Image size depends on the image representation format used
+
+for transmission.
+ The formats are;
+
+ Raw image data transmission
+ Compressed image data transmission
+ Symbolic image data transmission
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+48
+
+Raw Image Data Transmission
+
+ The image is generated through as video digitizer and
+
+transmitted in its digital format.
+
+ The image size is calculated as:
+
+Size = Spatial Resolution X Pixel Quantization
+
+ For example, the transmission of an image with a
+
+resolution of 640 X 480 pixels and pixel quantization of 8
+
+bits per pixel requires
+
+640 X 480 X 8 = 2457600 bits
+
+=307,200 bytes
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+49
+
+Compressed Image Data Transmission
+
+The image is generated through a video digitizer and
+
+compressed before transmission.
+
+Methods such as JPEG or MPEG are used for
+
+compression.
+
+The reduction of
+
+image size depends on the
+
+compression method and compression rate.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+50
+
+Symbolic Image Data Transmission
+
+ The image is
+
+represented through symbolic data
+
+representation as image primitives (e.g., 2D or 3D
+
+geometric representation), attributes and other control
+
+information.
+
+ This image representation method is used in computer
+
+graphics.
+
+ Image size is equal to the structure size, which carries the
+
+transmitted symbolic information of the image.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+51
+
+Color System in Multimedia
+
+ Color is a vital component of multimedia.
+
+ Color management is both a subjective and a technical
+
+exercise because color is a physical property of light, but
+
+color perception is a human physiological activity.
+
+ Choosing a right color or color combination involves
+
+many trials and aesthetic judgement.
+
+ Colour is the frequency/wave-length of a light wave
+
+within the narrow band of the electromagnetic spectrum
+
+(380 — 760nm) to which the human eye responds.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+52
+
+1) RGB Color Model
+ This is probably the most popular color model used in
+
+computer graphics.
+
+ It is an additive system in which varying amount of the three
+primary colors, red, green and blue are added to black to
+produce new colors.
+
+ RGB is the imagination of three light sources of the primary
+
+colors shine on a black surface.
+
+ By varying the intensity of the lights different colors will
+
+produced.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+53
+
+2) CMY Colour Model
+ This model is based on the light absorbing quality of inks printed on
+
+paper.
+
+ Combining three primary color pigments Cyan, Magenta and Yellow
+
+should absorb all light , thus resulting in black.
+
+ It is a subtractive model.
+ The value of each primary color is assigned a percentage from the
+
+lightest (0%) to the darkest (100%).
+
+ Because all
+
+inks contain some impurities, three inks actually
+produce a muddy brown, a black color is added in printing process,
+thus CMYK model.
+
+ The primary colors in RGB and CMY models are complementary
+
+colors.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+54
+
+3) HSB Colour Model
+
+ This model is based on the human perception of color.
+
+ The three fundamental characteristics of HSB colors are;
+
+1) Hue : It is the wavelength of the light. Hue is often identified by
+
+the name of the color. It is measured as a location on the
+
+standard color wheel as a degree between 0° to 360°.
+
+2) Saturation : It is the strength or purity of the color. It represents
+
+the amount of gray in proportion to the hue and is measured as
+
+a percentage from 0% (gray) to 100% (fully saturated).
+
+3) Brightness : It is the relative lightness or darkness of the color. It
+
+is measured as a percentage from 0%(black) to 100% (white).
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+55
+
+4) YUV Colour Model
+
+ This model is widely used in encoding color for use in television and
+
+video.
+
+ The theory behind this model
+
+is that human perception is more
+
+sensitive to brightness than any chrominance information so a more
+
+suitable coding distinguishes between luminance and chrominance.
+
+ This also produces a system that is compatible with black-and-white TV
+
+systems.
+
+ The Y-signal encodes the brightness information.
+
+ Black-and-white television system will use this channel only.
+
+ The U and V channels encode the chromatic information.
+
+ The resolution of the U and V channels is often less than the Y channel
+
+for the reason of reducing the size.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+56
+
+Gamut
+ The gamut of a color system is the range of colors that can be
+
+displayed or printed.
+
+ The spectrum of colors that can be viewed by human eye is
+
+wider than any method of reproducing color.
+ Different color models have different gamut.
+ The CMYK model is smaller than RGB model.
+ On the left is a Chromaticity Diagram which illustrates gamut
+
+of RGB and CMYK color systems.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+57
+
+Color Palette
+ A color palette refers to the full range of colors that can be
+displayed on a device screen or other interface or in some
+cases a collection of colors and tools for use in paint and
+illustration programs.
+
+ The color palette reveals a lot about the electronic design of
+the device or technology, and its visual capabilities for human
+users.
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+58
+
+THANK YOU
+
+8/14/2023
+
+© Nishchhal Shrestha
+
+59
+
+

@@ -1,0 +1,59 @@
+{
+  "title": "Multimedia Computing Lab Report",
+  "subtitle": "Processing Multimedia Files (FFmpeg) and Image Compression (cwebp)",
+  "sections": [
+    {
+      "heading": "1. Theory: Working with Processing Multimedia Files",
+      "content": "FFmpeg is a powerful, open-source command-line tool used for processing multimedia files. It includes a vast suite of libraries and programs for handling video, audio, and other multimedia streams. The theoretical basis centers around decoding inputs into uncompressed frames, applying designated transformations or edits via mathematical filters, and re-encoding them into a specified format. This ensures precise manipulation, automated processing workflows, and comprehensive support for virtually all mainstream multimedia codecs."
+    },
+    {
+      "heading": "2. Steps for Video Processing Experiments",
+      "content": [
+        "1. Conversion (MP4 to AVI/MKV): Execute 'ffmpeg -i video.mp4 video.avi' and 'ffmpeg -i video.mp4 video.mkv' to transcode the video container formats.",
+        "2. Compression of Video Size: Execute 'ffmpeg -i input.mp4 -vcodec libx264 -crf 28 output.mp4' to selectively apply lossy compression using a Constant Rate Factor.",
+        "3. Adjust Video Quality: Execute 'ffmpeg -i input.mp4 -b:v 1M -s 1280x720 output.mp4' to change output resolution and forcibly lock a specific video bitrate limit.",
+        "4. Trim/Extract Video Part: Execute 'ffmpeg -i input.mp4 -ss 00:00:10 -t 00:00:20 -c copy output.mp4' for rapid, lossless trimming without needing to re-encode the entire media.",
+        "5. Merging Multiple Videos: Create a 'list.txt' with relative file paths, then sequentially merge them via 'ffmpeg -f concat -i list.txt -c copy output.mp4'.",
+        "6. Overlay Image (Watermark/Timestamp): Execute 'ffmpeg -i video.mp4 -i logo.png -filter_complex \"overlay=W-w-10:H-h-10\" output.mp4' to inject and position a transparent image watermark.",
+        "7. Working with Filters: Execute 'ffmpeg -i input.mp4 -vf colorchannelmixer=.3:.4:.3:0:.3:.4:.3:0:.3:.4:.3 output_bw.mp4' to implement grayscale adjustments, or manipulate contrast metrics.",
+        "8. Extract Audio/Video: Distinctly execute 'ffmpeg -i input.mp4 -vn -acodec copy audio.aac' for audio tracks, and 'ffmpeg -i input.mp4 -an -vcodec copy video.mp4' for visual tracks.",
+        "9. Combining Audio and Video: Execute 'ffmpeg -i video.mp4 -i audio.mp3 -c:v copy -c:a aac output.mp4' to synchronously mux independently separated tracks into one file.",
+        "10. Create Slideshow from Images: Execute 'ffmpeg -framerate 1 -i img%03d.jpg -c:v libx264 -r 30 -pix_fmt yuv420p output.mp4' to weave consecutive images into motion structures.",
+        "11. Adding Subtitle: Execute 'ffmpeg -i video.mp4 -i sub.srt -c copy -c:s mov_text output.mp4' to embed textual captions seamlessly into the resultant container.",
+        "12. Create Animated GIF: Execute 'ffmpeg -i video.mp4 -vf \"fps=10,scale=320:-1:flags=lanczos\" -loop 0 output.gif' to form infinitely looping, low-rate web graphics.",
+        "13. Extracting Video Frame: Execute 'ffmpeg -i video.mp4 -ss 00:00:05 -frames:v 1 thumbnail.jpg' to capture a static keyframe snapshot at a given timestamp.",
+        "14. Add Slow Motion Effect: Execute 'ffmpeg -i input.mp4 -filter:v \"setpts=2.0*PTS\" output.mp4' to mathematically alter presentation timestamps, halving structural speed."
+      ]
+    },
+    {
+      "heading": "3. Steps for Audio Processing Experiments",
+      "content": [
+        "1. Conversion (MP3 to WAV): Execute 'ffmpeg -i audio.mp3 audio.wav' to decode a lossy algorithm output into pure uncompressed wave samples.",
+        "2. Adjust Audio Quality: Execute 'ffmpeg -i input.mp3 -b:a 128k -ar 44100 output.mp3' to normalize output to standard CD acoustic characteristics via frequency definitions.",
+        "3. Audio Filters: Execute 'ffmpeg -i input.mp3 -af \"loudnorm\" output.mp3' for uniform normalization, or filter noise segments using specialized 'highpass=f=200' strings."
+      ]
+    },
+    {
+      "heading": "4. Theory: Image Compression Using cwebp",
+      "content": "cwebp is an official, optimized command-line encoder formulated for compressing standard image structures (like JPEG, PNG, TIFF) into the WebP format. WebP successfully incorporates both lossy methodologies and lossless predictive compression paradigms, typically rendering file outputs 25-34% smaller on a categorical basis compared to mature formats with no perceptible distortions. This intricate compression theory involves employing complex block-based transformations, entropy mathematical coding loops, and spatial trajectory predictions."
+    },
+    {
+      "heading": "5. Steps for cwebp Experiments",
+      "content": [
+        "1. Basic Image Conversion: Execute 'cwebp input.jpg -o output.webp' and 'cwebp input.png -o output.webp' directly alongside default parameters.",
+        "2. Quality Levels Conversion: Execute 'cwebp -q 50 input.jpg -o output.webp' to forcefully restrict internal compression to a metric integer bounds scaled from 0 through 100.",
+        "3. Image Compression (Lossy vs Lossless): Execute 'cwebp -lossless input.png -o expected.webp' to execute true bit-for-bit lossless compression preservation.",
+        "4. Image Resize During Conversion: Execute 'cwebp -resize 800 600 input.jpg -o output.webp' to concurrently scale the raw structural height and pixel layout width alongside payload compression.",
+        "5. Compare JPEG vs WebP: Configure a primitive '<img src=...>' HTML testing document loading parallel assets sequentially. Utilize modern browser diagnostic DevTools (Network layer) filtering metrics on loading transfer durations and byte aggregation amounts."
+      ]
+    },
+    {
+      "heading": "6. Discussion",
+      "content": "Throughout testing cycles involving structural transcoding modifications, ffmpeg displayed exceptional operational stability against virtually every media file type thrown. Simple stream re-evaluations such as rapid trimming were profoundly instantaneous relying on the '-c copy' logic flags specifically meant to bypass total re-encoding overheads. Alternatively, composite commands involving '-filter_complex' mathematically demonstrated higher CPU thresholds. In conjunction, cwebp yielded extremely positive net asset margins. Using standard photographic subjects revealed noticeable pixel payload compressions against pure PNG iterations without artificially triggering macroblock fragmentations. It successfully outlined the core industry tradeoff balancing slight compilation time increases for massive persistent local network cache benefits."
+    },
+    {
+      "heading": "7. Conclusion",
+      "content": "In summation, deploying native CLI interactions via FFmpeg and cwebp fulfilled exhaustive experimental prerequisites accurately. FFmpeg facilitated infinitely scalable parameter handling permitting detailed video extraction combinations, timing alterations, and strict audio filters under highly reproducible string conditions. Furthermore, WebP generation utilizing the core cwebp engine effectively reinforced current web standard architectures emphasizing maximal efficiency reductions via predictive formatting structures. Collectively, possessing both algorithmic manipulation domains establishes professional foundational strategies to optimize modern application interfaces."
+    }
+  ]
+}

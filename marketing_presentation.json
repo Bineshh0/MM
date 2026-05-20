@@ -1,0 +1,90 @@
+{
+    "title": "Multimedia in Marketing & Advertising",
+    "subtitle": "Applications of Multimedia Systems\nCourse: CSC319 (Multimedia Computing)",
+    "slides": [
+        {
+            "title": "Introduction",
+            "content": [
+                "Multimedia adds a new dimension to traditional marketing by integrating Text, Audio, Graphics, Animation, and Video.",
+                "It transforms passive viewing into active engagement.",
+                "Key Concept: 'The medium is the message' - providing immersive brand experiences."
+            ]
+        },
+        {
+            "title": "Core Multimedia Components in Ads",
+            "content": [
+                "Text: Catchy headlines, typography, Kinetic Typography (moving text).",
+                "Graphics: Logos, product photography, vector illustrations.",
+                "Audio: Jingles, sound effects (SFX), voice-overs, background scores.",
+                "Video: Commercials, product demos, testimonials, social media reels.",
+                "Animation: Explainer videos, 3D product renders, motion graphics."
+            ]
+        },
+        {
+            "title": "Why Multimedia? (The Psychology)",
+            "content": [
+                "Retention: People remember 10% of what they read vs. 50% of what they see and hear.",
+                "Engagement: Video content generates 1200% more shares than text and images combined.",
+                "Emotional Connection: Audio and Visuals trigger emotional responses faster than text."
+            ]
+        },
+        {
+            "title": "Application Area 1: Digital Signage & DOOH",
+            "content": [
+                "DOOH = Digital Out-Of-Home advertising.",
+                "Replaces static billboards with dynamic, video-based screens.",
+                "Example: Times Square screens, Airport displays.",
+                "Tech: Centralized Content Management Systems (CMS) push updates instantly."
+            ]
+        },
+        {
+            "title": "Application Area 2: Interactive Multimedia",
+            "content": [
+                "Websites & Landing Pages: Parallax scrolling, embedded video backgrounds.",
+                "Kiosks: Touch-screen product catalogs in retail stores.",
+                "Gamification: 'Advergames' (branded video games) to increase dwell time."
+            ]
+        },
+        {
+            "title": "Application Area 3: AR & VR Marketing",
+            "content": [
+                "Augmented Reality (AR): Virtual 'Try-On' for glasses (Lenskart) or makeup (Sephora).",
+                "Virtual Reality (VR): Immersive car test drives (Audi VR Experience) or real estate tours.",
+                "Benefit: Allows users to experience the product before buying."
+            ]
+        },
+        {
+            "title": "Case Study: Coca-Cola 'Share a Coke'",
+            "content": [
+                "Objective: Connect with millennials on a personal level.",
+                "Multimedia Mix: Personalized labels (Graphics), TV commercials (Video/Audio), Social Media sharing (Interactive).",
+                "Result: 2.5% increase in total sales, millions of social impressions.",
+                "Success Factor: Personalization + shareable visual content."
+            ]
+        },
+        {
+            "title": "Challenges in Multimedia Marketing",
+            "content": [
+                "Bandwidth: High-quality video requires good internet speeds (5G helps).",
+                "Platform compatibility: Content must adapt to Mobile, Desktop, Tablet.",
+                "Cost: High production quality (3D animation, professional video) is expensive."
+            ]
+        },
+        {
+            "title": "Future Trends",
+            "content": [
+                "AI-Generated Content: Personalized video ads created on the fly.",
+                "Holographic Ads: 3D projections without screens.",
+                "Programmatic Audio: Dynamic ad insertion in podcasts."
+            ]
+        },
+        {
+            "title": "Conclusion",
+            "content": [
+                "Multimedia is no longer optional; it is the standard for effective communication.",
+                "Success lies in the seamless integration of all 5 media elements.",
+                "The future is immersive, interactive, and personalized."
+            ]
+        }
+    ]
+}
